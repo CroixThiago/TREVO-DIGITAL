@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% from "macros.html" import product_card %}
+
+{% block head_extra %}
+  {% if pagination.has_prev %}
+    <link rel="prev" href="/?page={{ pagination.page - 1 }}{% if current_cat %}&cat={{ current_cat }}{% endif %}"/>
+  {% endif %}
+  {% if pagination.has_next %}
+    <link rel="next" href="/?page={{ pagination.page + 1 }}{% if current_cat %}&cat={{ current_cat }}{% endif %}"/>
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+<!-- Hero Banner inspirado diretamente em assets/Tela Inicial.png -->
+<section class="td-hero-card" aria-label="Destaques sustentáveis TrevoDigital">
+  <div class="td-hero-copy">
+    <div style="display:flex; align-items:center; gap:8px;">
+      <img src="/static/img/logo-trevo.png" alt="" width="24" height="22" style="object-fit:contain;"/>
+      <span style="font-size:12px; font-weight:700; letter-spacing:0.06em; color:#86EFAC;">ECO-FRIENDLY &amp; FAIR TRADE GLOBAL</span>
+    </div>
+    <h2>Produtos Sustentáveis com Rastreamento Blockchain</h2>
+    <p>Compre direto de produtores certificados, aplique o cupom <strong>TREVO35</strong> com o TrevoBot e pague em 5x sem juros, PIX ou Bitcoin.</p>
+    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+      <a href="/produto/kit-de-hortifruti-organico" class="td-btn td-cat-casa-e-decoracao" style="padding:10px 18px;">VER KIT ORGÂNICO</a>
+      <button type="button" class="td-btn td-btn-outlined" onclick="toggleTrevoBot()" style="background:#FFFFFF; color:#003461; border-color:#FFFFFF;">FALAR COM TREVOBOT</button>
+    </div>
+  </div>
+  <div class="td-hero-media">
+    <img src="/static/img/banner-hero.png" alt="Compradores eco-friendly TrevoDigital" loading="eager"/>
+  </div>
+</section>
+
+<!-- 4 Blocos de Categorias (Recomendados, Moda e Acessórios, Casa e Decoração, Família e Saúde) -->
+<section class="td-categories" aria-label="Categorias em destaque">
+  {% for cat in categories %}
+    <a href="/?cat={{ cat.slug_seo }}" class="td-cat-tile td-cat-{{ cat.slug_seo }}">
+      {{ cat.nome }}
+    </a>
+  {% endfor %}
+</section>
+
+<!-- Banner Promocional 2 fiel à Tela Inicial.png -->
+<div class="td-banner-frame">
+  <img src="/static/img/banner-promo.png" alt="Promoção Sustentável Trevo Digital — Cupom TREVO35" loading="lazy"/>
+</div>
+
+<!-- Bloco Principais Buscas -->
+<section class="td-section">
+  <div class="td-section-header">
+    <h1>{{ heading_title }}</h1>
+    <span class="td-muted" style="font-size:13px; font-weight:600;">Exibindo {{ pagination['items']|length }} de {{ pagination.total }} produtos (Página {{ pagination.page }} de {{ pagination.total_pages }})</span>
+  </div>
+
+  {% if pagination['items'] %}
+    <div class="td-product-grid">
+      {% for p in pagination['items'] %}
+        {{ product_card(p) }}
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>Nenhum produto encontrado para o filtro informado. <a href="/">Limpar filtros</a></p>
+  {% endif %}
+
+  {% if pagination.total_pages > 1 %}
+  <nav class="td-pagination" aria-label="Paginação do catálogo">
+    {% if pagination.has_prev %}
+      <a class="td-page-link" href="/?page={{ pagination.page - 1 }}{% if current_cat %}&cat={{ current_cat }}{% endif %}{% if search_query %}&q={{ search_query }}{% endif %}">‹ Anterior</a>
+    {% endif %}
+    {% for pnum in range(1, pagination.total_pages + 1) %}
+      <a class="td-page-link {% if pnum == pagination.page %}active{% endif %}"
+         {% if pnum == pagination.page %}aria-current="page"{% endif %}
+         href="/?page={{ pnum }}{% if current_cat %}&cat={{ current_cat }}{% endif %}{% if search_query %}&q={{ search_query }}{% endif %}">{{ pnum }}</a>
+    {% endfor %}
+    {% if pagination.has_next %}
+      <a class="td-page-link" href="/?page={{ pagination.page + 1 }}{% if current_cat %}&cat={{ current_cat }}{% endif %}{% if search_query %}&q={{ search_query }}{% endif %}">Próxima ›</a>
+    {% endif %}
+  </nav>
+  {% endif %}
+
+  {% if pagination.has_next %}
+    <div style="margin-top:16px;">
+      <a href="/?page={{ pagination.page + 1 }}{% if current_cat %}&cat={{ current_cat }}{% endif %}" style="font-size:13px; font-weight:700;">VER MAIS PRODUTOS ›</a>
+    </div>
+  {% endif %}
+</section>
+
+{% if recent_products %}
+<!-- Banner Intermediário fiel à Tela Inicial.png -->
+<div class="td-banner-frame">
+  <img src="/static/img/banner-mid.png" alt="Vitrine de Inovações Sustentáveis Trevo Digital" loading="lazy"/>
+</div>
+
+<!-- Bloco Últimas Buscas (igual Tela Inicial.png) -->
+<section class="td-section">
+  <div class="td-section-header">
+    <h2>Últimas Buscas</h2>
+    <a href="/?page=2" style="font-size:13px; font-weight:700;">VER MAIS PRODUTOS ›</a>
+  </div>
+  <div class="td-product-grid">
+    {% for p in recent_products %}
+      {{ product_card(p) }}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}

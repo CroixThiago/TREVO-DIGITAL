@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+
+  <defs>
+    <filter id="shadow-xs" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#003461" flood-opacity="0.09"/>
+    </filter>
+    <filter id="shadow-sm" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#003461" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-md" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#003461" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadow-lg" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#003461" flood-opacity="0.24"/>
+    </filter>
+    <linearGradient id="clover-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE300"/>
+      <stop offset="55%" stop-color="#6AC41A"/>
+      <stop offset="100%" stop-color="#399E1A"/>
+    </linearGradient>
+    <linearGradient id="clover-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF000"/>
+      <stop offset="60%" stop-color="#D4E100"/>
+      <stop offset="100%" stop-color="#9AC800"/>
+    </linearGradient>
+    <linearGradient id="clover-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80D400"/>
+      <stop offset="60%" stop-color="#4AB818"/>
+      <stop offset="100%" stop-color="#2B8A14"/>
+    </linearGradient>
+    <linearGradient id="bot-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#003461"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0083CA"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D32F2F"/>
+    </marker>
+  </defs>
+
+
+  <!-- Board Background -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#F4F6F8"/>
+  <!-- Top Institutional Bar -->
+  <rect x="0" y="0" width="1600" height="86" fill="#003461"/>
+  <rect x="0" y="83" width="1600" height="3" fill="#0083CA"/>
+  
+  <g transform="translate(34, 17) scale(0.52)">
+    <!-- Top Leaf -->
+    <path d="M52,46 C44,35 34,23 36,12 C38,2 50,-2 60,4 C70,10 71,24 62,38 C58,44 54,47 52,46 Z" fill="url(#clover-top)"/>
+    <path d="M52,46 C50,34 52,18 60,4 C68,12 68,26 59,39 Z" fill="#45A817" opacity="0.65"/>
+    <!-- Bottom Left Leaf -->
+    <path d="M47,50 C34,47 18,49 10,60 C2,71 5,86 18,90 C30,94 40,86 35,72 C32,63 39,55 47,50 Z" fill="url(#clover-left)"/>
+    <path d="M47,50 C37,54 31,61 33,70 C28,63 29,55 47,50 Z" fill="#DCE8B6" opacity="0.7"/>
+    <!-- Bottom Right Leaf -->
+    <path d="M54,51 C66,46 83,51 90,64 C96,77 88,92 73,93 C58,94 48,82 52,66 C54,58 56,54 54,51 Z" fill="url(#clover-right)"/>
+    <path d="M56,57 C66,57 76,65 73,75 C70,83 59,82 56,73 C62,76 68,72 67,65 C66,61 60,59 56,57 Z" fill="#DCE8B6" opacity="0.85"/>
+  </g>
+
+  <text x="96" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#FFFFFF" letter-spacing="0.3">TrevoDigital</text>
+  <line x1="256" y1="20" x2="256" y2="66" stroke="#1E5282" stroke-width="1.5"/>
+  <text x="278" y="25" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#00AFAD" letter-spacing="1.4">DESIGN SYSTEM v1.0 • PRANCHA 08 / 13</text>
+  <text x="278" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#FFFFFF">Diagrama UML de Classes — Arquitetura Python (Core, JSON Repo, Kivy &amp; FastAPI)</text>
+  <text x="278" y="68" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Classes de Domínio, Serviços de Negócio, Persistência JSON Local e Camadas de Apresentação</text>
+  <rect x="1156" y="27" width="408" height="32" rx="16" fill="#0A457A" stroke="#0083CA" stroke-width="1"/>
+  <text x="1360" y="47" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">UML 2.5  •  CLASS DIAGRAM</text>
+
+<rect x="34" y="102" width="1020" height="632" rx="10" fill="#FFFFFF" stroke="#003461" stroke-width="1.5"/>
+<text x="50" y="124" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#003461">PACOTE: core.models (Entidades de Domínio Compartilhadas)</text>
+<rect x="1074" y="102" width="492" height="632" rx="10" fill="#F8FAFC" stroke="#0083CA" stroke-width="1.5"/>
+<text x="1090" y="124" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#0083CA">PACOTE: core.services &amp; data.repository</text>
+<rect x="34" y="750" width="756" height="330" rx="10" fill="#F8FAFC" stroke="#003461" stroke-width="1.5"/>
+<text x="50" y="772" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#003461">PACOTE: mobile_kivy (App Kivy Puro .kv)</text>
+<rect x="810" y="750" width="756" height="330" rx="10" fill="#F8FAFC" stroke="#00AFAD" stroke-width="1.5"/>
+<text x="826" y="772" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#003461">PACOTE: web_desktop (FastAPI + Jinja2 SSR SEO)</text>
+<rect x="54" y="140" width="230" height="163" rx="6" fill="#FFFFFF" stroke="#003461" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M54,146 Q54,140 60,140 H278 Q284,140 284,146 V178 H54 Z" fill="#003461"/>
+  <text x="169.0" y="154" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«dataclass»</text>
+  <text x="169.0" y="170" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Usuario</text>
+  <text x="64" y="193" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ id: UUID</text>
+  <text x="64" y="208" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ nome: str</text>
+  <text x="64" y="223" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ email: str</text>
+  <text x="64" y="238" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ perfis: list[str]</text>
+  <text x="64" y="253" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ biometria_ativa: bool</text>
+  <line x1="54" y1="263" x2="284" y2="263" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="64" y="278" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ autenticar(senha: str): bool</text>
+  <text x="64" y="293" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ tem_permissao(rec, acao): bool</text>
+<rect x="54" y="344" width="230" height="148" rx="6" fill="#FFFFFF" stroke="#F26522" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M54,350 Q54,344 60,344 H278 Q284,344 284,350 V382 H54 Z" fill="#F26522"/>
+  <text x="169.0" y="358" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«dataclass»</text>
+  <text x="169.0" y="374" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Vendedor</text>
+  <text x="64" y="397" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ id: UUID</text>
+  <text x="64" y="412" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ nome_fantasia: str</text>
+  <text x="64" y="427" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ nivel: str  # OURO</text>
+  <text x="64" y="442" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ nota_media: Decimal</text>
+  <text x="64" y="457" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ selos: list[str]</text>
+  <line x1="54" y1="467" x2="284" y2="467" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="64" y="482" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ eh_nivel_ouro(): bool</text>
+<rect x="320" y="140" width="240" height="208" rx="6" fill="#FFFFFF" stroke="#003461" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M320,146 Q320,140 326,140 H554 Q560,140 560,146 V178 H320 Z" fill="#003461"/>
+  <text x="440.0" y="154" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«dataclass»</text>
+  <text x="440.0" y="170" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Produto</text>
+  <text x="330" y="193" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ id: UUID</text>
+  <text x="330" y="208" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ slug_seo: str</text>
+  <text x="330" y="223" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ titulo: str</text>
+  <text x="330" y="238" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ preco_atual: Decimal</text>
+  <text x="330" y="253" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ preco_original: Decimal?</text>
+  <text x="330" y="268" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ nota: Decimal</text>
+  <text x="330" y="283" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ tags_logistica: list[str]</text>
+  <text x="330" y="298" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ tema_categoria: str</text>
+  <line x1="320" y1="308" x2="560" y2="308" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="330" y="323" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ parcelas_sem_juros(n): Decimal</text>
+  <text x="330" y="338" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ to_schema_org(): dict</text>
+<rect x="320" y="384" width="240" height="148" rx="6" fill="#FFFFFF" stroke="#1E8E3E" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M320,390 Q320,384 326,384 H554 Q560,384 560,390 V422 H320 Z" fill="#1E8E3E"/>
+  <text x="440.0" y="398" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«dataclass»</text>
+  <text x="440.0" y="414" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">RastreioBlockchain</text>
+  <text x="330" y="437" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ rede: str  # Ethereum</text>
+  <text x="330" y="452" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ co2_kg: Decimal</text>
+  <text x="330" y="467" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ distancia_km: Decimal</text>
+  <text x="330" y="482" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ certificacoes: list[str]</text>
+  <text x="330" y="497" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ qr_hash: str</text>
+  <line x1="320" y1="507" x2="560" y2="507" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="330" y="522" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ gerar_url_verificacao(): str</text>
+<rect x="320" y="548" width="240" height="148" rx="6" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M320,554 Q320,548 326,548 H554 Q560,548 560,554 V586 H320 Z" fill="#D97706"/>
+  <text x="440.0" y="562" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«dataclass»</text>
+  <text x="440.0" y="578" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">AvaliacaoProduto</text>
+  <text x="330" y="601" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ id: UUID</text>
+  <text x="330" y="616" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ nota_estrelas: int  # 1..5</text>
+  <text x="330" y="631" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ tags: list[str]</text>
+  <text x="330" y="646" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ comentario: str</text>
+  <text x="330" y="661" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ fotos: list[str]</text>
+  <line x1="320" y1="671" x2="560" y2="671" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="330" y="686" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ validar_tamanho(): bool</text>
+<rect x="596" y="140" width="224" height="148" rx="6" fill="#FFFFFF" stroke="#00AFAD" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M596,146 Q596,140 602,140 H814 Q820,140 820,146 V178 H596 Z" fill="#00AFAD"/>
+  <text x="708.0" y="154" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«dataclass»</text>
+  <text x="708.0" y="170" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Carrinho</text>
+  <text x="606" y="193" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ id: UUID</text>
+  <text x="606" y="208" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ itens: list[ItemCarrinho]</text>
+  <text x="606" y="223" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ voucher: Voucher?</text>
+  <text x="606" y="238" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ seguro: TipoSeguro</text>
+  <line x1="596" y1="248" x2="820" y2="248" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="606" y="263" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ calcular_subtotal(): Decimal</text>
+  <text x="606" y="278" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ aplicar_voucher(cod): bool</text>
+<rect x="596" y="336" width="224" height="163" rx="6" fill="#FFFFFF" stroke="#003461" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M596,342 Q596,336 602,336 H814 Q820,336 820,342 V374 H596 Z" fill="#003461"/>
+  <text x="708.0" y="350" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«dataclass»</text>
+  <text x="708.0" y="366" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Pedido</text>
+  <text x="606" y="389" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ id: UUID</text>
+  <text x="606" y="404" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ endereco: Endereco</text>
+  <text x="606" y="419" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ data_prevista: date</text>
+  <text x="606" y="434" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ valor_total_final: Decimal</text>
+  <text x="606" y="449" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ status: StatusPedido</text>
+  <line x1="596" y1="459" x2="820" y2="459" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="606" y="474" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ confirmar_pagamento(): void</text>
+  <text x="606" y="489" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ registrar_erro(motivo): void</text>
+<rect x="846" y="140" width="190" height="118" rx="6" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M846,146 Q846,140 852,140 H1030 Q1036,140 1036,146 V178 H846 Z" fill="#0083CA"/>
+  <text x="941.0" y="154" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«abstract»</text>
+  <text x="941.0" y="170" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Pagamento</text>
+  <text x="856" y="193" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ id_transacao: UUID</text>
+  <text x="856" y="208" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ valor: Decimal</text>
+  <text x="856" y="223" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ status: str</text>
+  <line x1="846" y1="233" x2="1036" y2="233" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="856" y="248" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ processar()* : bool</text>
+<rect x="846" y="290" width="190" height="88" rx="6" fill="#FFFFFF" stroke="#00AFAD" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M846,296 Q846,290 852,290 H1030 Q1036,290 1036,296 V328 H846 Z" fill="#00AFAD"/>
+  <text x="941.0" y="304" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«subclass»</text>
+  <text x="941.0" y="320" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">PagamentoPIX</text>
+  <text x="856" y="343" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ codigo_bcb: str</text>
+  <line x1="846" y1="353" x2="1036" y2="353" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="856" y="368" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ processar(): bool</text>
+<rect x="846" y="404" width="190" height="103" rx="6" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M846,410 Q846,404 852,404 H1030 Q1036,404 1036,410 V442 H846 Z" fill="#D97706"/>
+  <text x="941.0" y="418" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«subclass»</text>
+  <text x="941.0" y="434" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">PagamentoBitcoin</text>
+  <text x="856" y="457" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ endereco_btc: str</text>
+  <text x="856" y="472" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ valor_btc: Decimal</text>
+  <line x1="846" y1="482" x2="1036" y2="482" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="856" y="497" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ processar(): bool</text>
+<rect x="846" y="532" width="190" height="103" rx="6" fill="#FFFFFF" stroke="#003461" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M846,538 Q846,532 852,532 H1030 Q1036,532 1036,538 V570 H846 Z" fill="#003461"/>
+  <text x="941.0" y="546" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«subclass»</text>
+  <text x="941.0" y="562" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">PagamentoCartao</text>
+  <text x="856" y="585" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ ultimos_4: str</text>
+  <text x="856" y="600" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ parcelas: int  # 1..11</text>
+  <line x1="846" y1="610" x2="1036" y2="610" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="856" y="625" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ processar(): bool</text>
+<rect x="1096" y="140" width="448" height="118" rx="6" fill="#FFFFFF" stroke="#003461" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M1096,146 Q1096,140 1102,140 H1538 Q1544,140 1544,146 V178 H1096 Z" fill="#003461"/>
+  <text x="1320.0" y="154" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«interface»</text>
+  <text x="1320.0" y="170" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">IRepository</text>
+  <text x="1106" y="193" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">- source_uri: str</text>
+  <line x1="1096" y1="203" x2="1544" y2="203" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1106" y="218" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ listar_produtos(cat, page, per_page): Page</text>
+  <text x="1106" y="233" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ salvar_pedido(pedido: Pedido): void</text>
+  <text x="1106" y="248" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ salvar_avaliacao(aval: AvaliacaoProduto): void</text>
+<rect x="1096" y="292" width="448" height="133" rx="6" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M1096,298 Q1096,292 1102,292 H1538 Q1544,292 1544,298 V330 H1096 Z" fill="#D97706"/>
+  <text x="1320.0" y="306" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«implementation»</text>
+  <text x="1320.0" y="322" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">LocalJsonRepository</text>
+  <text x="1106" y="345" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">- store_path: Path  # data/store.json</text>
+  <text x="1106" y="360" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">- seed_path: Path   # data/seed.json</text>
+  <text x="1106" y="375" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">- _lock: threading.Lock</text>
+  <line x1="1096" y1="385" x2="1544" y2="385" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1106" y="400" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ ensure_seed(): void</text>
+  <text x="1106" y="415" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">- _write_atomic(payload: dict): void</text>
+<rect x="1096" y="456" width="216" height="118" rx="6" fill="#FFFFFF" stroke="#F26522" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M1096,462 Q1096,456 1102,456 H1306 Q1312,456 1312,462 V494 H1096 Z" fill="#F26522"/>
+  <text x="1204.0" y="470" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«service»</text>
+  <text x="1204.0" y="486" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">PricingService</text>
+  <text x="1106" y="509" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ VOUCHER_TREVO35 = 0.35</text>
+  <line x1="1096" y1="519" x2="1312" y2="519" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1106" y="534" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ calc_seguro(total, tipo)</text>
+  <text x="1106" y="549" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ calc_parcelas(total, n)</text>
+  <text x="1106" y="564" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ converter_btc(brl): Decimal</text>
+<rect x="1328" y="456" width="216" height="103" rx="6" fill="#FFFFFF" stroke="#00AFAD" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M1328,462 Q1328,456 1334,456 H1538 Q1544,456 1544,462 V494 H1328 Z" fill="#00AFAD"/>
+  <text x="1436.0" y="470" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«service»</text>
+  <text x="1436.0" y="486" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">TrevoBotService</text>
+  <text x="1338" y="509" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">- intencoes: list[dict]</text>
+  <line x1="1328" y1="519" x2="1544" y2="519" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1338" y="534" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ responder(msg: str): dict</text>
+  <text x="1338" y="549" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ sugerir_voucher(): str</text>
+<rect x="1096" y="594" width="448" height="103" rx="6" fill="#FFFFFF" stroke="#003461" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M1096,600 Q1096,594 1102,594 H1538 Q1544,594 1544,600 V632 H1096 Z" fill="#003461"/>
+  <text x="1320.0" y="608" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«security»</text>
+  <text x="1320.0" y="624" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">AccessControlGuard</text>
+  <text x="1106" y="647" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">- matriz_rbac: dict[str, set[str]]</text>
+  <line x1="1096" y1="657" x2="1544" y2="657" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1106" y="672" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ verificar(usuario: Usuario, recurso: str, acao: str): bool</text>
+  <text x="1106" y="687" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ auditar_evento(usuario, recurso, permitido: bool): void</text>
+<rect x="54" y="788" width="224" height="133" rx="6" fill="#FFFFFF" stroke="#003461" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M54,794 Q54,788 60,788 H272 Q278,788 278,794 V826 H54 Z" fill="#003461"/>
+  <text x="166.0" y="802" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«kivy.app.App»</text>
+  <text x="166.0" y="818" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">TrevoMobileApp</text>
+  <text x="64" y="841" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ theme: ThemeManager</text>
+  <text x="64" y="856" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ repo: LocalJsonRepository</text>
+  <text x="64" y="871" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ screen_mgr: ScreenManager</text>
+  <line x1="54" y1="881" x2="278" y2="881" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="64" y="896" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ build(): Widget</text>
+  <text x="64" y="911" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ trocar_tema(cat_slug): void</text>
+<rect x="300" y="788" width="224" height="118" rx="6" fill="#FFFFFF" stroke="#F26522" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M300,794 Q300,788 306,788 H518 Q524,788 524,794 V826 H300 Z" fill="#F26522"/>
+  <text x="412.0" y="802" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«theme»</text>
+  <text x="412.0" y="818" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">ThemeManager</text>
+  <text x="310" y="841" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ tokens: dict  # json</text>
+  <text x="310" y="856" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ header_rgba: tuple</text>
+  <line x1="300" y1="866" x2="524" y2="866" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="310" y="881" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ hex_to_rgba(hex_str): tuple</text>
+  <text x="310" y="896" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ aplicar_tema(slug): void</text>
+<rect x="546" y="788" width="224" height="133" rx="6" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M546,794 Q546,788 552,788 H764 Q770,788 770,794 V826 H546 Z" fill="#0083CA"/>
+  <text x="658.0" y="802" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«kivy.uix»</text>
+  <text x="658.0" y="818" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">TDWidgets (.kv)</text>
+  <text x="556" y="841" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ TDTopBar / TDSearchBar</text>
+  <text x="556" y="856" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ TDProductCard / TDStepper</text>
+  <text x="556" y="871" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ TDTrevoBot / TDModals</text>
+  <line x1="546" y1="881" x2="770" y2="881" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="556" y="896" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ on_comprar(): void</text>
+  <text x="556" y="911" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ on_copiar_voucher(): void</text>
+<rect x="830" y="788" width="232" height="133" rx="6" fill="#FFFFFF" stroke="#00AFAD" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M830,794 Q830,788 836,788 H1056 Q1062,788 1062,794 V826 H830 Z" fill="#00AFAD"/>
+  <text x="946.0" y="802" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«FastAPI»</text>
+  <text x="946.0" y="818" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">TrevoWebApp</text>
+  <text x="840" y="841" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ templates: Jinja2Templates</text>
+  <text x="840" y="856" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ repo: LocalJsonRepository</text>
+  <text x="840" y="871" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ guard: AccessControlGuard</text>
+  <line x1="830" y1="881" x2="1062" y2="881" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="840" y="896" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ home_ssr(page, cat): HTML</text>
+  <text x="840" y="911" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ produto_ssr(slug): HTML</text>
+<rect x="1082" y="788" width="226" height="103" rx="6" fill="#FFFFFF" stroke="#003461" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M1082,794 Q1082,788 1088,788 H1302 Q1308,788 1308,794 V826 H1082 Z" fill="#003461"/>
+  <text x="1195.0" y="802" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«seo»</text>
+  <text x="1195.0" y="818" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">SeoPaginatorHelper</text>
+  <text x="1092" y="841" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ per_page: int = 12</text>
+  <line x1="1082" y1="851" x2="1308" y2="851" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1092" y="866" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ paginar(items, page): dict</text>
+  <text x="1092" y="881" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ gerar_json_ld(produto): str</text>
+<rect x="1328" y="788" width="220" height="103" rx="6" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" filter="url(#shadow-xs)"/>
+  <path d="M1328,794 Q1328,788 1334,788 H1542 Q1548,788 1548,794 V826 H1328 Z" fill="#D97706"/>
+  <text x="1438.0" y="802" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#E2E8F0" text-anchor="middle">«controller»</text>
+  <text x="1438.0" y="818" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">AvaliacaoController</text>
+  <text x="1338" y="841" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#334155">+ tags_padrao: list[str]</text>
+  <line x1="1328" y1="851" x2="1548" y2="851" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="1338" y="866" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ post_avaliacao(id, form)</text>
+  <text x="1338" y="881" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#003461">+ validar_estrelas(1..5)</text>
+<line x1="284" y1="395" x2="320" y2="270" stroke="#003461" stroke-width="1.4"/>
+<text x="288" y="384" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#003461">1</text>
+<text x="298" y="274" font-family="Consolas, 'Courier New', monospace" font-size="9" fill="#003461">*</text>
+<line x1="440" y1="358" x2="440" y2="384" stroke="#003461" stroke-width="1.5"/>
+<line x1="440" y1="510" x2="440" y2="548" stroke="#003461" stroke-width="1.5"/>
+<line x1="820" y1="400" x2="846" y2="205" stroke="#003461" stroke-width="1.4"/>
+<line x1="834" y1="330" x2="834" y2="580" stroke="#0083CA" stroke-width="1.4"/>
+<line x1="834" y1="330" x2="846" y2="330" stroke="#0083CA" stroke-width="1.4"/>
+<line x1="834" y1="445" x2="846" y2="445" stroke="#0083CA" stroke-width="1.4"/>
+<line x1="834" y1="580" x2="846" y2="580" stroke="#0083CA" stroke-width="1.4"/>
+<line x1="834" y1="330" x2="846" y2="235" stroke="#0083CA" stroke-width="1.4"/>
+<line x1="1320" y1="292" x2="1320" y2="264" stroke="#003461" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon points="1320,256 1314,267 1326,267" fill="#FFFFFF" stroke="#003461" stroke-width="1.5"/>
+<text x="54" y="1028" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">• Widgets .kv customizados (sem KivyMD) garantem fidelidade exata à paleta oficial e ao espaçamento 4/8pt.</text>
+<text x="54" y="1050" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">• TrevoMobileApp injeta LocalJsonRepository apontando para App.user_data_dir (100% offline).</text>
+<text x="830" y="1028" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">• TrevoWebApp renderiza HTML5 semântico via Jinja2 + tokens.css com Paginação SEO e Rich Snippets.</text>
+<text x="830" y="1050" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">• Ambos os front-ends compartilham o mesmo núcleo core/ e o mesmo formato data/store.json.</text>
+
+  <line x1="40" y1="1096" x2="1560" y2="1096" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="40" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#64748B">Trevo Digital Design System v1.0.0 — Estrutura escalável para SEO, Fluidez e Reuso (15+ países)</text>
+  <text x="1560" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461" text-anchor="end">Prancha 08 — Diagrama UML de Classes</text>
+
+</svg>

@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+
+{% block head_extra %}
+  <script type="application/ld+json">{{ json_ld | safe }}</script>
+{% endblock %}
+
+{% block content %}
+<div class="td-product-layout">
+  <div>
+    <section class="td-section">
+      <div class="td-subtle-box" style="aspect-ratio:1/1; max-height:440px; margin:0 auto; overflow:hidden;">
+        <img src="{{ product.imagem_url }}" alt="{{ product.alt_seo }}" width="440" height="440" style="width:100%; height:100%; object-fit:contain;"/>
+      </div>
+    </section>
+
+    <section class="td-section">
+      <div class="td-section-header"><h2>Descrição do Produto</h2></div>
+      <p style="margin:0;">{{ product.descricao_completa }}</p>
+    </section>
+
+    <section class="td-section">
+      <div class="td-section-header"><h2>Características Técnicas &amp; Blockchain</h2></div>
+      <ul style="margin:0; padding-left:18px;">
+        {% for sp in product.especificacoes %}
+          <li style="margin-bottom:6px;"><strong>{{ sp.chave }}:</strong> {{ sp.valor }}</li>
+        {% endfor %}
+        {% if product.rastreio_blockchain %}
+          <li style="margin-bottom:6px;"><strong>Emissões CO₂:</strong> {{ product.rastreio_blockchain.emissao_co2_kg }} kg • <strong>Distância:</strong> {{ product.rastreio_blockchain.distancia_km }} km</li>
+          <li><strong>Hash Provenance:</strong> <code>{{ product.rastreio_blockchain.qr_hash_tx }}</code></li>
+        {% endif %}
+      </ul>
+    </section>
+
+    <section class="td-section" id="avaliacoes">
+      <div class="td-section-header">
+        <h2>Feedback dos Compradores ({{ reviews|length }})</h2>
+        <button type="button" class="td-btn td-btn-outlined" style="font-size:12px;" onclick="document.getElementById('ratingModal').classList.add('open')">
+          ★ Avaliar Produto (Desktop)
+        </button>
+      </div>
+      {% if review_saved %}
+        <div class="td-alert-success" style="margin-bottom:14px;">
+          <strong>Avaliação registrada com sucesso no modelo 4FN!</strong>
+        </div>
+      {% endif %}
+      {% for rev in reviews %}
+        <div style="border-bottom:1px solid var(--td-border-subtle); padding:12px 0;">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <strong>{{ rev.autor_nome }}</strong>
+            <span class="td-stars">{{ "★" * rev.nota_estrelas }}{{ "☆" * (5 - rev.nota_estrelas) }}</span>
+          </div>
+          <p style="margin:6px 0;">"{{ rev.comentario }}"</p>
+          {% if rev.tags %}
+            <div>
+              {% for tg in rev.tags %}
+                <span class="td-tag-chip active" style="cursor:default;">{{ tg }}</span>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </section>
+  </div>
+
+  <aside class="td-section td-buybox">
+    <div class="td-seller-bar">
+      <div>
+        <div style="font-weight:700; color:var(--td-color-navy); font-size:15px;">{{ product.vendedor_nome }}</div>
+        <div class="td-stars">{{ "%.1f"|format(product.nota_media)|replace('.', ',') }} ★★★★★ ({{ product.total_votos }} votos)</div>
+      </div>
+      {% if 'OURO' in product.vendedor_nivel|upper %}
+        <img src="/static/img/selo-nivel-ouro.png" alt="Vendedor {{ product.vendedor_nivel }}" width="112" height="45" style="object-fit:contain;"/>
+      {% else %}
+        <span class="td-gold-badge">★ {{ product.vendedor_nivel }}</span>
+      {% endif %}
+    </div>
+
+    <div style="display:flex; gap:10px; align-items:center; margin-bottom:4px;" class="td-muted">
+      <button type="button" onclick="this.textContent='♥ Favoritado'" style="background:none; border:1px solid var(--td-border-subtle); border-radius:6px; padding:4px 8px; cursor:pointer; color:inherit; font-size:12px;">♡ Favoritar</button>
+      <span style="font-size:12px;">⇄ Compartilhar</span>
+    </div>
+
+    <h1 style="margin:6px 0 4px 0; font-size:24px; color:var(--td-text-primary);">{{ product.titulo_h1 }}</h1>
+    {% if product.tags_logistica %}
+      <div style="color:var(--td-link); font-weight:700; font-size:13px; margin-bottom:14px;">{{ product.tags_logistica[0] }}</div>
+    {% endif %}
+
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin:14px 0;">
+      <div>
+        {% if product.preco_original %}
+          <div class="td-price-old">{{ product.simbolo_moeda }} {{ "%.2f"|format(product.preco_original)|replace('.', ',') }}</div>
+        {% endif %}
+        <div class="td-price-now" style="font-size:30px;">{{ product.simbolo_moeda }} {{ "%.2f"|format(product.preco_atual)|replace('.', ',') }}</div>
+        <div class="td-installments">em {{ product.parcelas_sem_juros }}x {{ product.simbolo_moeda }} {{ "%.2f"|format(product.valor_parcela_sem_juros)|replace('.', ',') }} sem juros</div>
+      </div>
+      <a href="#avaliacoes" class="td-btn td-btn-primary" style="font-size:11px; padding:8px 12px;">CALCULAR PARCELA</a>
+    </div>
+
+    <div class="td-subtle-box" style="margin:16px 0;">
+      <label for="cepInput" style="color:var(--td-color-navy); font-size:13px; font-weight:700;">Frete por CEP</label>
+      <div style="display:flex; gap:8px; margin-top:8px;">
+        <input id="cepInput" type="text" value="01001-000" placeholder="Informe seu CEP" style="flex:1; padding:8px; min-height:44px;"/>
+        <button type="button" class="td-btn td-btn-outlined" style="font-size:11px;" onclick="calcCep()">CALCULAR FRETE</button>
+      </div>
+      <div id="cepResult" role="status" aria-live="polite" style="font-size:12px; color:var(--td-color-success); margin-top:8px; font-weight:700;"></div>
+    </div>
+
+    <form action="/checkout/add" method="post" style="display:flex; flex-direction:column; gap:10px;">
+      <input type="hidden" name="id_produto" value="{{ product.id_produto }}"/>
+      <button type="submit" name="go_checkout" value="1" class="td-btn td-btn-primary td-btn-full">COMPRAR</button>
+      <button type="submit" name="go_checkout" value="0" class="td-btn td-btn-outlined td-btn-full">ADICIONAR AO CARRINHO</button>
+    </form>
+  </aside>
+</div>
+
+<!-- DIFERENCIAL 2: MODAL DE AVALIAÇÃO DESKTOP -->
+<div id="ratingModal" class="td-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ratingModalTitle">
+  <div class="td-modal">
+    <div class="td-modal-header">
+      <strong id="ratingModalTitle">Avaliar Produto Adquirido</strong>
+      <button type="button" onclick="document.getElementById('ratingModal').classList.remove('open')" style="background:none; border:none; color:inherit; font-size:20px; cursor:pointer; min-width:36px; min-height:36px;" aria-label="Fechar modal">✕</button>
+    </div>
+    <form class="td-modal-body" action="/produto/{{ product.slug_seo }}/avaliar" method="post">
+      <div class="td-subtle-box" style="margin-bottom:14px;">
+        <strong>{{ product.titulo_h1 }}</strong><br/>
+        <span class="td-muted" style="font-size:12px;">Vendedor: {{ product.vendedor_nome }} ({{ product.vendedor_nivel }}) • Pedido verificado #TD-8940</span>
+      </div>
+
+      <label style="font-weight:700; color:var(--td-color-navy); font-size:13px;">Qual sua nota geral para este produto?</label>
+      <input type="hidden" name="nota_estrelas" id="notaEstrelas" value="5"/>
+      <div class="td-star-picker" id="starPicker">
+        {% for s in range(1, 6) %}
+          <button type="button" class="td-star-btn selected" data-val="{{ s }}" aria-label="{{ s }} estrela(s)" onclick="setStars({{ s }})">★</button>
+        {% endfor %}
+        <span id="starLabel" style="font-size:14px; font-weight:700; color:var(--td-text-primary); align-self:center; margin-left:8px;">5 de 5 — Excelente</span>
+      </div>
+
+      <div style="margin:12px 0;">
+        <label style="font-weight:700; color:var(--td-color-navy); font-size:13px; display:block; margin-bottom:6px;">O que mais se destacou?</label>
+        {% for tag in review_tags %}
+          <label class="td-tag-chip" onclick="this.classList.toggle('active')">
+            <input type="checkbox" name="tag_ids" value="{{ tag.id_tag }}" style="display:none;"/>
+            {{ tag.rotulo }}
+          </label>
+        {% endfor %}
+      </div>
+
+      <div style="margin:12px 0;">
+        <label for="commentBox" style="font-weight:700; color:var(--td-color-navy); font-size:13px;">Seu comentário (visível para outros compradores)</label>
+        <textarea id="commentBox" name="comentario" rows="3" maxlength="500" required
+                  oninput="document.getElementById('charCount').textContent = this.value.length + ' / 500'"
+                  placeholder="Conte sua experiência com o produto sustentável..."
+                  style="width:100%; margin-top:6px; padding:10px; font-family:inherit;"></textarea>
+        <div id="charCount" class="td-muted" style="text-align:right; font-size:11px;">0 / 500</div>
+      </div>
+
+      <div style="display:flex; gap:10px; margin-top:14px;">
+        <button type="button" class="td-btn td-btn-outlined" style="flex:1;" onclick="document.getElementById('ratingModal').classList.remove('open')">CANCELAR</button>
+        <button type="submit" class="td-btn td-btn-primary" style="flex:2;">ENVIAR AVALIAÇÃO</button>
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function setStars(val) {
+  document.getElementById('notaEstrelas').value = val;
+  const labels = {1:'Muito Ruim',2:'Regular',3:'Bom',4:'Muito Bom',5:'Excelente'};
+  document.getElementById('starLabel').textContent = val + ' de 5 — ' + labels[val];
+  document.querySelectorAll('#starPicker .td-star-btn').forEach(btn => {
+    btn.classList.toggle('selected', Number(btn.dataset.val) <= val);
+  });
+}
+async function calcCep() {
+  const cep = document.getElementById('cepInput').value;
+  const resp = await fetch('/api/v1/shipping/estimate', {
+    method: 'POST', headers: {'Content-Type':'application/json'},
+    body: JSON.stringify({cep, base_value: {{ product.preco_atual }}})
+  });
+  const data = await resp.json();
+  const el = document.getElementById('cepResult');
+  if (resp.ok) {
+    el.style.color = 'var(--td-color-success)';
+    el.textContent = 'Frete + Impostos: R$ ' + data.valor_frete_impostos.toFixed(2).replace('.', ',') + ' • Entrega prevista: ' + data.data_prevista + ' (' + data.horario + ')';
+  } else {
+    el.style.color = 'var(--td-color-error)';
+    el.textContent = data.detail || 'CEP inválido';
+  }
+}
+</script>
+{% endblock %}

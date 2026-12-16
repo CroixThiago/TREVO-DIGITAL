@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+
+  <defs>
+    <filter id="shadow-xs" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#003461" flood-opacity="0.09"/>
+    </filter>
+    <filter id="shadow-sm" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#003461" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-md" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#003461" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadow-lg" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#003461" flood-opacity="0.24"/>
+    </filter>
+    <linearGradient id="clover-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE300"/>
+      <stop offset="55%" stop-color="#6AC41A"/>
+      <stop offset="100%" stop-color="#399E1A"/>
+    </linearGradient>
+    <linearGradient id="clover-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF000"/>
+      <stop offset="60%" stop-color="#D4E100"/>
+      <stop offset="100%" stop-color="#9AC800"/>
+    </linearGradient>
+    <linearGradient id="clover-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80D400"/>
+      <stop offset="60%" stop-color="#4AB818"/>
+      <stop offset="100%" stop-color="#2B8A14"/>
+    </linearGradient>
+    <linearGradient id="bot-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#003461"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0083CA"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D32F2F"/>
+    </marker>
+  </defs>
+
+
+  <!-- Board Background -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#F4F6F8"/>
+  <!-- Top Institutional Bar -->
+  <rect x="0" y="0" width="1600" height="86" fill="#003461"/>
+  <rect x="0" y="83" width="1600" height="3" fill="#0083CA"/>
+  
+  <g transform="translate(34, 17) scale(0.52)">
+    <!-- Top Leaf -->
+    <path d="M52,46 C44,35 34,23 36,12 C38,2 50,-2 60,4 C70,10 71,24 62,38 C58,44 54,47 52,46 Z" fill="url(#clover-top)"/>
+    <path d="M52,46 C50,34 52,18 60,4 C68,12 68,26 59,39 Z" fill="#45A817" opacity="0.65"/>
+    <!-- Bottom Left Leaf -->
+    <path d="M47,50 C34,47 18,49 10,60 C2,71 5,86 18,90 C30,94 40,86 35,72 C32,63 39,55 47,50 Z" fill="url(#clover-left)"/>
+    <path d="M47,50 C37,54 31,61 33,70 C28,63 29,55 47,50 Z" fill="#DCE8B6" opacity="0.7"/>
+    <!-- Bottom Right Leaf -->
+    <path d="M54,51 C66,46 83,51 90,64 C96,77 88,92 73,93 C58,94 48,82 52,66 C54,58 56,54 54,51 Z" fill="url(#clover-right)"/>
+    <path d="M56,57 C66,57 76,65 73,75 C70,83 59,82 56,73 C62,76 68,72 67,65 C66,61 60,59 56,57 Z" fill="#DCE8B6" opacity="0.85"/>
+  </g>
+
+  <text x="96" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#FFFFFF" letter-spacing="0.3">TrevoDigital</text>
+  <line x1="256" y1="20" x2="256" y2="66" stroke="#1E5282" stroke-width="1.5"/>
+  <text x="278" y="25" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#00AFAD" letter-spacing="1.4">DESIGN SYSTEM v1.0 • PRANCHA 07 / 13</text>
+  <text x="278" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#FFFFFF">Diagrama UML de Casos de Uso — Plataforma Trevo Digital</text>
+  <text x="278" y="68" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">6 Atores, 24 Casos de Uso em 5 pacotes funcionais (Mobile Kivy + Web Desktop SEO)</text>
+  <rect x="1156" y="27" width="408" height="32" rx="16" fill="#0A457A" stroke="#0083CA" stroke-width="1"/>
+  <text x="1360" y="47" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">UML 2.5  •  USE CASE DIAGRAM</text>
+
+<rect x="200" y="102" width="1195" height="978" rx="14" fill="#FFFFFF" stroke="#003461" stroke-width="2" filter="url(#shadow-sm)"/>
+<rect x="200" y="102" width="1195" height="36" rx="12" fill="#003461"/>
+<text x="798" y="125" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">SISTEMA TREVO DIGITAL E-COMMERCE (MOBILE KIVY + WEB DESKTOP FASTAPI/JINJA2)</text>
+
+  <g transform="translate(95,220)">
+    <circle cx="0" cy="-22" r="9" fill="#FFFFFF" stroke="#555555" stroke-width="2"/>
+    <line x1="0" y1="-13" x2="0" y2="8" stroke="#555555" stroke-width="2"/>
+    <line x1="-13" y1="-4" x2="13" y2="-4" stroke="#555555" stroke-width="2"/>
+    <line x1="0" y1="8" x2="-10" y2="23" stroke="#555555" stroke-width="2"/>
+    <line x1="0" y1="8" x2="10" y2="23" stroke="#555555" stroke-width="2"/>
+    <text x="0" y="38" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#555555" text-anchor="middle">Visitante</text>
+    <text x="0" y="51" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">(Não autenticado)</text>
+  </g>
+
+
+  <g transform="translate(95,480)">
+    <circle cx="0" cy="-22" r="9" fill="#FFFFFF" stroke="#003461" stroke-width="2"/>
+    <line x1="0" y1="-13" x2="0" y2="8" stroke="#003461" stroke-width="2"/>
+    <line x1="-13" y1="-4" x2="13" y2="-4" stroke="#003461" stroke-width="2"/>
+    <line x1="0" y1="8" x2="-10" y2="23" stroke="#003461" stroke-width="2"/>
+    <line x1="0" y1="8" x2="10" y2="23" stroke="#003461" stroke-width="2"/>
+    <text x="0" y="38" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461" text-anchor="middle">Cliente</text>
+    <text x="0" y="51" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">(Comprador)</text>
+  </g>
+
+
+  <g transform="translate(95,760)">
+    <circle cx="0" cy="-22" r="9" fill="#FFFFFF" stroke="#F26522" stroke-width="2"/>
+    <line x1="0" y1="-13" x2="0" y2="8" stroke="#F26522" stroke-width="2"/>
+    <line x1="-13" y1="-4" x2="13" y2="-4" stroke="#F26522" stroke-width="2"/>
+    <line x1="0" y1="8" x2="-10" y2="23" stroke="#F26522" stroke-width="2"/>
+    <line x1="0" y1="8" x2="10" y2="23" stroke="#F26522" stroke-width="2"/>
+    <text x="0" y="38" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#F26522" text-anchor="middle">Vendedor</text>
+    <text x="0" y="51" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">(Nível Ouro / Padrão)</text>
+  </g>
+
+<line x1="95" y1="442" x2="95" y2="282" stroke="#003461" stroke-width="1.5"/>
+<polygon points="95,274 88,286 102,286" fill="#FFFFFF" stroke="#003461" stroke-width="1.5"/>
+
+  <g transform="translate(1495,250)">
+    <circle cx="0" cy="-22" r="9" fill="#FFFFFF" stroke="#0083CA" stroke-width="2"/>
+    <line x1="0" y1="-13" x2="0" y2="8" stroke="#0083CA" stroke-width="2"/>
+    <line x1="-13" y1="-4" x2="13" y2="-4" stroke="#0083CA" stroke-width="2"/>
+    <line x1="0" y1="8" x2="-10" y2="23" stroke="#0083CA" stroke-width="2"/>
+    <line x1="0" y1="8" x2="10" y2="23" stroke="#0083CA" stroke-width="2"/>
+    <text x="0" y="38" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#0083CA" text-anchor="middle">OAuth / Biometria</text>
+    <text x="0" y="51" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">(Google/Apple/MS)</text>
+  </g>
+
+
+  <g transform="translate(1495,530)">
+    <circle cx="0" cy="-22" r="9" fill="#FFFFFF" stroke="#00AFAD" stroke-width="2"/>
+    <line x1="0" y1="-13" x2="0" y2="8" stroke="#00AFAD" stroke-width="2"/>
+    <line x1="-13" y1="-4" x2="13" y2="-4" stroke="#00AFAD" stroke-width="2"/>
+    <line x1="0" y1="8" x2="-10" y2="23" stroke="#00AFAD" stroke-width="2"/>
+    <line x1="0" y1="8" x2="10" y2="23" stroke="#00AFAD" stroke-width="2"/>
+    <text x="0" y="38" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#00AFAD" text-anchor="middle">TrevoBot IA</text>
+    <text x="0" y="51" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">(Assistente Virtual)</text>
+  </g>
+
+
+  <g transform="translate(1495,830)">
+    <circle cx="0" cy="-22" r="9" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <line x1="0" y1="-13" x2="0" y2="8" stroke="#D97706" stroke-width="2"/>
+    <line x1="-13" y1="-4" x2="13" y2="-4" stroke="#D97706" stroke-width="2"/>
+    <line x1="0" y1="8" x2="-10" y2="23" stroke="#D97706" stroke-width="2"/>
+    <line x1="0" y1="8" x2="10" y2="23" stroke="#D97706" stroke-width="2"/>
+    <text x="0" y="38" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#D97706" text-anchor="middle">Gateways &amp; Logística</text>
+    <text x="0" y="51" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B" text-anchor="middle">(PIX/BTC/Cartão/CEP)</text>
+  </g>
+
+<rect x="224" y="152" width="558" height="220" rx="10" fill="#F8FAFC" stroke="#003461" stroke-width="1.4" stroke-dasharray="6 3"/>
+<text x="238" y="172" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#003461">PACOTE 1 • AUTENTICAÇÃO &amp; PERFIL</text>
+<rect x="812" y="152" width="558" height="220" rx="10" fill="#F8FAFC" stroke="#0083CA" stroke-width="1.4" stroke-dasharray="6 3"/>
+<text x="826" y="172" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#0083CA">PACOTE 2 • DESCOBERTA, CATÁLOGO &amp; SEO WEB</text>
+<rect x="224" y="392" width="558" height="232" rx="10" fill="#F8FAFC" stroke="#00AFAD" stroke-width="1.4" stroke-dasharray="6 3"/>
+<text x="238" y="412" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#00AFAD">PACOTE 3 • PRODUTO (DIF. 1) &amp; CARRINHO</text>
+<rect x="812" y="392" width="558" height="340" rx="10" fill="#F8FAFC" stroke="#F26522" stroke-width="1.4" stroke-dasharray="6 3"/>
+<text x="826" y="412" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#F26522">PACOTE 4 • CHECKOUT 6 ETAPAS &amp; TREVOBOT</text>
+<rect x="224" y="644" width="1146" height="414" rx="10" fill="#F8FAFC" stroke="#003461" stroke-width="1.4" stroke-dasharray="6 3"/>
+<text x="238" y="664" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#003461">PACOTE 5 • PAGAMENTOS, PÓS-COMPRA, VENDEDOR &amp; AVALIAÇÃO DESKTOP (DIF. 2)</text>
+
+  <g>
+    <ellipse cx="354" cy="212" rx="108" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="354" y="209" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC01</text>
+    <text x="354" y="223" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Autenticar via E-mail/Senha</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="634" cy="212" rx="108" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="634" y="209" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC02</text>
+    <text x="634" y="223" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Login Social (Google/Apple/MS)</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="354" cy="282" rx="108" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="354" y="279" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC03</text>
+    <text x="354" y="293" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Autenticar por Biometria</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="634" cy="282" rx="108" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="634" y="279" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC04</text>
+    <text x="634" y="293" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Recuperar Senha / Criar Conta</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="494" cy="338" rx="122" ry="22" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="494" y="335" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC05</text>
+    <text x="494" y="349" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Gerenciar Endereços e Cartões</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="948" cy="212" rx="112" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="948" y="209" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC06</text>
+    <text x="948" y="223" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Buscar Produtos / Vendedores</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="1230" cy="212" rx="112" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="1230" y="209" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC07</text>
+    <text x="1230" y="223" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Navegar Categorias Temáticas</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="948" cy="282" rx="112" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="948" y="279" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC08</text>
+    <text x="948" y="293" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Carregar Mais (Mobile)</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="1230" cy="282" rx="112" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="1230" y="279" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC09</text>
+    <text x="1230" y="293" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Paginar Catálogo SEO (Web)</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="1089" cy="338" rx="134" ry="22" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="1089" y="335" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC10</text>
+    <text x="1089" y="349" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Visualizar Vitrine Multi-Moeda</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="354" cy="454" rx="110" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="354" y="451" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC11</text>
+    <text x="354" y="465" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Visualizar Detalhe do Produto</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="634" cy="454" rx="110" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="634" y="451" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC12</text>
+    <text x="634" y="465" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Calcular Parcelas &amp; Frete CEP</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="354" cy="524" rx="110" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="354" y="521" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC13</text>
+    <text x="354" y="535" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Inspecionar Rastreio Blockchain</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="634" cy="524" rx="110" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="634" y="521" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC14</text>
+    <text x="634" y="535" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Adicionar / Gerir Carrinho</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="494" cy="586" rx="126" ry="22" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="494" y="583" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC15</text>
+    <text x="494" y="597" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Favoritar / Compartilhar Item</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="948" cy="456" rx="112" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="948" y="453" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC16</text>
+    <text x="948" y="467" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Conversar com TrevoBot IA</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="1230" cy="456" rx="112" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="1230" y="453" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC17</text>
+    <text x="1230" y="467" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Aplicar Voucher (TREVO35)</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="948" cy="536" rx="112" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="948" y="533" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC18</text>
+    <text x="948" y="547" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Selecionar Seguro (5%/3%/0%)</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="1230" cy="536" rx="112" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="1230" y="533" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC19</text>
+    <text x="1230" y="547" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Escolher Endereço &amp; Data</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="1089" cy="616" rx="138" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="1089" y="613" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC20</text>
+    <text x="1089" y="627" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Revisar Resumo da Compra</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="1089" cy="686" rx="138" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="1089" y="683" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC21</text>
+    <text x="1089" y="697" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Selecionar Meio de Pagamento</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="364" cy="720" rx="114" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="364" y="717" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC22</text>
+    <text x="364" y="731" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Pagar via Cartão (1x–11x)</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="648" cy="720" rx="114" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="648" y="717" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC23</text>
+    <text x="648" y="731" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Pagar via PIX Copia e Cola</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="932" cy="720" rx="114" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="932" y="717" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC24</text>
+    <text x="932" y="731" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Pagar via Bitcoin / Boleto</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="364" cy="810" rx="122" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="364" y="807" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC25</text>
+    <text x="364" y="821" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Confirmar Pedido (Sucesso)</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="648" cy="810" rx="124" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="648" y="807" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC26</text>
+    <text x="648" y="821" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Tratar Erro Bitcoin &amp; Retry</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="932" cy="810" rx="128" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="932" y="807" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC27</text>
+    <text x="932" y="821" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Avaliar Produto (Modal Web)</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="490" cy="916" rx="132" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="490" y="913" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC28</text>
+    <text x="490" y="927" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Gerir Catálogo &amp; Selo Ouro</text>
+  </g>
+
+
+  <g>
+    <ellipse cx="880" cy="916" rx="132" ry="24" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/>
+    <text x="880" y="913" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#0083CA" text-anchor="middle">UC29</text>
+    <text x="880" y="927" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#003461" text-anchor="middle">Receber Notificações &amp; Auditar</text>
+  </g>
+
+<line x1="354" y1="258" x2="354" y2="238" stroke="#64748B" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow-navy)"/>
+<text x="398" y="252" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9" fill="#64748B">«extend»</text>
+<line x1="464" y1="454" x2="522" y2="454" stroke="#0083CA" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow-blue)"/>
+<text x="493" y="446" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9" fill="#0083CA" text-anchor="middle">«include»</text>
+<line x1="1118" y1="456" x2="1062" y2="456" stroke="#F26522" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow-blue)"/>
+<text x="1090" y="448" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9" fill="#F26522" text-anchor="middle">«extend»</text>
+<line x1="772" y1="810" x2="860" y2="742" stroke="#D32F2F" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow-red)"/>
+<text x="822" y="790" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9" fill="#D32F2F">«extend» (falha)</text>
+<path d="M824,796 Q648,748 468,796" fill="none" stroke="#003461" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arrow-navy)"/>
+<text x="648" y="766" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9" fill="#003461" text-anchor="middle">pós-compra</text>
+<line x1="114" y1="210" x2="836" y2="212" stroke="#94A3B8" stroke-width="1.2" opacity="0.72"/>
+<line x1="114" y1="224" x2="244" y2="454" stroke="#94A3B8" stroke-width="1.2" opacity="0.72"/>
+<line x1="114" y1="460" x2="246" y2="212" stroke="#003461" stroke-width="1.2" opacity="0.72"/>
+<line x1="114" y1="480" x2="524" y2="524" stroke="#003461" stroke-width="1.2" opacity="0.72"/>
+<line x1="114" y1="490" x2="836" y2="536" stroke="#003461" stroke-width="1.2" opacity="0.72"/>
+<line x1="114" y1="505" x2="250" y2="720" stroke="#003461" stroke-width="1.2" opacity="0.72"/>
+<line x1="114" y1="515" x2="804" y2="810" stroke="#003461" stroke-width="1.2" opacity="0.72"/>
+<line x1="114" y1="760" x2="358" y2="916" stroke="#F26522" stroke-width="1.2" opacity="0.72"/>
+<line x1="1476" y1="240" x2="742" y2="212" stroke="#0083CA" stroke-width="1.2" opacity="0.72"/>
+<line x1="1476" y1="520" x2="1060" y2="456" stroke="#00AFAD" stroke-width="1.2" opacity="0.72"/>
+<line x1="1476" y1="810" x2="744" y2="454" stroke="#D97706" stroke-width="1.2" opacity="0.72"/>
+<line x1="1476" y1="825" x2="1046" y2="720" stroke="#D97706" stroke-width="1.2" opacity="0.72"/>
+<line x1="1476" y1="835" x2="762" y2="720" stroke="#D97706" stroke-width="1.2" opacity="0.72"/>
+<rect x="224" y="976" width="1146" height="62" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="242" y="1000" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Legenda UML 2.5:</text>
+<text x="366" y="1000" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">─── Associação Ator ↔ Caso de Uso    - - ▷ «include» (Obrigatório)    - - ▷ «extend» (Condicional/Opcional)    ──▷ Generalização (Cliente herda Visitante)</text>
+<text x="242" y="1022" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#64748B">Diferenciais do Desafio: UC11–UC13 (Tela de Produto + Rastreio Blockchain) e UC27 (Modal de Avaliação Desktop com tags sustentáveis e upload de foto).</text>
+
+  <line x1="40" y1="1096" x2="1560" y2="1096" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="40" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#64748B">Trevo Digital Design System v1.0.0 — Estrutura escalável para SEO, Fluidez e Reuso (15+ países)</text>
+  <text x="1560" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461" text-anchor="end">Prancha 07 — Diagrama UML de Casos de Uso</text>
+
+</svg>

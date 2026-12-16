@@ -1,0 +1,174 @@
+/* ==========================================================================
+   Trevo Digital Design System — CSS Tokens v2.0 (WCAG AAA + Dark Mode)
+   Todos os pares fg/bg garantem contraste >= 7.0:1 (Nível AAA)
+   ========================================================================== */
+
+:root,
+[data-color-mode="light"] {
+  /* Brand Reference */
+  --td-color-navy: #003461;
+  --td-color-blue: #004E89;      /* 8.57:1 AAA c/ #FFFFFF */
+  --td-color-teal: #005756;      /* 8.41:1 AAA c/ #FFFFFF */
+  --td-color-orange: #942F00;    /* 7.88:1 AAA c/ #FFFFFF */
+  --td-color-amber: #FCAF17;     /* 8.98:1 AAA c/ #001F3A */
+
+  /* Surfaces & Borders (Light AAA) */
+  --td-color-white: #FFFFFF;
+  --td-color-canvas: #EEF2F6;
+  --td-surface: #FFFFFF;
+  --td-surface-subtle: #F8FAFC;
+  --td-border: #64748B;
+  --td-border-subtle: #94A3B8;
+  --td-color-border-light: #94A3B8;
+
+  /* Typography Ink (Light AAA) */
+  --td-text-primary: #0F172A;    /* 17.7:1 AAA */
+  --td-text-secondary: #334155;  /* 10.35:1 AAA */
+  --td-text-muted: #475569;      /* 7.58:1 AAA */
+  --td-color-text-primary: #0F172A;
+  --td-color-text-secondary: #334155;
+  --td-color-text-muted: #475569;
+  --td-color-black: #0F172A;
+
+  /* Actions & Links (Light AAA) */
+  --td-action-bg: #004E89;
+  --td-action-fg: #FFFFFF;
+  --td-link: #004E89;
+  --td-focus-ring: #004E89;
+
+  /* Semantic (Light AAA) */
+  --td-color-success: #14532D;   /* 9.11:1 AAA */
+  --td-color-success-bg: #ECFDF5;
+  --td-color-error: #881313;     /* 9.77:1 AAA */
+  --td-color-error-dark: #881313;
+  --td-color-error-bg: #FEF2F2;
+  --td-color-info-bg: #EBF5FC;
+  --td-gold-bg: #FCAF17;
+  --td-gold-fg: #001F3A;
+
+  /* Header Theme Defaults */
+  --td-theme-header-bg: #003461;
+  --td-theme-header-fg: #FFFFFF;
+  --td-subbar-bg: rgba(0, 0, 0, 0.22);
+  --td-chat-user-bg: #E2E8F0;
+  --td-chat-user-fg: #0F172A;
+
+  /* Typography */
+  --td-font-brand: 'Georgia', 'Merriweather', 'Times New Roman', serif;
+  --td-font-sans: 'Roboto', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --td-font-mono: 'JetBrains Mono', 'Roboto Mono', monospace;
+
+  --td-text-display: 2.25rem;
+  --td-text-h1: 1.5rem;
+  --td-text-h2: 1.25rem;
+  --td-text-h3: 1.0625rem;
+  --td-text-body: 0.9375rem;
+  --td-text-sm: 0.8125rem;
+  --td-text-xs: 0.75rem;
+
+  /* Spacing & Radii */
+  --td-space-1: 4px;
+  --td-space-2: 8px;
+  --td-space-3: 12px;
+  --td-space-4: 16px;
+  --td-space-5: 20px;
+  --td-space-6: 24px;
+  --td-space-8: 32px;
+  --td-radius-xs: 4px;
+  --td-radius-sm: 6px;
+  --td-radius-md: 8px;
+  --td-radius-lg: 12px;
+  --td-radius-pill: 9999px;
+
+  /* Shadows */
+  --td-shadow-xs: 0 1px 2px rgba(0, 26, 51, 0.10);
+  --td-shadow-sm: 0 2px 6px rgba(0, 26, 51, 0.14);
+  --td-shadow-md: 0 4px 12px rgba(0, 26, 51, 0.18);
+  --td-shadow-lg: 0 10px 28px rgba(0, 26, 51, 0.28);
+  --td-shadow-dot: 0 2px 4px rgba(0, 0, 0, 0.22);
+
+  /* Layout */
+  --td-container-max: 1280px;
+  --td-gutter-mobile: 12px;
+  --td-gutter-desktop: 24px;
+}
+
+/* Category Themes (Light AAA >= 7.8:1) */
+[data-theme="moda"] {
+  --td-theme-header-bg: #942F00;
+  --td-theme-header-fg: #FFFFFF;
+}
+[data-theme="casa"] {
+  --td-theme-header-bg: #FCAF17;
+  --td-theme-header-fg: #001F3A;
+  --td-subbar-bg: rgba(0, 31, 58, 0.12);
+}
+[data-theme="saude"] {
+  --td-theme-header-bg: #005756;
+  --td-theme-header-fg: #FFFFFF;
+}
+
+/* ==========================================================================
+   MODO ESCURO WCAG AAA (data-color-mode="dark")
+   ========================================================================== */
+[data-color-mode="dark"] {
+  --td-color-navy: #7DD3FC;      /* Headings em modo escuro (>= 10.4:1) */
+  --td-color-blue: #56B8F5;
+  --td-color-teal: #5EEAD4;
+  --td-color-orange: #FFB088;
+  --td-color-amber: #FDE047;
+
+  --td-color-white: #0D1B2A;
+  --td-color-canvas: #060E18;
+  --td-surface: #0D1B2A;
+  --td-surface-subtle: #14263B;
+  --td-border: #5A7D9E;
+  --td-border-subtle: #3B5773;
+  --td-color-border-light: #3B5773;
+
+  --td-text-primary: #F8FAFC;    /* 16.62:1 AAA */
+  --td-text-secondary: #CBD5E1;  /* 11.72:1 AAA */
+  --td-text-muted: #B8C7D9;      /* 9.6:1 AAA */
+  --td-color-text-primary: #F8FAFC;
+  --td-color-text-secondary: #CBD5E1;
+  --td-color-text-muted: #B8C7D9;
+  --td-color-black: #F8FAFC;
+
+  --td-action-bg: #56B8F5;       /* 8.38:1 AAA c/ #041527 */
+  --td-action-fg: #041527;
+  --td-link: #7DD3FC;            /* 10.43:1 AAA */
+  --td-focus-ring: #7DD3FC;
+
+  --td-color-success: #86EFAC;   /* 12.39:1 AAA */
+  --td-color-success-bg: #052E16;
+  --td-color-error: #FECACA;     /* 12.50:1 AAA */
+  --td-color-error-dark: #FECACA;
+  --td-color-error-bg: #2D0A0E;
+  --td-color-info-bg: #14263B;
+  --td-gold-bg: #3D2800;
+  --td-gold-fg: #FDE047;
+
+  --td-theme-header-bg: #091524;
+  --td-theme-header-fg: #F8FAFC;
+  --td-subbar-bg: rgba(255, 255, 255, 0.06);
+  --td-chat-user-bg: #1E3A5F;
+  --td-chat-user-fg: #F8FAFC;
+
+  --td-shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --td-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.55);
+  --td-shadow-md: 0 4px 14px rgba(0, 0, 0, 0.65);
+  --td-shadow-lg: 0 12px 30px rgba(0, 0, 0, 0.78);
+}
+
+[data-color-mode="dark"][data-theme="moda"] {
+  --td-theme-header-bg: #4A1803;
+  --td-theme-header-fg: #FFD8C4;
+}
+[data-color-mode="dark"][data-theme="casa"] {
+  --td-theme-header-bg: #3D2800;
+  --td-theme-header-fg: #FDE047;
+}
+[data-color-mode="dark"][data-theme="saude"] {
+  --td-theme-header-bg: #042F2E;
+  --td-theme-header-fg: #99F6E4;
+}

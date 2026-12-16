@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 style="color:var(--td-color-navy); margin-top:24px;">Pagamento — Checkout Unificado (6 Etapas)</h1>
+
+<div class="td-stepper" aria-label="Progresso do checkout">
+  {% set labels = ['Voucher', 'Seguro', 'Endereço', 'Data', 'Pagamento', 'Resumo'] %}
+  {% for lbl in labels %}
+    <div class="td-step {% if loop.index < active_step %}done{% elif loop.index == active_step %}active{% endif %}">
+      <div class="td-step-dot">{% if loop.index < active_step %}✓{% else %}{{ loop.index }}{% endif %}</div>
+      <span>{{ lbl }}</span>
+    </div>
+  {% endfor %}
+</div>
+
+{% if order_result %}
+  {% if order_result.pedido.status_pedido == 'ERRO_PAGTO' %}
+    <div class="td-alert-error" role="alert" style="margin-bottom:20px;">
+      <h2 style="margin:0 0 8px 0;">⚠ Pagamento com Bitcoin Não Concluído</h2>
+      <p><strong>A transação com Bitcoin não foi concluída.</strong> Verifique os seguintes pontos:</p>
+      <ul>
+        {% for err in order_result.erros %}
+          <li>{{ err }}</li>
+        {% endfor %}
+      </ul>
+      <a href="/checkout" class="td-btn td-btn-outlined" style="margin-top:10px;">CORRIGIR E TENTAR NOVAMENTE</a>
+    </div>
+  {% else %}
+    <div class="td-alert-success" role="status" style="margin-bottom:20px;">
+      <h2 style="margin:0 0 8px 0;">Compra Concluída com Sucesso!</h2>
+      <p style="margin:4px 0;">Pedido <strong>#{{ order_result.pedido.id_pedido }}</strong> • Seguro: <strong>{{ cart_summary.seguro.titulo }}</strong> • Total Final: <strong>R$ {{ "%.2f"|format(order_result.pedido.valor_total_final)|replace('.', ',') }}</strong></p>
+      <a href="/produto/kit-de-hortifruti-organico#avaliacoes" class="td-btn td-btn-primary" style="margin-top:10px;">AVALIAR PRODUTO (DIFERENCIAL 2)</a>
+    </div>
+  {% endif %}
+{% endif %}
+
+<div style="display:grid; grid-template-columns: 7fr 5fr; gap:24px; align-items:start;">
+  <div>
+    <section class="td-section">
+      <h2 style="margin:0 0 12px 0; color:var(--td-color-navy); font-size:18px;">1. Voucher &amp; Resumo do Item</h2>
+      <form action="/checkout/voucher" method="post" style="display:flex; gap:10px; margin-bottom:14px;">
+        <input type="text" name="codigo_voucher" value="{{ cart_summary.codigo_voucher | default('') }}" placeholder="Insira o número do Voucher (ex: TREVO35)" aria-label="Código do voucher" style="flex:1; padding:10px; min-height:44px;"/>
+        <button type="submit" class="td-btn td-btn-outlined">ADICIONAR VOUCHER</button>
+      </form>
+      {% if voucher_error %}
+        <div role="alert" style="color:var(--td-color-error); font-size:12px; font-weight:700; margin-bottom:10px;">{{ voucher_error }}</div>
+      {% endif %}
+      <div class="td-subtle-box">
+        <strong>Valor Original (Produtos + Frete/Impostos):</strong> R$ {{ "%.2f"|format(cart_summary.totais.valor_original)|replace('.', ',') }}<br/>
+        <strong>Desconto{% if cart_summary.codigo_voucher %} ({{ cart_summary.codigo_voucher }}){% endif %}:</strong> - R$ {{ "%.2f"|format(cart_summary.totais.valor_desconto)|replace('.', ',') }}<br/>
+        <strong>{{ cart_summary.seguro.titulo }}:</strong> + R$ {{ "%.2f"|format(cart_summary.totais.valor_seguro)|replace('.', ',') }}<br/>
+        <strong style="font-size:18px; color:var(--td-color-navy);">Total Final: R$ {{ "%.2f"|format(cart_summary.totais.valor_total_final)|replace('.', ',') }}</strong>
+      </div>
+    </section>
+
+    <form action="/checkout/pay" method="post" class="td-section">
+      <h2 style="margin:0 0 12px 0; color:var(--td-color-navy); font-size:18px;">2. Escolha de Seguro (Radio Semântico)</h2>
+      {% for seg in insurances %}
+        <label class="td-subtle-box" style="display:flex; gap:10px; margin-bottom:8px; cursor:pointer;">
+          <input type="radio" name="codigo_seguro" value="{{ seg.codigo }}" {% if seg.codigo == cart_summary.seguro.codigo %}checked{% endif %}/>
+          <div>
+            <strong>{{ seg.titulo }} ({{ seg.percentual_taxa|int }}%)</strong>
+            <div class="td-muted" style="font-size:12px;">{{ seg.descricao }}</div>
+          </div>
+        </label>
+      {% endfor %}
+
+      <h2 style="margin:18px 0 12px 0; color:var(--td-color-navy); font-size:18px;">3. Endereço &amp; Data de Entrega</h2>
+      {% for addr in addresses %}
+        <label class="td-subtle-box" style="display:flex; gap:10px; margin-bottom:8px; cursor:pointer;">
+          <input type="radio" name="id_endereco" value="{{ addr.id_endereco }}" {% if loop.first %}checked{% endif %}/>
+          <div style="font-size:13px;">
+            <strong>{{ addr.apelido }} — {{ addr.nome_destinatario }}</strong><br/>
+            {{ addr.logradouro }}, {{ addr.numero }} — {{ addr.bairro }} — {{ addr.cidade }}/{{ addr.uf }} — CEP {{ addr.cep_codigo }}<br/>
+            <span style="color:var(--td-link); font-weight:700;">Data Prevista: Amanhã (8:00 às 18:00 horas)</span>
+          </div>
+        </label>
+      {% endfor %}
+
+      <h2 style="margin:18px 0 12px 0; color:var(--td-color-navy); font-size:18px;">4. Forma de Pagamento &amp; Parcelamento</h2>
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <label class="td-subtle-box" style="cursor:pointer;">
+          <input type="radio" name="codigo_meio" value="CARTAO_CREDITO" checked/> <strong>Cartão de Crédito (MasterCard •••• 0005 — até 5x sem juros)</strong>
+        </label>
+        <div style="padding-left:26px;">
+          <select name="numero_parcelas" aria-label="Parcelamento" style="width:100%; padding:8px; min-height:44px;">
+            {% for opt in installments %}
+              <option value="{{ opt.numero_parcelas }}" {% if opt.numero_parcelas == 5 %}selected{% endif %}>{{ opt.label }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <label class="td-subtle-box" style="cursor:pointer;">
+          <input type="radio" name="codigo_meio" value="PIX"/> <strong>Pagamento via PIX</strong> — Pague rápido em minutos sem taxas!
+        </label>
+        <label class="td-subtle-box" style="cursor:pointer;">
+          <input type="radio" name="codigo_meio" value="BITCOIN"/> <strong>Pagamento via Bitcoin</strong> — {{ btc_amount }} BTC (taxa US$ 0,05)
+        </label>
+        <label style="font-size:12px; color:var(--td-color-error); padding-left:26px; font-weight:700;">
+          <input type="checkbox" name="simulate_btc_error" value="1"/> Simular erro de transação Bitcoin (Fluxo Alternativo)
+        </label>
+      </div>
+
+      <button type="submit" class="td-btn td-btn-primary td-btn-full" style="margin-top:20px;">EFETUAR PAGAMENTO</button>
+    </form>
+  </div>
+
+  <aside class="td-section">
+    <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
+      <img src="/static/img/trevobot.png" alt="Assistente Digital TrevoBot" width="44" height="50" style="object-fit:contain;"/>
+      <div>
+        <h2 style="margin:0; color:var(--td-color-navy); font-size:18px;">Assistente Digital (TrevoBot)</h2>
+        <span class="td-muted" style="font-size:12px;">Ativo em todas as etapas do pagamento</span>
+      </div>
+    </div>
+    <div id="botHistory">
+      <div class="td-chat-bot">Olá! Precisa de ajuda com o pagamento ou dúvidas sobre o produto?</div>
+      {% if bot_reply %}
+        <div class="td-chat-user">{{ bot_user_msg }}</div>
+        <div class="td-chat-bot">{{ bot_reply.resposta }}</div>
+        {% if bot_reply.voucher_sugerido %}
+          <button type="button" class="td-btn td-btn-outlined" style="font-size:11px; margin-bottom:10px;" onclick="copyBotVoucher('{{ bot_reply.voucher_sugerido }}'); this.textContent='VOUCHER {{ bot_reply.voucher_sugerido }} COPIADO!';">
+            COPIAR NÚMERO DE VOUCHER ({{ bot_reply.voucher_sugerido }})
+          </button>
+        {% endif %}
+      {% endif %}
+    </div>
+    <form action="/checkout/bot" method="post" style="display:flex; gap:8px; margin-top:12px;">
+      <input type="text" name="mensagem" value="Tem desconto para pagamento no cartão?" aria-label="Pergunta ao TrevoBot" style="flex:1; padding:9px; min-height:44px;"/>
+      <button type="submit" class="td-btn td-btn-navy" style="font-size:11px;">ENVIAR</button>
+    </form>
+  </aside>
+</div>
+{% endblock %}

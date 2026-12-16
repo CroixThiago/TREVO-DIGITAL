@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/store.json
+data/store.tmp
+data/trevo_digital.db
+*.log
+.DS_Store
+Thumbs.db
+buildozer/
+bin/
+.buildozer/

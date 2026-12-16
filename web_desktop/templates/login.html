@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="td-login-card" aria-label="Acesso à conta TrevoDigital">
+  <img src="/static/img/logo-trevo.png" alt="Logo TrevoDigital" width="84" height="76" style="object-fit:contain;"/>
+  <h1 style="font-family:var(--td-font-brand); margin:8px 0 22px 0; font-size:34px; color:#FFFFFF;">TrevoDigital</h1>
+
+  {% if error_msg %}
+    <div class="td-alert-error" role="alert" style="margin-bottom:16px; font-size:13px; font-weight:700; padding:10px; text-align:left;">{{ error_msg }}</div>
+  {% endif %}
+
+  <form action="/login" method="post" style="display:flex; flex-direction:column; gap:12px; text-align:left;">
+    <label for="loginEmail" style="font-size:12px; font-weight:700; color:#F8FAFC;">E-mail</label>
+    <div class="td-login-input-wrap">
+      <span aria-hidden="true" style="font-size:16px;">✉</span>
+      <input id="loginEmail" type="email" name="email" value="jairo.msd@hotmail.com" required placeholder="Digite seu e-mail"/>
+    </div>
+
+    <label for="loginPass" style="font-size:12px; font-weight:700; color:#F8FAFC;">Senha</label>
+    <div class="td-login-input-wrap">
+      <span aria-hidden="true" style="font-size:16px;">🔒</span>
+      <input id="loginPass" type="password" name="password" value="trevo123" required placeholder="Digite sua senha"/>
+      <button type="button" onclick="var i=document.getElementById('loginPass'); i.type=(i.type==='password'?'text':'password');" aria-label="Mostrar ou ocultar senha" style="background:none; border:none; color:inherit; cursor:pointer; font-size:16px; min-width:34px; min-height:34px;">👁</button>
+    </div>
+
+    <div style="display:flex; justify-content:space-between; font-size:12px; margin-top:2px;">
+      <a href="/login#biometria" style="color:#7DD3FC;">Esqueci minha senha</a>
+      <a href="/login#personas" style="color:#7DD3FC;">Criar Conta</a>
+    </div>
+
+    <button type="submit" class="td-btn td-btn-primary td-btn-full" style="margin-top:8px; background:#56B8F5; color:#041527;">ACESSAR CONTA</button>
+  </form>
+
+  <!-- 3 Botões OAuth idênticos à assets/login.png -->
+  <div class="td-social-oauth" aria-label="Login com provedores sociais">
+    <form action="/login/oauth/google" method="post">
+      <button type="submit" class="td-social-btn" style="width:100%;">
+        <span style="font-size:22px; font-weight:700;">G</span>
+        <span>Conta Google</span>
+      </button>
+    </form>
+    <form action="/login/oauth/apple" method="post">
+      <button type="submit" class="td-social-btn" style="width:100%;">
+        <span style="font-size:22px; font-weight:700;"></span>
+        <span>Conta Apple</span>
+      </button>
+    </form>
+    <form action="/login/oauth/microsoft" method="post">
+      <button type="submit" class="td-social-btn" style="width:100%;">
+        <span style="font-size:20px; font-weight:700;">⊞</span>
+        <span>Conta Microsoft</span>
+      </button>
+    </form>
+  </div>
+
+  <form id="biometria" action="/login/biometric" method="post" style="margin-top:18px;">
+    <input type="hidden" name="email" value="jairo.msd@hotmail.com"/>
+    <button type="submit" style="background:none; border:none; color:#F8FAFC; font-weight:700; font-size:13px; text-decoration:underline; cursor:pointer; min-height:44px;">
+      Deseja usar reconhecimento facial ou digital?
+    </button>
+  </form>
+
+  <div id="personas" style="margin-top:18px; padding-top:14px; border-top:1px solid rgba(255,255,255,0.28); text-align:left; font-size:12px;">
+    <strong style="color:#F8FAFC; display:block; margin-bottom:8px;">Trocar Persona Demo (RBAC L1–L5):</strong>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+      <form action="/login" method="post"><input type="hidden" name="email" value="jairo.msd@hotmail.com"/><input type="hidden" name="password" value="trevo123"/><button type="submit" class="td-btn td-btn-outlined td-btn-full" style="font-size:11px; padding:8px;">L1 Cliente (Jairo)</button></form>
+      <form action="/login" method="post"><input type="hidden" name="email" value="contato@palmiervert.eco"/><input type="hidden" name="password" value="palmier123"/><button type="submit" class="td-btn td-cat-casa-e-decoracao td-btn-full" style="font-size:11px; padding:8px; min-height:44px;">L3 Vendedor Ouro</button></form>
+      <form action="/login" method="post"><input type="hidden" name="email" value="marina.audit@trevodigital.com.br"/><input type="hidden" name="password" value="audit123"/><button type="submit" class="td-btn td-cat-familia-e-saude td-btn-full" style="font-size:11px; padding:8px; min-height:44px;">L4 Auditoria (Marina)</button></form>
+      <form action="/login" method="post"><input type="hidden" name="email" value="admin@trevodigital.com.br"/><input type="hidden" name="password" value="admin#trevo"/><button type="submit" class="td-btn td-cat-moda-e-acessorios td-btn-full" style="font-size:11px; padding:8px; min-height:44px;">L5 Admin (Rafael)</button></form>
+    </div>
+  </div>
+</section>
+{% endblock %}

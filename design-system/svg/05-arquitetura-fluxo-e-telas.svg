@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+
+  <defs>
+    <filter id="shadow-xs" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#003461" flood-opacity="0.09"/>
+    </filter>
+    <filter id="shadow-sm" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#003461" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-md" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#003461" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadow-lg" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#003461" flood-opacity="0.24"/>
+    </filter>
+    <linearGradient id="clover-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE300"/>
+      <stop offset="55%" stop-color="#6AC41A"/>
+      <stop offset="100%" stop-color="#399E1A"/>
+    </linearGradient>
+    <linearGradient id="clover-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF000"/>
+      <stop offset="60%" stop-color="#D4E100"/>
+      <stop offset="100%" stop-color="#9AC800"/>
+    </linearGradient>
+    <linearGradient id="clover-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80D400"/>
+      <stop offset="60%" stop-color="#4AB818"/>
+      <stop offset="100%" stop-color="#2B8A14"/>
+    </linearGradient>
+    <linearGradient id="bot-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#003461"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0083CA"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D32F2F"/>
+    </marker>
+  </defs>
+
+
+  <!-- Board Background -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#F4F6F8"/>
+  <!-- Top Institutional Bar -->
+  <rect x="0" y="0" width="1600" height="86" fill="#003461"/>
+  <rect x="0" y="83" width="1600" height="3" fill="#0083CA"/>
+  
+  <g transform="translate(34, 17) scale(0.52)">
+    <!-- Top Leaf -->
+    <path d="M52,46 C44,35 34,23 36,12 C38,2 50,-2 60,4 C70,10 71,24 62,38 C58,44 54,47 52,46 Z" fill="url(#clover-top)"/>
+    <path d="M52,46 C50,34 52,18 60,4 C68,12 68,26 59,39 Z" fill="#45A817" opacity="0.65"/>
+    <!-- Bottom Left Leaf -->
+    <path d="M47,50 C34,47 18,49 10,60 C2,71 5,86 18,90 C30,94 40,86 35,72 C32,63 39,55 47,50 Z" fill="url(#clover-left)"/>
+    <path d="M47,50 C37,54 31,61 33,70 C28,63 29,55 47,50 Z" fill="#DCE8B6" opacity="0.7"/>
+    <!-- Bottom Right Leaf -->
+    <path d="M54,51 C66,46 83,51 90,64 C96,77 88,92 73,93 C58,94 48,82 52,66 C54,58 56,54 54,51 Z" fill="url(#clover-right)"/>
+    <path d="M56,57 C66,57 76,65 73,75 C70,83 59,82 56,73 C62,76 68,72 67,65 C66,61 60,59 56,57 Z" fill="#DCE8B6" opacity="0.85"/>
+  </g>
+
+  <text x="96" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#FFFFFF" letter-spacing="0.3">TrevoDigital</text>
+  <line x1="256" y1="20" x2="256" y2="66" stroke="#1E5282" stroke-width="1.5"/>
+  <text x="278" y="25" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#00AFAD" letter-spacing="1.4">DESIGN SYSTEM v1.0 • PRANCHA 05 / 06</text>
+  <text x="278" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#FFFFFF">Arquitetura de Fluxo E2E (18 Telas), Versão Desktop &amp; Auditoria UX</text>
+  <text x="278" y="68" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Mapeamento completo da jornada do usuário e decisões escaláveis de produto</text>
+  <rect x="1156" y="27" width="408" height="32" rx="16" fill="#0A457A" stroke="#0083CA" stroke-width="1"/>
+  <text x="1360" y="47" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">FLUXO COMPLETO  •  MOBILE + DESKTOP</text>
+
+<rect x="40" y="106" width="1520" height="672" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">1. Fluxo End-to-End do E-commerce Trevo Digital (Telas em assets/ + Expansão Desktop)</text>
+  <line x1="62" y1="152" x2="1538" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1415.2" y="121" width="122.8" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1476.6" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">18 TELAS + WEB</text>
+<text x="64" y="176" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#0083CA" letter-spacing="0.8">FASE 1 • ENTRADA</text>
+<text x="332" y="176" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#0083CA" letter-spacing="0.8">FASE 2 • DESCOBERTA</text>
+<text x="600" y="176" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#0083CA" letter-spacing="0.8">FASE 3 • PRODUTO</text>
+<text x="868" y="176" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#0083CA" letter-spacing="0.8">FASE 4 • CHECKOUT (6 ETAPAS)</text>
+<text x="1276" y="176" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" fill="#0083CA" letter-spacing="0.8">FASE 5 • PÓS-COMPRA</text>
+<rect x="64" y="194" width="224" height="62" rx="8" fill="#F8FAFC" stroke="#003461" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="74" y="204" width="42" height="18" rx="9" fill="#003461"/><text x="95" y="216.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">T01</text><text x="124" y="217" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Splash Screen</text><text x="76" y="240" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Fundo #003461 + Símbolo Trevo</text>
+<rect x="64" y="290" width="224" height="72" rx="8" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="74" y="300" width="42" height="18" rx="9" fill="#003461"/><text x="95" y="312.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">T02</text><text x="124" y="313" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Login / Social Auth</text><text x="76" y="336" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">E-mail, Google, Apple, MS + Bio</text>
+<rect x="64" y="396" width="224" height="64" rx="8" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="74" y="406" width="42" height="18" rx="9" fill="#003461"/><text x="95" y="418.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">T03</text><text x="124" y="419" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Digitar Senha</text><text x="76" y="442" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Teclado virtual + Toggle visibilidade</text>
+<line x1="176" y1="256" x2="176" y2="288" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<line x1="176" y1="362" x2="176" y2="394" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<rect x="332" y="194" width="224" height="74" rx="8" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="342" y="204" width="42" height="18" rx="9" fill="#003461"/><text x="363" y="216.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">T04</text><text x="392" y="217" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Home Mobile</text><text x="344" y="240" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Grid 2-col • Principais e Últimas</text>
+<rect x="332" y="302" width="224" height="74" rx="8" fill="#FFF7F3" stroke="#F26522" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="342" y="312" width="42" height="18" rx="9" fill="#F26522"/><text x="363" y="324.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">T05</text><text x="392" y="325" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Tema Moda (#F26522)</text><text x="344" y="348" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Header laranja dinâmico por categoria</text>
+<rect x="332" y="410" width="224" height="74" rx="8" fill="#EBF5FC" stroke="#003461" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="342" y="420" width="42" height="18" rx="9" fill="#0083CA"/><text x="363" y="432.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">WEB</text><text x="392" y="433" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Home Desktop 12-Col</text><text x="344" y="456" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Grid 4-col + Paginação SEO (?page=N)</text>
+<line x1="288" y1="326" x2="330" y2="231" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<line x1="444" y1="268" x2="444" y2="300" stroke="#F26522" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+<line x1="444" y1="376" x2="444" y2="408" stroke="#0083CA" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-blue)"/>
+<rect x="600" y="194" width="224" height="108" rx="8" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="610" y="204" width="42" height="18" rx="9" fill="#003461"/><text x="631" y="216.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">T06</text><text x="660" y="217" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Tela de Produto</text><text x="612" y="240" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Diferencial 1: Galeria, Nível Ouro,</text>
+<text x="612" y="256" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Parcelas, CEP, Specs Blockchain,</text>
+<text x="612" y="272" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Feedback e CTAs Comprar/Carrinho.</text>
+<rect x="600" y="338" width="224" height="80" rx="8" fill="#F8FAFC" stroke="#00AFAD" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="610" y="348" width="42" height="18" rx="9" fill="#00AFAD"/><text x="631" y="360.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">BOT</text><text x="660" y="361" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">TrevoBot (Etapa 1 Alt)</text><text x="612" y="384" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Chat contextual libera cupom</text>
+<text x="612" y="401" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">Voucher: TREVO35 (35% OFF)</text>
+<line x1="556" y1="231" x2="598" y2="231" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<line x1="712" y1="302" x2="712" y2="336" stroke="#00AFAD" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+<rect x="868" y="194" width="176" height="62" rx="8" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="878" y="204" width="42" height="18" rx="9" fill="#003461"/><text x="899" y="216.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">E01</text><text x="928" y="217" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Seguro</text><text x="880" y="240" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Completo 5% / Básico 3%</text>
+<rect x="868" y="276" width="176" height="62" rx="8" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="878" y="286" width="42" height="18" rx="9" fill="#003461"/><text x="899" y="298.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">E02</text><text x="928" y="299" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Endereço</text><text x="880" y="322" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Seleção + Alterar local</text>
+<rect x="868" y="358" width="176" height="62" rx="8" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="878" y="368" width="42" height="18" rx="9" fill="#003461"/><text x="899" y="380.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">E03</text><text x="928" y="381" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Data Entrega</text><text x="880" y="404" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Data prevista + Horário</text>
+<rect x="868" y="440" width="176" height="66" rx="8" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="878" y="450" width="42" height="18" rx="9" fill="#003461"/><text x="899" y="462.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">E04</text><text x="928" y="463" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Meio de Pagto</text><text x="880" y="486" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">PIX, BTC, Boleto, Cartões</text>
+<rect x="1068" y="194" width="176" height="62" rx="8" fill="#FFFFFF" stroke="#00AFAD" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="1078" y="204" width="42" height="18" rx="9" fill="#00AFAD"/><text x="1099" y="216.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">E5A</text><text x="1128" y="217" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">PIX Copia/Cola</text><text x="1080" y="240" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Código BCB instantâneo</text>
+<rect x="1068" y="276" width="176" height="62" rx="8" fill="#FFFFFF" stroke="#FCAF17" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="1078" y="286" width="42" height="18" rx="9" fill="#FCAF17"/><text x="1099" y="298.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">E5B</text><text x="1128" y="299" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Bitcoin (BTC)</text><text x="1080" y="322" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">R$ 269,39 → 0.082 BTC</text>
+<rect x="1068" y="358" width="176" height="62" rx="8" fill="#FFFFFF" stroke="#0083CA" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="1078" y="368" width="42" height="18" rx="9" fill="#003461"/><text x="1099" y="380.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">E5C</text><text x="1128" y="381" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Cartão Crédito</text><text x="1080" y="404" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">1x-5x s/juros • 6x-11x</text>
+<rect x="1068" y="440" width="176" height="66" rx="8" fill="#EBF5FC" stroke="#003461" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="1078" y="450" width="42" height="18" rx="9" fill="#003461"/><text x="1099" y="462.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">E06</text><text x="1128" y="463" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Resumo Final</text><text x="1080" y="486" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Revisão + Efetuar Pagto</text>
+<line x1="824" y1="225" x2="866" y2="225" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<line x1="956" y1="256" x2="956" y2="274" stroke="#003461" stroke-width="1.6" marker-end="url(#arrow-navy)"/>
+<line x1="956" y1="338" x2="956" y2="356" stroke="#003461" stroke-width="1.6" marker-end="url(#arrow-navy)"/>
+<line x1="956" y1="420" x2="956" y2="438" stroke="#003461" stroke-width="1.6" marker-end="url(#arrow-navy)"/>
+<path d="M1044,472 L1056,472 L1056,225 L1066,225" fill="none" stroke="#0083CA" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+<path d="M1056,307 L1066,307" fill="none" stroke="#0083CA" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+<path d="M1056,389 L1066,389" fill="none" stroke="#0083CA" stroke-width="1.4" marker-end="url(#arrow-blue)"/>
+<line x1="1156" y1="420" x2="1156" y2="438" stroke="#003461" stroke-width="1.6" marker-end="url(#arrow-navy)"/>
+<rect x="1276" y="194" width="260" height="86" rx="8" fill="#E6F4EA" stroke="#1E8E3E" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="1286" y="204" width="42" height="18" rx="9" fill="#1E8E3E"/><text x="1307" y="216.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">OK</text><text x="1336" y="217" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Compra Concluída!</text><text x="1288" y="240" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Modal de Sucesso (#0083CA) com</text>
+<text x="1288" y="256" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#1E8E3E">resumo do Kit, Seguro e R$ 269,39.</text>
+<rect x="1276" y="314" width="260" height="86" rx="8" fill="#EBF5FC" stroke="#003461" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="1286" y="324" width="42" height="18" rx="9" fill="#003461"/><text x="1307" y="336.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">D2</text><text x="1336" y="337" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Modal Avaliação Web</text><text x="1288" y="360" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Diferencial 2: 5 estrelas, tags</text>
+<text x="1288" y="376" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#003461">sustentáveis, foto e comentário.</text>
+<rect x="1276" y="440" width="260" height="96" rx="8" fill="#FDECEA" stroke="#D32F2F" stroke-width="1.6" filter="url(#shadow-xs)"/><rect x="1286" y="450" width="42" height="18" rx="9" fill="#D32F2F"/><text x="1307" y="462.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">ERR</text><text x="1336" y="463" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Erro Bitcoin (Alt)</text><text x="1288" y="486" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Modal #D32F2F: saldo, endereço</text>
+<text x="1288" y="502" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#5D1010">ou rede blockchain + CTA</text>
+<text x="1288" y="518" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0083CA">CORRIGIR E TENTAR NOVAMENTE.</text>
+<path d="M1244,468 L1260,468 L1260,237 L1274,237" fill="none" stroke="#1E8E3E" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+<line x1="1406" y1="280" x2="1406" y2="312" stroke="#003461" stroke-width="1.6" marker-end="url(#arrow-navy)"/>
+<line x1="1244" y1="484" x2="1274" y2="484" stroke="#D32F2F" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-red)"/>
+<path d="M1406,536 L1406,564 L956,564 L956,508" fill="none" stroke="#D32F2F" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow-red)"/>
+<text x="1180" y="556" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D32F2F" text-anchor="middle">Fluxo de Recuperação → Volta para Escolha de Pagamento (E04 / E5B)</text>
+<rect x="64" y="596" width="1472" height="154" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="86" y="624" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#003461">Resumo Técnico de Escalabilidade (SEO • Fluidez • Reuso)</text>
+<rect x="86" y="644" width="340" height="86" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<rect x="86" y="644" width="6" height="86" rx="3" fill="#0083CA"/>
+<text x="104" y="666" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">SEO Estrutural</text>
+<text x="104" y="685" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">URLs limpas (/categoria/produto), tags H1-H3</text>
+<text x="104" y="700" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">únicas, JSON-LD Product/Offer e Paginação Web</text>
+<text x="104" y="715" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">indexável.</text>
+<rect x="446" y="644" width="340" height="86" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<rect x="446" y="644" width="6" height="86" rx="3" fill="#00AFAD"/>
+<text x="464" y="666" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Fluidez de Jornada</text>
+<text x="464" y="685" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Checkout modular em 6 etapas com recálculo em</text>
+<text x="464" y="700" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">tempo real (Voucher TREVO35 + Seguro +</text>
+<text x="464" y="715" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Parcelas).</text>
+<rect x="806" y="644" width="340" height="86" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<rect x="806" y="644" width="6" height="86" rx="3" fill="#F26522"/>
+<text x="824" y="666" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Reuso por Tokens</text>
+<text x="824" y="685" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">100% dos componentes adaptam tema por categoria</text>
+<text x="824" y="700" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">(#003461 / #F26522 / #FCAF17) via data-theme.</text>
+<rect x="1166" y="644" width="340" height="86" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<rect x="1166" y="644" width="6" height="86" rx="3" fill="#003461"/>
+<text x="1184" y="666" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Escala Global (15+ Países)</text>
+<text x="1184" y="685" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Suporte a múltiplas moedas (BRL, USD, BTC),</text>
+<text x="1184" y="700" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">idiomas e métodos locais (PIX, Cartões, Cripto).</text>
+<rect x="40" y="798" width="1520" height="278" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="830" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">2. Síntese da Auditoria UI/UX (Revisão do Wireframe &amp; Protótipos)</text>
+  <line x1="62" y1="844" x2="1538" y2="844" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1357.6" y="813" width="180.4" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1447.8" y="828" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">QUALIDADE &amp; GOVERNANÇA</text>
+<rect x="64" y="866" width="352" height="184" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="80" y="882" width="32" height="6" rx="3" fill="#1E8E3E"/>
+<text x="80" y="914" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#003461">1. Contraste WCAG AA</text>
+<text x="80" y="942" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">Corrigido texto branco sobre #FCAF17 e</text>
+<text x="80" y="962" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">#00AFAD para #003461, garantindo leitura em</text>
+<text x="80" y="982" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">ambientes externos.</text>
+<rect x="436" y="866" width="352" height="184" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="452" y="882" width="32" height="6" rx="3" fill="#0083CA"/>
+<text x="452" y="914" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#003461">2. Zona Segura do TrevoBot</text>
+<text x="452" y="942" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">Adicionado padding-bottom: 88px para o</text>
+<text x="452" y="962" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">mascote FAB não cobrir botões (ESCOLHER</text>
+<text x="452" y="982" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">OUTRO ENDEREÇO / EDITAR DADOS).</text>
+<rect x="808" y="866" width="352" height="184" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="824" y="882" width="32" height="6" rx="3" fill="#00AFAD"/>
+<text x="824" y="914" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#003461">3. Semântica Radio vs Checkbox</text>
+<text x="824" y="942" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">Radio buttons adotados para escolhas</text>
+<text x="824" y="962" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">exclusivas (Seguro, Endereço, Data,</text>
+<text x="824" y="982" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">Parcelas); Checkboxes apenas p/ filtros.</text>
+<rect x="1180" y="866" width="352" height="184" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1196" y="882" width="32" height="6" rx="3" fill="#F26522"/>
+<text x="1196" y="914" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#003461">4. Glossário &amp; Microcopy</text>
+<text x="1196" y="942" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">Corrigidos &#x27;Número Mascado&#x27;→&#x27;Mascarado&#x27;,</text>
+<text x="1196" y="962" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">&#x27;RS&#x27;→&#x27;R$&#x27;, e rótulo &#x27;Parcelas sem Juros&#x27; no</text>
+<text x="1196" y="982" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#475569">bloco 1x–5x.</text>
+
+  <line x1="40" y1="1096" x2="1560" y2="1096" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="40" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#64748B">Trevo Digital Design System v1.0.0 — Estrutura escalável para SEO, Fluidez e Reuso (15+ países)</text>
+  <text x="1560" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461" text-anchor="end">Prancha 05 — Arquitetura de Fluxo E2E &amp; Auditoria UX</text>
+
+</svg>

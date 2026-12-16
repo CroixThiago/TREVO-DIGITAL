@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+
+  <defs>
+    <filter id="shadow-xs" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#003461" flood-opacity="0.09"/>
+    </filter>
+    <filter id="shadow-sm" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#003461" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-md" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#003461" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadow-lg" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#003461" flood-opacity="0.24"/>
+    </filter>
+    <linearGradient id="clover-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE300"/>
+      <stop offset="55%" stop-color="#6AC41A"/>
+      <stop offset="100%" stop-color="#399E1A"/>
+    </linearGradient>
+    <linearGradient id="clover-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF000"/>
+      <stop offset="60%" stop-color="#D4E100"/>
+      <stop offset="100%" stop-color="#9AC800"/>
+    </linearGradient>
+    <linearGradient id="clover-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80D400"/>
+      <stop offset="60%" stop-color="#4AB818"/>
+      <stop offset="100%" stop-color="#2B8A14"/>
+    </linearGradient>
+    <linearGradient id="bot-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#003461"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0083CA"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D32F2F"/>
+    </marker>
+  </defs>
+
+
+  <!-- Board Background -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#F4F6F8"/>
+  <!-- Top Institutional Bar -->
+  <rect x="0" y="0" width="1600" height="86" fill="#003461"/>
+  <rect x="0" y="83" width="1600" height="3" fill="#0083CA"/>
+  
+  <g transform="translate(34, 17) scale(0.52)">
+    <!-- Top Leaf -->
+    <path d="M52,46 C44,35 34,23 36,12 C38,2 50,-2 60,4 C70,10 71,24 62,38 C58,44 54,47 52,46 Z" fill="url(#clover-top)"/>
+    <path d="M52,46 C50,34 52,18 60,4 C68,12 68,26 59,39 Z" fill="#45A817" opacity="0.65"/>
+    <!-- Bottom Left Leaf -->
+    <path d="M47,50 C34,47 18,49 10,60 C2,71 5,86 18,90 C30,94 40,86 35,72 C32,63 39,55 47,50 Z" fill="url(#clover-left)"/>
+    <path d="M47,50 C37,54 31,61 33,70 C28,63 29,55 47,50 Z" fill="#DCE8B6" opacity="0.7"/>
+    <!-- Bottom Right Leaf -->
+    <path d="M54,51 C66,46 83,51 90,64 C96,77 88,92 73,93 C58,94 48,82 52,66 C54,58 56,54 54,51 Z" fill="url(#clover-right)"/>
+    <path d="M56,57 C66,57 76,65 73,75 C70,83 59,82 56,73 C62,76 68,72 67,65 C66,61 60,59 56,57 Z" fill="#DCE8B6" opacity="0.85"/>
+  </g>
+
+  <text x="96" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#FFFFFF" letter-spacing="0.3">TrevoDigital</text>
+  <line x1="256" y1="20" x2="256" y2="66" stroke="#1E5282" stroke-width="1.5"/>
+  <text x="278" y="25" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#00AFAD" letter-spacing="1.4">DESIGN SYSTEM v1.0 • PRANCHA 16 / 16</text>
+  <text x="278" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#FFFFFF">Arquitetura do Painel Administrativo (/admin), Rotas &amp; Governança L5</text>
+  <text x="278" y="68" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Console Web Desktop + Tela Mobile Kivy + 10 Endpoints REST protegidos por AccessControlGuard</text>
+  <rect x="1156" y="27" width="408" height="32" rx="16" fill="#0A457A" stroke="#0083CA" stroke-width="1"/>
+  <text x="1360" y="47" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">L5 ADMIN  •  L4 AUDITORIA  •  17 PERMISSÕES</text>
+
+<rect x="40" y="106" width="920" height="970" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">1. Protótipo Estrutural do Painel Administrativo (/admin)</text>
+  <line x1="62" y1="152" x2="938" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="786.4" y="121" width="151.6" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="862.2" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">WEB + MOBILE ADMIN</text>
+<rect x="64" y="168" width="872" height="54" rx="6" fill="#003461"/>
+
+  <g transform="translate(78, 178) scale(0.32)">
+    <!-- Top Leaf -->
+    <path d="M52,46 C44,35 34,23 36,12 C38,2 50,-2 60,4 C70,10 71,24 62,38 C58,44 54,47 52,46 Z" fill="url(#clover-top)"/>
+    <path d="M52,46 C50,34 52,18 60,4 C68,12 68,26 59,39 Z" fill="#45A817" opacity="0.65"/>
+    <!-- Bottom Left Leaf -->
+    <path d="M47,50 C34,47 18,49 10,60 C2,71 5,86 18,90 C30,94 40,86 35,72 C32,63 39,55 47,50 Z" fill="url(#clover-left)"/>
+    <path d="M47,50 C37,54 31,61 33,70 C28,63 29,55 47,50 Z" fill="#DCE8B6" opacity="0.7"/>
+    <!-- Bottom Right Leaf -->
+    <path d="M54,51 C66,46 83,51 90,64 C96,77 88,92 73,93 C58,94 48,82 52,66 C54,58 56,54 54,51 Z" fill="url(#clover-right)"/>
+    <path d="M56,57 C66,57 76,65 73,75 C70,83 59,82 56,73 C62,76 68,72 67,65 C66,61 60,59 56,57 Z" fill="#DCE8B6" opacity="0.85"/>
+  </g>
+
+<text x="118" y="201" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#FFFFFF">TrevoDigital</text>
+<text x="242" y="200" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#00AFAD">PAINEL ADMINISTRATIVO &amp; GOVERNANÇA RBAC</text>
+<rect x="760" y="180" width="160" height="28" rx="14" fill="#F26522"/>
+<text x="840" y="198" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">L5: Rafael (ADMIN)</text>
+<rect x="64" y="238" width="206" height="74" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="64" y="238" width="206" height="5" rx="2.5" fill="#003461"/>
+<text x="76" y="264" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#64748B">USUÁRIOS &amp; LOJAS</text>
+<text x="76" y="292" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#003461">5 (2 lojas)</text>
+<rect x="286" y="238" width="206" height="74" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="286" y="238" width="206" height="5" rx="2.5" fill="#1E8E3E"/>
+<text x="298" y="264" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#64748B">PEDIDOS &amp; RECEITA</text>
+<text x="298" y="292" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E8E3E">R$ 269,38</text>
+<rect x="508" y="238" width="206" height="74" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="508" y="238" width="206" height="5" rx="2.5" fill="#D32F2F"/>
+<text x="520" y="264" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#64748B">ERROS BITCOIN</text>
+<text x="520" y="292" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#D32F2F">3 logs (T60)</text>
+<rect x="730" y="238" width="206" height="74" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="730" y="238" width="206" height="5" rx="2.5" fill="#00AFAD"/>
+<text x="742" y="264" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#64748B">AUDITORIA (T71)</text>
+<text x="742" y="292" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#00AFAD">18 eventos</text>
+<rect x="64" y="330" width="428" height="270" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="80" y="354" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Gestão de Usuários &amp; Atribuição RBAC</text>
+<rect x="80" y="374" width="396" height="42" rx="5" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="92" y="392" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Jairo Bittencourt</text>
+<text x="92" y="407" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#64748B">CLIENTE (L1)</text>
+<rect x="380" y="383" width="84" height="24" rx="4" fill="#0083CA"/>
+<text x="422" y="399" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">ALTERAR</text>
+<rect x="80" y="426" width="396" height="42" rx="5" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="92" y="444" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">PalmierVert</text>
+<text x="92" y="459" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#64748B">VENDEDOR_OURO (L3)</text>
+<rect x="380" y="435" width="84" height="24" rx="4" fill="#0083CA"/>
+<text x="422" y="451" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">ALTERAR</text>
+<rect x="80" y="478" width="396" height="42" rx="5" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="92" y="496" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Marina Costa</text>
+<text x="92" y="511" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#64748B">SUPORTE_AUDITORIA (L4)</text>
+<rect x="380" y="487" width="84" height="24" rx="4" fill="#0083CA"/>
+<text x="422" y="503" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">ALTERAR</text>
+<rect x="80" y="530" width="396" height="42" rx="5" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="92" y="548" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Rafael Oliveira</text>
+<text x="92" y="563" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#64748B">ADMIN (L5)</text>
+<rect x="380" y="539" width="84" height="24" rx="4" fill="#0083CA"/>
+<text x="422" y="555" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">ALTERAR</text>
+<rect x="508" y="330" width="428" height="270" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="524" y="354" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Vouchers Promocionais &amp; Selo Nível Ouro</text>
+<rect x="524" y="372" width="268" height="32" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="534" y="392" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#475569">TREVO40  •  40% OFF</text>
+<rect x="802" y="372" width="118" height="32" rx="4" fill="#0083CA"/>
+<text x="861" y="392" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">SALVAR CUPOM</text>
+<rect x="524" y="420" width="120" height="26" rx="13" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="584" y="437" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461" text-anchor="middle">TREVO35 (35%)</text>
+<rect x="524" y="468" width="396" height="52" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="538" y="490" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">PalmierVert</text>
+<rect x="650" y="476" width="102" height="22" rx="4" fill="#FCAF17"/>
+<text x="701" y="491" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="800" fill="#003461" text-anchor="middle">★ NÍVEL OURO</text>
+<rect x="780" y="476" width="126" height="24" rx="4" fill="#FFFFFF" stroke="#0083CA"/>
+<text x="843" y="492" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0083CA" text-anchor="middle">MODERAR NÍVEL</text>
+<rect x="64" y="618" width="872" height="218" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="80" y="642" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">Trilha Imutável de Auditoria (T71) &amp; Erros Críticos de Pagamento (T60)</text>
+<rect x="80" y="660" width="840" height="32" rx="4" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="92" y="680" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#003461">jairo.msd@hotmail.com</text>
+<text x="310" y="680" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#475569">painel_admin:ACCESS</text>
+<text x="610" y="680" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#64748B">WEB_DESKTOP</text>
+<rect x="740" y="665" width="168" height="22" rx="11" fill="#FDECEA"/>
+<text x="824" y="679.5" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#D32F2F" text-anchor="middle">NEGADO (403)</text>
+<rect x="80" y="700" width="840" height="32" rx="4" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="92" y="720" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#003461">marina.audit@trevo...</text>
+<text x="310" y="720" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#475569">auditoria:READ</text>
+<text x="610" y="720" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#64748B">WEB_DESKTOP</text>
+<rect x="740" y="705" width="168" height="22" rx="11" fill="#E6F4EA"/>
+<text x="824" y="719.5" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">PERMITIDO (200)</text>
+<rect x="80" y="740" width="840" height="32" rx="4" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="92" y="760" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#003461">admin@trevodigital...</text>
+<text x="310" y="760" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#475569">vouchers:MANAGE</text>
+<text x="610" y="760" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#64748B">WEB_DESKTOP</text>
+<rect x="740" y="745" width="168" height="22" rx="11" fill="#E6F4EA"/>
+<text x="824" y="759.5" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">PERMITIDO (200)</text>
+<rect x="80" y="780" width="840" height="32" rx="4" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="92" y="800" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#003461">TX Bitcoin Falha (T60)</text>
+<text x="310" y="800" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#475569">SALDO_INSUFICIENTE / REDE_BLOCKCHAIN</text>
+<text x="610" y="800" font-family="Consolas, 'Courier New', monospace" font-size="9.5" fill="#64748B">CHECKOUT</text>
+<rect x="740" y="785" width="168" height="22" rx="11" fill="#FDECEA"/>
+<text x="824" y="799.5" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#5D1010" text-anchor="middle">ALERTA LOGADO</text>
+<rect x="64" y="854" width="872" height="196" rx="8" fill="#FDECEA" stroke="#D32F2F" stroke-width="1.5"/>
+<text x="84" y="882" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#5D1010">Comportamento de Bloqueio RBAC (HTTP 403 + Registro Automático em T71)</text>
+<text x="84" y="912" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#5D1010">• Se Visitante (L0), Cliente (L1) ou Vendedor (L2/L3) acessar /admin ou /api/v1/admin/*, o AccessControlGuard bloqueia com 403.</text>
+<text x="84" y="936" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#5D1010">• Se Auditoria (L4 — Marina) tentar alterar papéis, criar voucher ou moderar vendedor, recebe 403 mantendo leitura em logs e KPIs.</text>
+<text x="84" y="960" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#5D1010">• No App Mobile Kivy, AdminScreen só abre se ctrl.can_access_admin() retornar True; caso contrário permanece bloqueada.</text>
+<rect x="984" y="106" width="576" height="970" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="1006" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">2. APIs Admin (/api/v1/admin/*) &amp; 17 Permissões</text>
+  <line x1="1006" y1="152" x2="1538" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1422.4" y="121" width="115.60000000000001" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1480.2" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">RBAC GRANULAR</text>
+<rect x="1006" y="168" width="532" height="44" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1014" y="178" width="66" height="22" rx="4" fill="#003461"/>
+<text x="1047" y="192.5" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">GET</text>
+<text x="1090" y="188" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461">/api/v1/admin/dashboard</text>
+<text x="1090" y="203" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">KPIs globais da plataforma</text>
+<rect x="1454" y="179" width="74" height="20" rx="10" fill="#FFF1EB"/>
+<text x="1491" y="192.5" font-family="Consolas, 'Courier New', monospace" font-size="8.8" font-weight="700" fill="#F26522" text-anchor="middle">L4 / L5</text>
+<rect x="1006" y="222" width="532" height="44" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1014" y="232" width="66" height="22" rx="4" fill="#003461"/>
+<text x="1047" y="246.5" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">GET</text>
+<text x="1090" y="242" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461">/api/v1/admin/users</text>
+<text x="1090" y="257" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Lista usuários e papéis RBAC</text>
+<rect x="1454" y="233" width="74" height="20" rx="10" fill="#FFF1EB"/>
+<text x="1491" y="246.5" font-family="Consolas, 'Courier New', monospace" font-size="8.8" font-weight="700" fill="#F26522" text-anchor="middle">L5 ADMIN</text>
+<rect x="1006" y="276" width="532" height="44" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1014" y="286" width="66" height="22" rx="4" fill="#003461"/>
+<text x="1047" y="300.5" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">POST</text>
+<text x="1090" y="296" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461">/api/v1/admin/users/{id}/roles</text>
+<text x="1090" y="311" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Atribui / revoga perfis</text>
+<rect x="1454" y="287" width="74" height="20" rx="10" fill="#FFF1EB"/>
+<text x="1491" y="300.5" font-family="Consolas, 'Courier New', monospace" font-size="8.8" font-weight="700" fill="#F26522" text-anchor="middle">L5 ADMIN</text>
+<rect x="1006" y="330" width="532" height="44" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1014" y="340" width="66" height="22" rx="4" fill="#003461"/>
+<text x="1047" y="354.5" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">GET/POST</text>
+<text x="1090" y="350" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461">/api/v1/admin/vouchers</text>
+<text x="1090" y="365" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Cria/atualiza cupons (TREVO35)</text>
+<rect x="1454" y="341" width="74" height="20" rx="10" fill="#FFF1EB"/>
+<text x="1491" y="354.5" font-family="Consolas, 'Courier New', monospace" font-size="8.8" font-weight="700" fill="#F26522" text-anchor="middle">L5 ADMIN</text>
+<rect x="1006" y="384" width="532" height="44" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1014" y="394" width="66" height="22" rx="4" fill="#003461"/>
+<text x="1047" y="408.5" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">GET/POST</text>
+<text x="1090" y="404" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461">/api/v1/admin/sellers/{id}/level</text>
+<text x="1090" y="419" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Gerencia Selo Nível Ouro</text>
+<rect x="1454" y="395" width="74" height="20" rx="10" fill="#FFF1EB"/>
+<text x="1491" y="408.5" font-family="Consolas, 'Courier New', monospace" font-size="8.8" font-weight="700" fill="#F26522" text-anchor="middle">L5 ADMIN</text>
+<rect x="1006" y="438" width="532" height="44" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1014" y="448" width="66" height="22" rx="4" fill="#003461"/>
+<text x="1047" y="462.5" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">GET</text>
+<text x="1090" y="458" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461">/api/v1/admin/payment-errors</text>
+<text x="1090" y="473" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Erros Bitcoin / Gateways (T60)</text>
+<rect x="1454" y="449" width="74" height="20" rx="10" fill="#FFF1EB"/>
+<text x="1491" y="462.5" font-family="Consolas, 'Courier New', monospace" font-size="8.8" font-weight="700" fill="#F26522" text-anchor="middle">L4 / L5</text>
+<rect x="1006" y="492" width="532" height="44" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1014" y="502" width="66" height="22" rx="4" fill="#003461"/>
+<text x="1047" y="516.5" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">GET/DEL</text>
+<text x="1090" y="512" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461">/api/v1/admin/reviews</text>
+<text x="1090" y="527" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Modera avaliações impróprias</text>
+<rect x="1454" y="503" width="74" height="20" rx="10" fill="#FFF1EB"/>
+<text x="1491" y="516.5" font-family="Consolas, 'Courier New', monospace" font-size="8.8" font-weight="700" fill="#F26522" text-anchor="middle">L5 ADMIN</text>
+<rect x="1006" y="546" width="532" height="44" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1014" y="556" width="66" height="22" rx="4" fill="#003461"/>
+<text x="1047" y="570.5" font-family="Consolas, 'Courier New', monospace" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">GET</text>
+<text x="1090" y="566" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461">/api/v1/admin/audit</text>
+<text x="1090" y="581" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Trilha auditoria_acesso (T71)</text>
+<rect x="1454" y="557" width="74" height="20" rx="10" fill="#FFF1EB"/>
+<text x="1491" y="570.5" font-family="Consolas, 'Courier New', monospace" font-size="8.8" font-weight="700" fill="#F26522" text-anchor="middle">L4 / L5</text>
+<text x="1006" y="630" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">As 17 Permissões Granulares (Tabela T09 permissao)</text>
+<rect x="1006" y="644" width="532" height="398" rx="8" fill="#0F172A"/>
+<text x="1024" y="674" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#E2E8F0">01 vitrine:READ (L0–L5)        02 produto:READ (L0–L5)</text>
+<text x="1024" y="712" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#E2E8F0">03 produto:UPDATE (L2, L3, L5) 04 carrinho:WRITE (L1, L5)</text>
+<text x="1024" y="750" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#E2E8F0">05 trevobot:EXECUTE (L1, Bot)  06 checkout:EXECUTE (L1, L5)</text>
+<text x="1024" y="788" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#E2E8F0">07 pagamento:EXECUTE (L1, L5)  08 cartao_salvo:MANAGE (L1, L5)</text>
+<text x="1024" y="826" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#E2E8F0">09 avaliacao:CREATE (L1, L5)   10 auditoria:READ (L4, L5)</text>
+<text x="1024" y="864" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#E2E8F0">11 painel_admin:ACCESS (L4,L5) 12 usuarios:MANAGE (L5)</text>
+<text x="1024" y="902" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#E2E8F0">13 vouchers:MANAGE (L5)        14 vendedores:MODERATE (L5)</text>
+<text x="1024" y="940" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#E2E8F0">15 pagamentos_erro:READ (L4,5) 16 avaliacoes:MODERATE (L5)</text>
+<text x="1024" y="978" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#E2E8F0">17 parcelamento:MANAGE (L5)    Total: 7 Perfis RBAC em 4FN</text>
+
+  <line x1="40" y1="1096" x2="1560" y2="1096" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="40" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#64748B">Trevo Digital Design System v1.0.0 — Estrutura escalável para SEO, Fluidez e Reuso (15+ países)</text>
+  <text x="1560" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461" text-anchor="end">Prancha 16 — Arquitetura do Painel Administrador (/admin) &amp; 17 Permissões RBAC</text>
+
+</svg>

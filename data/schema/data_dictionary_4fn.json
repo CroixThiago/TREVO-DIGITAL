@@ -1,0 +1,3107 @@
+{
+  "schema": "Trevo Digital Relacional 4FN",
+  "totalTables": 71,
+  "domains": [
+    {
+      "id": 1,
+      "name": "Identidade, Acesso & RBAC",
+      "color": "#003461"
+    },
+    {
+      "id": 2,
+      "name": "Localização & Endereços",
+      "color": "#0083CA"
+    },
+    {
+      "id": 3,
+      "name": "Vendedores & Reputação",
+      "color": "#FCAF17"
+    },
+    {
+      "id": 4,
+      "name": "Catálogo, Temas & SEO",
+      "color": "#F26522"
+    },
+    {
+      "id": 5,
+      "name": "Blockchain & Sustentabilidade",
+      "color": "#1E8E3E"
+    },
+    {
+      "id": 6,
+      "name": "Carrinho, Vouchers & Seguros",
+      "color": "#00AFAD"
+    },
+    {
+      "id": 7,
+      "name": "Checkout, Frete & Entrega",
+      "color": "#003461"
+    },
+    {
+      "id": 8,
+      "name": "Pagamentos & Parcelamento",
+      "color": "#0083CA"
+    },
+    {
+      "id": 9,
+      "name": "Avaliações & Prova Social",
+      "color": "#FCAF17"
+    },
+    {
+      "id": 10,
+      "name": "TrevoBot, Notificações & Auditoria",
+      "color": "#555555"
+    }
+  ],
+  "tables": [
+    {
+      "code": "T01",
+      "domain": 1,
+      "name": "pais",
+      "pk": "codigo_iso2",
+      "fks": [],
+      "cols": [
+        [
+          "codigo_iso2",
+          "CHAR(2)",
+          "PK",
+          "Código ISO 3166-1 alpha-2 (BR, US, PT...)"
+        ],
+        [
+          "nome_oficial",
+          "VARCHAR(80)",
+          "NOT NULL",
+          "Nome do país"
+        ],
+        [
+          "ddi",
+          "VARCHAR(6)",
+          "NOT NULL",
+          "Prefixo telefônico (+55)"
+        ],
+        [
+          "ativo",
+          "BOOLEAN",
+          "NOT NULL",
+          "Habilitado na operação global (15+ países)"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Domínio geográfico independente sem repetição em usuário ou endereço."
+    },
+    {
+      "code": "T02",
+      "domain": 1,
+      "name": "idioma",
+      "pk": "codigo_bcp47",
+      "fks": [],
+      "cols": [
+        [
+          "codigo_bcp47",
+          "VARCHAR(10)",
+          "PK",
+          "Código BCP-47 (pt-BR, en-US, es-ES)"
+        ],
+        [
+          "nome_nativo",
+          "VARCHAR(50)",
+          "NOT NULL",
+          "Nome exibido no seletor"
+        ],
+        [
+          "direcao_texto",
+          "CHAR(3)",
+          "NOT NULL",
+          "LTR ou RTL"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Tabela de domínio i18n isolada para traduções sem MVD."
+    },
+    {
+      "code": "T03",
+      "domain": 1,
+      "name": "moeda",
+      "pk": "codigo_iso4217",
+      "fks": [],
+      "cols": [
+        [
+          "codigo_iso4217",
+          "CHAR(3)",
+          "PK",
+          "Código ISO 4217 ou cripto (BRL, USD, BTC)"
+        ],
+        [
+          "simbolo",
+          "VARCHAR(6)",
+          "NOT NULL",
+          "Símbolo oficial (R$, US$, ₿)"
+        ],
+        [
+          "casas_decimais",
+          "SMALLINT",
+          "NOT NULL",
+          "Precisão decimal (2 para BRL, 8 para BTC)"
+        ],
+        [
+          "taxa_cambio_usd",
+          "DECIMAL(18,8)",
+          "NOT NULL",
+          "Fator de conversão base USD"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Evita dependência transitiva símbolo/precisão em produto e pedido."
+    },
+    {
+      "code": "T04",
+      "domain": 1,
+      "name": "usuario",
+      "pk": "id_usuario",
+      "fks": [
+        [
+          "codigo_idioma_pref",
+          "idioma",
+          "codigo_bcp47"
+        ],
+        [
+          "codigo_moeda_pref",
+          "moeda",
+          "codigo_iso4217"
+        ]
+      ],
+      "cols": [
+        [
+          "id_usuario",
+          "UUID",
+          "PK",
+          "Identificador único do usuário"
+        ],
+        [
+          "nome_completo",
+          "VARCHAR(120)",
+          "NOT NULL",
+          "Ex.: Jairo Bittencourt Lauzem"
+        ],
+        [
+          "email_principal",
+          "VARCHAR(160)",
+          "UNIQUE NOT NULL",
+          "E-mail canônico de login"
+        ],
+        [
+          "avatar_url",
+          "VARCHAR(255)",
+          "NULL",
+          "Foto do perfil na Top App Bar"
+        ],
+        [
+          "codigo_idioma_pref",
+          "VARCHAR(10)",
+          "FK NOT NULL",
+          "Idioma preferencial"
+        ],
+        [
+          "codigo_moeda_pref",
+          "CHAR(3)",
+          "FK NOT NULL",
+          "Moeda preferencial"
+        ],
+        [
+          "criado_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Data de cadastro"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Separa dados cadastrais de credenciais, provedores OAuth e perfis."
+    },
+    {
+      "code": "T05",
+      "domain": 1,
+      "name": "credencial_local",
+      "pk": "id_usuario",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ]
+      ],
+      "cols": [
+        [
+          "id_usuario",
+          "UUID",
+          "PK, FK",
+          "Relação 1:1 opcional com usuário"
+        ],
+        [
+          "senha_hash",
+          "VARCHAR(255)",
+          "NOT NULL",
+          "Hash Argon2id/PBKDF2"
+        ],
+        [
+          "biometria_habilitada",
+          "BOOLEAN",
+          "NOT NULL",
+          "Habilita reconhecimento facial/digital"
+        ],
+        [
+          "tentativas_falhas",
+          "SMALLINT",
+          "NOT NULL",
+          "Contador para bloqueio preventivo"
+        ],
+        [
+          "atualizada_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Última troca de senha"
+        ]
+      ],
+      "nf4_note": "BCNF/4FN: Isola segredos de autenticação da entidade usuario (segurança e 1:0..1)."
+    },
+    {
+      "code": "T06",
+      "domain": 1,
+      "name": "provedor_oauth",
+      "pk": "id_provedor",
+      "fks": [],
+      "cols": [
+        [
+          "id_provedor",
+          "SMALLINT",
+          "PK",
+          "ID do provedor"
+        ],
+        [
+          "slug",
+          "VARCHAR(20)",
+          "UNIQUE NOT NULL",
+          "google, apple, microsoft"
+        ],
+        [
+          "nome_exibicao",
+          "VARCHAR(40)",
+          "NOT NULL",
+          "Conta Google, Conta Apple, Conta Microsoft"
+        ]
+      ],
+      "nf4_note": "3FN: Domínio fechado dos provedores exibidos na tela de Login."
+    },
+    {
+      "code": "T07",
+      "domain": 1,
+      "name": "usuario_oauth",
+      "pk": "id_usuario, id_provedor",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "id_provedor",
+          "provedor_oauth",
+          "id_provedor"
+        ]
+      ],
+      "cols": [
+        [
+          "id_usuario",
+          "UUID",
+          "PK, FK",
+          "Usuário vinculado"
+        ],
+        [
+          "id_provedor",
+          "SMALLINT",
+          "PK, FK",
+          "Provedor OAuth"
+        ],
+        [
+          "subject_externo",
+          "VARCHAR(128)",
+          "NOT NULL",
+          "ID único retornado pelo provedor"
+        ],
+        [
+          "vinculado_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Data do vínculo"
+        ]
+      ],
+      "nf4_note": "4FN: Elimina MVD usuario ↠ provedor_oauth sem misturar com credenciais locais."
+    },
+    {
+      "code": "T08",
+      "domain": 1,
+      "name": "perfil_acesso",
+      "pk": "id_perfil",
+      "fks": [],
+      "cols": [
+        [
+          "id_perfil",
+          "SMALLINT",
+          "PK",
+          "ID do papel RBAC"
+        ],
+        [
+          "codigo",
+          "VARCHAR(30)",
+          "UNIQUE NOT NULL",
+          "VISITANTE, CLIENTE, VENDEDOR, OURO, ADMIN"
+        ],
+        [
+          "descricao",
+          "VARCHAR(140)",
+          "NOT NULL",
+          "Escopo funcional do perfil"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Tabela mestre de papéis RBAC."
+    },
+    {
+      "code": "T09",
+      "domain": 1,
+      "name": "permissao",
+      "pk": "id_permissao",
+      "fks": [],
+      "cols": [
+        [
+          "id_permissao",
+          "SMALLINT",
+          "PK",
+          "ID da permissão atômica"
+        ],
+        [
+          "recurso",
+          "VARCHAR(60)",
+          "NOT NULL",
+          "Ex.: produto, pedido, avaliacao, voucher"
+        ],
+        [
+          "acao",
+          "VARCHAR(20)",
+          "NOT NULL",
+          "CREATE, READ, UPDATE, DELETE, EXECUTE"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Granularidade atômica recurso + ação (1FN)."
+    },
+    {
+      "code": "T10",
+      "domain": 1,
+      "name": "perfil_permissao",
+      "pk": "id_perfil, id_permissao",
+      "fks": [
+        [
+          "id_perfil",
+          "perfil_acesso",
+          "id_perfil"
+        ],
+        [
+          "id_permissao",
+          "permissao",
+          "id_permissao"
+        ]
+      ],
+      "cols": [
+        [
+          "id_perfil",
+          "SMALLINT",
+          "PK, FK",
+          "Papel RBAC"
+        ],
+        [
+          "id_permissao",
+          "SMALLINT",
+          "PK, FK",
+          "Permissão atribuída"
+        ]
+      ],
+      "nf4_note": "4FN: Decomposição pura N:M entre papéis e permissões."
+    },
+    {
+      "code": "T11",
+      "domain": 1,
+      "name": "usuario_perfil",
+      "pk": "id_usuario, id_perfil",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "id_perfil",
+          "perfil_acesso",
+          "id_perfil"
+        ]
+      ],
+      "cols": [
+        [
+          "id_usuario",
+          "UUID",
+          "PK, FK",
+          "Usuário"
+        ],
+        [
+          "id_perfil",
+          "SMALLINT",
+          "PK, FK",
+          "Perfil atribuído"
+        ],
+        [
+          "concedido_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Timestamp de concessão"
+        ]
+      ],
+      "nf4_note": "4FN: Elimina MVD usuario ↠ perfil_acesso independente de provedores OAuth."
+    },
+    {
+      "code": "T12",
+      "domain": 1,
+      "name": "sessao_dispositivo",
+      "pk": "id_sessao",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ]
+      ],
+      "cols": [
+        [
+          "id_sessao",
+          "UUID",
+          "PK",
+          "ID único da sessão ativa"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "FK NOT NULL",
+          "Usuário autenticado"
+        ],
+        [
+          "canal",
+          "VARCHAR(20)",
+          "NOT NULL",
+          "MOBILE_KIVY ou WEB_DESKTOP"
+        ],
+        [
+          "token_hash",
+          "VARCHAR(128)",
+          "NOT NULL",
+          "Hash do token local de sessão"
+        ],
+        [
+          "expira_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Validade da sessão"
+        ],
+        [
+          "revogada",
+          "BOOLEAN",
+          "NOT NULL",
+          "Controle de logout/revogação"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Rastreia múltiplos dispositivos simultâneos por usuário."
+    },
+    {
+      "code": "T13",
+      "domain": 2,
+      "name": "uf_estado",
+      "pk": "id_uf",
+      "fks": [
+        [
+          "codigo_pais",
+          "pais",
+          "codigo_iso2"
+        ]
+      ],
+      "cols": [
+        [
+          "id_uf",
+          "INTEGER",
+          "PK",
+          "ID da unidade federativa/estado"
+        ],
+        [
+          "codigo_pais",
+          "CHAR(2)",
+          "FK NOT NULL",
+          "País (ex.: BR)"
+        ],
+        [
+          "sigla",
+          "VARCHAR(6)",
+          "NOT NULL",
+          "Ex.: SP, RJ, MG"
+        ],
+        [
+          "nome",
+          "VARCHAR(60)",
+          "NOT NULL",
+          "Ex.: São Paulo"
+        ]
+      ],
+      "nf4_note": "3FN: Remove dependência transitiva estado → país da tabela de endereços."
+    },
+    {
+      "code": "T14",
+      "domain": 2,
+      "name": "cidade",
+      "pk": "id_cidade",
+      "fks": [
+        [
+          "id_uf",
+          "uf_estado",
+          "id_uf"
+        ]
+      ],
+      "cols": [
+        [
+          "id_cidade",
+          "INTEGER",
+          "PK",
+          "ID da cidade"
+        ],
+        [
+          "id_uf",
+          "INTEGER",
+          "FK NOT NULL",
+          "UF pertencente"
+        ],
+        [
+          "nome",
+          "VARCHAR(90)",
+          "NOT NULL",
+          "Ex.: São Paulo"
+        ],
+        [
+          "regiao_frete",
+          "VARCHAR(30)",
+          "NOT NULL",
+          "Ex.: Sudeste, Norte (para Frete Grátis)"
+        ]
+      ],
+      "nf4_note": "3FN: Evita repetição de cidade/região em cada endereço."
+    },
+    {
+      "code": "T15",
+      "domain": 2,
+      "name": "bairro",
+      "pk": "id_bairro",
+      "fks": [
+        [
+          "id_cidade",
+          "cidade",
+          "id_cidade"
+        ]
+      ],
+      "cols": [
+        [
+          "id_bairro",
+          "INTEGER",
+          "PK",
+          "ID do bairro"
+        ],
+        [
+          "id_cidade",
+          "INTEGER",
+          "FK NOT NULL",
+          "Cidade"
+        ],
+        [
+          "nome",
+          "VARCHAR(80)",
+          "NOT NULL",
+          "Ex.: Centro"
+        ]
+      ],
+      "nf4_note": "3FN: Normaliza hierarquia bairro → cidade → UF → país."
+    },
+    {
+      "code": "T16",
+      "domain": 2,
+      "name": "cep_faixa",
+      "pk": "cep_codigo",
+      "fks": [
+        [
+          "id_bairro",
+          "bairro",
+          "id_bairro"
+        ]
+      ],
+      "cols": [
+        [
+          "cep_codigo",
+          "CHAR(8)",
+          "PK",
+          "CEP sem hífen (ex.: 01001000)"
+        ],
+        [
+          "id_bairro",
+          "INTEGER",
+          "FK NOT NULL",
+          "Bairro correspondente"
+        ],
+        [
+          "logradouro_padrao",
+          "VARCHAR(120)",
+          "NOT NULL",
+          "Ex.: Rua João Paulo Marconi"
+        ]
+      ],
+      "nf4_note": "3FN/BCNF: CEP determina logradouro/bairro sem duplicar no endereço do cliente."
+    },
+    {
+      "code": "T17",
+      "domain": 2,
+      "name": "endereco",
+      "pk": "id_endereco",
+      "fks": [
+        [
+          "cep_codigo",
+          "cep_faixa",
+          "cep_codigo"
+        ]
+      ],
+      "cols": [
+        [
+          "id_endereco",
+          "UUID",
+          "PK",
+          "ID do endereço físico"
+        ],
+        [
+          "cep_codigo",
+          "CHAR(8)",
+          "FK NOT NULL",
+          "CEP base"
+        ],
+        [
+          "numero",
+          "VARCHAR(15)",
+          "NOT NULL",
+          "Ex.: 698"
+        ],
+        [
+          "complemento",
+          "VARCHAR(60)",
+          "NULL",
+          "Apto, bloco, referência"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Endereço atômico reutilizável por usuários e entregas."
+    },
+    {
+      "code": "T18",
+      "domain": 2,
+      "name": "usuario_endereco",
+      "pk": "id_usuario, id_endereco",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "id_endereco",
+          "endereco",
+          "id_endereco"
+        ]
+      ],
+      "cols": [
+        [
+          "id_usuario",
+          "UUID",
+          "PK, FK",
+          "Usuário"
+        ],
+        [
+          "id_endereco",
+          "UUID",
+          "PK, FK",
+          "Endereço associado"
+        ],
+        [
+          "nome_destinatario",
+          "VARCHAR(120)",
+          "NOT NULL",
+          "Ex.: Jairo Bittencourt Lauzem"
+        ],
+        [
+          "apelido",
+          "VARCHAR(30)",
+          "NOT NULL",
+          "Casa, Trabalho"
+        ],
+        [
+          "principal",
+          "BOOLEAN",
+          "NOT NULL",
+          "Exibido no cabeçalho"
+        ]
+      ],
+      "nf4_note": "4FN: Permite múltiplos endereços por usuário e compartilhamento entre contas."
+    },
+    {
+      "code": "T19",
+      "domain": 3,
+      "name": "nivel_reputacao",
+      "pk": "id_nivel",
+      "fks": [],
+      "cols": [
+        [
+          "id_nivel",
+          "SMALLINT",
+          "PK",
+          "ID do nível"
+        ],
+        [
+          "codigo",
+          "VARCHAR(20)",
+          "UNIQUE NOT NULL",
+          "BRONZE, PRATA, OURO"
+        ],
+        [
+          "titulo_selo",
+          "VARCHAR(30)",
+          "NOT NULL",
+          "NÍVEL OURO"
+        ],
+        [
+          "nota_minima",
+          "DECIMAL(3,2)",
+          "NOT NULL",
+          "Ex.: 4.50"
+        ]
+      ],
+      "nf4_note": "3FN: Elimina dependência transitiva vendedor → nível → nota_minima."
+    },
+    {
+      "code": "T20",
+      "domain": 3,
+      "name": "vendedor",
+      "pk": "id_vendedor",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "id_nivel",
+          "nivel_reputacao",
+          "id_nivel"
+        ],
+        [
+          "codigo_pais_sede",
+          "pais",
+          "codigo_iso2"
+        ]
+      ],
+      "cols": [
+        [
+          "id_vendedor",
+          "UUID",
+          "PK",
+          "ID do vendedor"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "FK UNIQUE NOT NULL",
+          "Conta proprietária"
+        ],
+        [
+          "nome_fantasia",
+          "VARCHAR(80)",
+          "NOT NULL",
+          "Ex.: PalmierVert, KOROVA"
+        ],
+        [
+          "id_nivel",
+          "SMALLINT",
+          "FK NOT NULL",
+          "Nível de reputação atual"
+        ],
+        [
+          "codigo_pais_sede",
+          "CHAR(2)",
+          "FK NOT NULL",
+          "País de origem"
+        ],
+        [
+          "nota_media",
+          "DECIMAL(3,2)",
+          "NOT NULL",
+          "Ex.: 4.80"
+        ],
+        [
+          "total_votos",
+          "INTEGER",
+          "NOT NULL",
+          "Ex.: 95"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Dados unitários do vendedor sem listas multivaloradas."
+    },
+    {
+      "code": "T21",
+      "domain": 3,
+      "name": "vendedor_selo",
+      "pk": "id_vendedor, codigo_selo",
+      "fks": [
+        [
+          "id_vendedor",
+          "vendedor",
+          "id_vendedor"
+        ]
+      ],
+      "cols": [
+        [
+          "id_vendedor",
+          "UUID",
+          "PK, FK",
+          "Vendedor"
+        ],
+        [
+          "codigo_selo",
+          "VARCHAR(30)",
+          "PK",
+          "FAIR_TRADE, CARBON_NEUTRAL, IBD"
+        ],
+        [
+          "concedido_em",
+          "DATE",
+          "NOT NULL",
+          "Data da conquista"
+        ]
+      ],
+      "nf4_note": "4FN: Elimina MVD vendedor ↠ selos."
+    },
+    {
+      "code": "T22",
+      "domain": 3,
+      "name": "vendedor_idioma",
+      "pk": "id_vendedor, codigo_idioma",
+      "fks": [
+        [
+          "id_vendedor",
+          "vendedor",
+          "id_vendedor"
+        ],
+        [
+          "codigo_idioma",
+          "idioma",
+          "codigo_bcp47"
+        ]
+      ],
+      "cols": [
+        [
+          "id_vendedor",
+          "UUID",
+          "PK, FK",
+          "Vendedor"
+        ],
+        [
+          "codigo_idioma",
+          "VARCHAR(10)",
+          "PK, FK",
+          "Idioma de atendimento"
+        ]
+      ],
+      "nf4_note": "4FN: Elimina MVD vendedor ↠ idioma | pais_atuacao."
+    },
+    {
+      "code": "T23",
+      "domain": 3,
+      "name": "vendedor_pais_atuacao",
+      "pk": "id_vendedor, codigo_pais",
+      "fks": [
+        [
+          "id_vendedor",
+          "vendedor",
+          "id_vendedor"
+        ],
+        [
+          "codigo_pais",
+          "pais",
+          "codigo_iso2"
+        ]
+      ],
+      "cols": [
+        [
+          "id_vendedor",
+          "UUID",
+          "PK, FK",
+          "Vendedor"
+        ],
+        [
+          "codigo_pais",
+          "CHAR(2)",
+          "PK, FK",
+          "País onde entrega (15+ países)"
+        ]
+      ],
+      "nf4_note": "4FN: Fato multivalorado independente de vendedor_idioma (critério estrito da 4FN)."
+    },
+    {
+      "code": "T24",
+      "domain": 4,
+      "name": "categoria_tema",
+      "pk": "id_tema",
+      "fks": [],
+      "cols": [
+        [
+          "id_tema",
+          "SMALLINT",
+          "PK",
+          "ID do tema visual"
+        ],
+        [
+          "slug_tema",
+          "VARCHAR(20)",
+          "UNIQUE NOT NULL",
+          "default, moda, casa, saude"
+        ],
+        [
+          "cor_header_hex",
+          "CHAR(7)",
+          "NOT NULL",
+          "#003461, #F26522, #FCAF17, #00AFAD"
+        ],
+        [
+          "cor_texto_hex",
+          "CHAR(7)",
+          "NOT NULL",
+          "#FFFFFF ou #003461 (WCAG AA)"
+        ]
+      ],
+      "nf4_note": "3FN: Desacopla regras cromáticas do Design System da hierarquia de categorias."
+    },
+    {
+      "code": "T25",
+      "domain": 4,
+      "name": "categoria",
+      "pk": "id_categoria",
+      "fks": [
+        [
+          "id_tema",
+          "categoria_tema",
+          "id_tema"
+        ],
+        [
+          "id_categoria_pai",
+          "categoria",
+          "id_categoria"
+        ]
+      ],
+      "cols": [
+        [
+          "id_categoria",
+          "INTEGER",
+          "PK",
+          "ID da categoria"
+        ],
+        [
+          "slug_seo",
+          "VARCHAR(80)",
+          "UNIQUE NOT NULL",
+          "moda-e-acessorios"
+        ],
+        [
+          "id_tema",
+          "SMALLINT",
+          "FK NOT NULL",
+          "Tema aplicado no TopAppBar"
+        ],
+        [
+          "id_categoria_pai",
+          "INTEGER",
+          "FK NULL",
+          "Auto-relacionamento hierárquico"
+        ],
+        [
+          "ordem_exibicao",
+          "SMALLINT",
+          "NOT NULL",
+          "Posição no carrossel de categorias"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Hierarquia limpa de categorias com tema vinculado."
+    },
+    {
+      "code": "T26",
+      "domain": 4,
+      "name": "categoria_traducao",
+      "pk": "id_categoria, codigo_idioma",
+      "fks": [
+        [
+          "id_categoria",
+          "categoria",
+          "id_categoria"
+        ],
+        [
+          "codigo_idioma",
+          "idioma",
+          "codigo_bcp47"
+        ]
+      ],
+      "cols": [
+        [
+          "id_categoria",
+          "INTEGER",
+          "PK, FK",
+          "Categoria"
+        ],
+        [
+          "codigo_idioma",
+          "VARCHAR(10)",
+          "PK, FK",
+          "Idioma"
+        ],
+        [
+          "nome",
+          "VARCHAR(60)",
+          "NOT NULL",
+          "RECOMENDADOS, MODA E ACESSÓRIOS..."
+        ],
+        [
+          "meta_title_seo",
+          "VARCHAR(70)",
+          "NOT NULL",
+          "Title SEO"
+        ]
+      ],
+      "nf4_note": "4FN: Separa localização por idioma da estrutura de categoria."
+    },
+    {
+      "code": "T27",
+      "domain": 4,
+      "name": "produto",
+      "pk": "id_produto",
+      "fks": [
+        [
+          "id_vendedor",
+          "vendedor",
+          "id_vendedor"
+        ]
+      ],
+      "cols": [
+        [
+          "id_produto",
+          "UUID",
+          "PK",
+          "ID único do produto"
+        ],
+        [
+          "sku",
+          "VARCHAR(40)",
+          "UNIQUE NOT NULL",
+          "Código SKU"
+        ],
+        [
+          "slug_seo",
+          "VARCHAR(120)",
+          "UNIQUE NOT NULL",
+          "kit-de-hortifruti-organico"
+        ],
+        [
+          "id_vendedor",
+          "UUID",
+          "FK NOT NULL",
+          "Vendedor ofertante"
+        ],
+        [
+          "nota_media",
+          "DECIMAL(3,2)",
+          "NOT NULL",
+          "Ex.: 4.80"
+        ],
+        [
+          "total_votos",
+          "INTEGER",
+          "NOT NULL",
+          "Ex.: 95"
+        ],
+        [
+          "secao_destaque",
+          "VARCHAR(30)",
+          "NOT NULL",
+          "PRINCIPAIS_BUSCAS ou ULTIMAS_BUSCAS"
+        ],
+        [
+          "estoque_disponivel",
+          "INTEGER",
+          "NOT NULL",
+          "Quantidade em estoque"
+        ],
+        [
+          "ativo",
+          "BOOLEAN",
+          "NOT NULL",
+          "Publicado no catálogo"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Entidade núcleo sem descrições traduzidas, preços multimoeda ou listas de mídia."
+    },
+    {
+      "code": "T28",
+      "domain": 4,
+      "name": "produto_traducao",
+      "pk": "id_produto, codigo_idioma",
+      "fks": [
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ],
+        [
+          "codigo_idioma",
+          "idioma",
+          "codigo_bcp47"
+        ]
+      ],
+      "cols": [
+        [
+          "id_produto",
+          "UUID",
+          "PK, FK",
+          "Produto"
+        ],
+        [
+          "codigo_idioma",
+          "VARCHAR(10)",
+          "PK, FK",
+          "Idioma"
+        ],
+        [
+          "titulo_h1",
+          "VARCHAR(120)",
+          "NOT NULL",
+          "Kit de Hortifruti Orgânico"
+        ],
+        [
+          "resumo_card",
+          "VARCHAR(180)",
+          "NOT NULL",
+          "Texto curto exibido no Product Card"
+        ],
+        [
+          "descricao_completa",
+          "TEXT",
+          "NOT NULL",
+          "Descrição técnica detalhada"
+        ],
+        [
+          "meta_description_seo",
+          "VARCHAR(160)",
+          "NOT NULL",
+          "Meta tag SEO"
+        ]
+      ],
+      "nf4_note": "4FN: Fato dependente de (produto, idioma)."
+    },
+    {
+      "code": "T29",
+      "domain": 4,
+      "name": "produto_categoria",
+      "pk": "id_produto, id_categoria",
+      "fks": [
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ],
+        [
+          "id_categoria",
+          "categoria",
+          "id_categoria"
+        ]
+      ],
+      "cols": [
+        [
+          "id_produto",
+          "UUID",
+          "PK, FK",
+          "Produto"
+        ],
+        [
+          "id_categoria",
+          "INTEGER",
+          "PK, FK",
+          "Categoria"
+        ],
+        [
+          "principal",
+          "BOOLEAN",
+          "NOT NULL",
+          "Categoria canônica para breadcrumb SEO"
+        ]
+      ],
+      "nf4_note": "4FN: Elimina MVD produto ↠ categoria."
+    },
+    {
+      "code": "T30",
+      "domain": 4,
+      "name": "produto_midia",
+      "pk": "id_midia",
+      "fks": [
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ]
+      ],
+      "cols": [
+        [
+          "id_midia",
+          "UUID",
+          "PK",
+          "ID da imagem/vídeo"
+        ],
+        [
+          "id_produto",
+          "UUID",
+          "FK NOT NULL",
+          "Produto"
+        ],
+        [
+          "url_recurso",
+          "VARCHAR(255)",
+          "NOT NULL",
+          "Caminho da imagem 1:1 WebP"
+        ],
+        [
+          "alt_seo",
+          "VARCHAR(140)",
+          "NOT NULL",
+          "Atributo alt obrigatório para SEO"
+        ],
+        [
+          "ordem",
+          "SMALLINT",
+          "NOT NULL",
+          "Ordem na galeria (dots)"
+        ]
+      ],
+      "nf4_note": "4FN: Múltiplas mídias independentes de idiomas e tags."
+    },
+    {
+      "code": "T31",
+      "domain": 4,
+      "name": "produto_tag_logistica",
+      "pk": "id_produto, codigo_tag",
+      "fks": [
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ]
+      ],
+      "cols": [
+        [
+          "id_produto",
+          "UUID",
+          "PK, FK",
+          "Produto"
+        ],
+        [
+          "codigo_tag",
+          "VARCHAR(30)",
+          "PK",
+          "FRETE_GRATIS, COMPRA_INTERNACIONAL"
+        ],
+        [
+          "regiao_aplicavel",
+          "VARCHAR(60)",
+          "NULL",
+          "Ex.: Norte e Sudeste / Todo o Brasil"
+        ]
+      ],
+      "nf4_note": "4FN: Elimina MVD produto ↠ tag_logistica | especificacao."
+    },
+    {
+      "code": "T32",
+      "domain": 4,
+      "name": "produto_especificacao",
+      "pk": "id_produto, codigo_idioma, chave",
+      "fks": [
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ],
+        [
+          "codigo_idioma",
+          "idioma",
+          "codigo_bcp47"
+        ]
+      ],
+      "cols": [
+        [
+          "id_produto",
+          "UUID",
+          "PK, FK",
+          "Produto"
+        ],
+        [
+          "codigo_idioma",
+          "VARCHAR(10)",
+          "PK, FK",
+          "Idioma"
+        ],
+        [
+          "chave",
+          "VARCHAR(50)",
+          "PK",
+          "Volume, Embalagem, Tecnologia"
+        ],
+        [
+          "valor",
+          "VARCHAR(200)",
+          "NOT NULL",
+          "5kg (personalizável via app Trevo)"
+        ]
+      ],
+      "nf4_note": "4FN: Pares chave-valor normalizados por idioma sem colunas genéricas."
+    },
+    {
+      "code": "T33",
+      "domain": 4,
+      "name": "produto_preco_moeda",
+      "pk": "id_produto, codigo_moeda",
+      "fks": [
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ],
+        [
+          "codigo_moeda",
+          "moeda",
+          "codigo_iso4217"
+        ]
+      ],
+      "cols": [
+        [
+          "id_produto",
+          "UUID",
+          "PK, FK",
+          "Produto"
+        ],
+        [
+          "codigo_moeda",
+          "CHAR(3)",
+          "PK, FK",
+          "Moeda (BRL, USD...)"
+        ],
+        [
+          "preco_original",
+          "DECIMAL(12,2)",
+          "NULL",
+          "Preço riscado (ex.: 299.90)"
+        ],
+        [
+          "preco_atual",
+          "DECIMAL(12,2)",
+          "NOT NULL",
+          "Preço vigente (ex.: 239.00)"
+        ],
+        [
+          "percentual_off",
+          "SMALLINT",
+          "NULL",
+          "Ex.: 20, 35"
+        ]
+      ],
+      "nf4_note": "4FN: Suporta precificação multi-moeda independente das especificações e mídias."
+    },
+    {
+      "code": "T34",
+      "domain": 5,
+      "name": "rede_blockchain",
+      "pk": "id_rede",
+      "fks": [],
+      "cols": [
+        [
+          "id_rede",
+          "SMALLINT",
+          "PK",
+          "ID da rede"
+        ],
+        [
+          "nome",
+          "VARCHAR(40)",
+          "UNIQUE NOT NULL",
+          "Ethereum, Bitcoin"
+        ],
+        [
+          "api_origem",
+          "VARCHAR(60)",
+          "NOT NULL",
+          "API Provenance"
+        ]
+      ],
+      "nf4_note": "3FN: Catálogo de redes blockchain usadas em rastreio e pagamento."
+    },
+    {
+      "code": "T35",
+      "domain": 5,
+      "name": "certificacao_eco",
+      "pk": "id_certificacao",
+      "fks": [],
+      "cols": [
+        [
+          "id_certificacao",
+          "SMALLINT",
+          "PK",
+          "ID do selo ambiental"
+        ],
+        [
+          "sigla",
+          "VARCHAR(20)",
+          "UNIQUE NOT NULL",
+          "IBD, USDA_ORGANIC, FAIR_TRADE"
+        ],
+        [
+          "nome_completo",
+          "VARCHAR(80)",
+          "NOT NULL",
+          "Instituto Biodinâmico / USDA Organic"
+        ]
+      ],
+      "nf4_note": "3FN: Domínio de certificações ecológicas."
+    },
+    {
+      "code": "T36",
+      "domain": 5,
+      "name": "produto_certificacao",
+      "pk": "id_produto, id_certificacao",
+      "fks": [
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ],
+        [
+          "id_certificacao",
+          "certificacao_eco",
+          "id_certificacao"
+        ]
+      ],
+      "cols": [
+        [
+          "id_produto",
+          "UUID",
+          "PK, FK",
+          "Produto"
+        ],
+        [
+          "id_certificacao",
+          "SMALLINT",
+          "PK, FK",
+          "Certificação"
+        ],
+        [
+          "codigo_registro",
+          "VARCHAR(60)",
+          "NOT NULL",
+          "Número do certificado"
+        ]
+      ],
+      "nf4_note": "4FN: Elimina MVD produto ↠ certificacao_eco."
+    },
+    {
+      "code": "T37",
+      "domain": 5,
+      "name": "rastreio_provenance",
+      "pk": "id_rastreio",
+      "fks": [
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ],
+        [
+          "id_rede",
+          "rede_blockchain",
+          "id_rede"
+        ]
+      ],
+      "cols": [
+        [
+          "id_rastreio",
+          "UUID",
+          "PK",
+          "ID do registro on-chain"
+        ],
+        [
+          "id_produto",
+          "UUID",
+          "FK NOT NULL",
+          "Produto rastreado"
+        ],
+        [
+          "id_rede",
+          "SMALLINT",
+          "FK NOT NULL",
+          "Rede blockchain"
+        ],
+        [
+          "emissao_co2_kg",
+          "DECIMAL(8,3)",
+          "NOT NULL",
+          "Emissões de CO₂ por produto"
+        ],
+        [
+          "distancia_km",
+          "DECIMAL(8,2)",
+          "NOT NULL",
+          "Distância de transporte"
+        ],
+        [
+          "qr_hash_tx",
+          "VARCHAR(128)",
+          "NOT NULL",
+          "Hash verificável via QR Code"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Dados imutáveis de rastreamento de carbono por lote/produto."
+    },
+    {
+      "code": "T38",
+      "domain": 6,
+      "name": "voucher",
+      "pk": "codigo_voucher",
+      "fks": [],
+      "cols": [
+        [
+          "codigo_voucher",
+          "VARCHAR(24)",
+          "PK",
+          "Ex.: TREVO35"
+        ],
+        [
+          "percentual_desconto",
+          "DECIMAL(5,2)",
+          "NOT NULL",
+          "Ex.: 35.00"
+        ],
+        [
+          "ativo",
+          "BOOLEAN",
+          "NOT NULL",
+          "Disponível para uso"
+        ],
+        [
+          "valido_ate",
+          "TIMESTAMP",
+          "NULL",
+          "Expiração promocional"
+        ]
+      ],
+      "nf4_note": "3FN: Entidade pura de cupons promocionais."
+    },
+    {
+      "code": "T39",
+      "domain": 6,
+      "name": "voucher_regra_pagamento",
+      "pk": "codigo_voucher, codigo_meio",
+      "fks": [
+        [
+          "codigo_voucher",
+          "voucher",
+          "codigo_voucher"
+        ],
+        [
+          "codigo_meio",
+          "meio_pagamento",
+          "codigo_meio"
+        ]
+      ],
+      "cols": [
+        [
+          "codigo_voucher",
+          "VARCHAR(24)",
+          "PK, FK",
+          "Voucher"
+        ],
+        [
+          "codigo_meio",
+          "VARCHAR(24)",
+          "PK, FK",
+          "Meio elegível (ex.: CARTAO_CREDITO)"
+        ]
+      ],
+      "nf4_note": "4FN: Elimina MVD voucher ↠ meio_pagamento | categoria."
+    },
+    {
+      "code": "T40",
+      "domain": 6,
+      "name": "voucher_categoria",
+      "pk": "codigo_voucher, id_categoria",
+      "fks": [
+        [
+          "codigo_voucher",
+          "voucher",
+          "codigo_voucher"
+        ],
+        [
+          "id_categoria",
+          "categoria",
+          "id_categoria"
+        ]
+      ],
+      "cols": [
+        [
+          "codigo_voucher",
+          "VARCHAR(24)",
+          "PK, FK",
+          "Voucher"
+        ],
+        [
+          "id_categoria",
+          "INTEGER",
+          "PK, FK",
+          "Categoria elegível"
+        ]
+      ],
+      "nf4_note": "4FN: Fato multivalorado independente de voucher_regra_pagamento."
+    },
+    {
+      "code": "T41",
+      "domain": 6,
+      "name": "tipo_seguro",
+      "pk": "id_seguro",
+      "fks": [],
+      "cols": [
+        [
+          "id_seguro",
+          "SMALLINT",
+          "PK",
+          "ID da opção de seguro"
+        ],
+        [
+          "codigo",
+          "VARCHAR(20)",
+          "UNIQUE NOT NULL",
+          "COMPLETO, BASICO, SEM_SEGURO"
+        ],
+        [
+          "titulo",
+          "VARCHAR(40)",
+          "NOT NULL",
+          "Seguro Completo / Seguro Básico / Sem Seguro"
+        ],
+        [
+          "descricao",
+          "VARCHAR(220)",
+          "NOT NULL",
+          "Cobertura avarias, perdas, atrasos (48h)"
+        ],
+        [
+          "percentual_taxa",
+          "DECIMAL(5,2)",
+          "NOT NULL",
+          "5.00, 3.00 ou 0.00"
+        ]
+      ],
+      "nf4_note": "3FN: Domínio de seguros evitando duplicação de taxa e texto nos pedidos."
+    },
+    {
+      "code": "T42",
+      "domain": 6,
+      "name": "carrinho",
+      "pk": "id_carrinho",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "id_seguro",
+          "tipo_seguro",
+          "id_seguro"
+        ],
+        [
+          "codigo_moeda",
+          "moeda",
+          "codigo_iso4217"
+        ]
+      ],
+      "cols": [
+        [
+          "id_carrinho",
+          "UUID",
+          "PK",
+          "ID do carrinho"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "FK NOT NULL",
+          "Dono do carrinho"
+        ],
+        [
+          "id_seguro",
+          "SMALLINT",
+          "FK NULL",
+          "Seguro selecionado na Etapa 1"
+        ],
+        [
+          "codigo_moeda",
+          "CHAR(3)",
+          "FK NOT NULL",
+          "Moeda da sessão"
+        ],
+        [
+          "atualizado_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Última alteração"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Cabeçalho do carrinho sem itens embutidos."
+    },
+    {
+      "code": "T43",
+      "domain": 6,
+      "name": "carrinho_item",
+      "pk": "id_carrinho, id_produto",
+      "fks": [
+        [
+          "id_carrinho",
+          "carrinho",
+          "id_carrinho"
+        ],
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ]
+      ],
+      "cols": [
+        [
+          "id_carrinho",
+          "UUID",
+          "PK, FK",
+          "Carrinho"
+        ],
+        [
+          "id_produto",
+          "UUID",
+          "PK, FK",
+          "Produto adicionado"
+        ],
+        [
+          "quantidade",
+          "INTEGER",
+          "NOT NULL",
+          "Qtd >= 1"
+        ],
+        [
+          "preco_unitario_snap",
+          "DECIMAL(12,2)",
+          "NOT NULL",
+          "Preço capturado no momento"
+        ]
+      ],
+      "nf4_note": "2FN/3FN/4FN: Cada atributo depende da chave composta completa (id_carrinho, id_produto)."
+    },
+    {
+      "code": "T44",
+      "domain": 6,
+      "name": "carrinho_voucher_aplicado",
+      "pk": "id_carrinho, codigo_voucher",
+      "fks": [
+        [
+          "id_carrinho",
+          "carrinho",
+          "id_carrinho"
+        ],
+        [
+          "codigo_voucher",
+          "voucher",
+          "codigo_voucher"
+        ]
+      ],
+      "cols": [
+        [
+          "id_carrinho",
+          "UUID",
+          "PK, FK",
+          "Carrinho"
+        ],
+        [
+          "codigo_voucher",
+          "VARCHAR(24)",
+          "PK, FK",
+          "Cupom aplicado"
+        ],
+        [
+          "aplicado_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Momento da aplicação"
+        ]
+      ],
+      "nf4_note": "4FN: Desacopla aplicação de cupons dos itens do carrinho."
+    },
+    {
+      "code": "T45",
+      "domain": 7,
+      "name": "janela_entrega",
+      "pk": "id_janela",
+      "fks": [],
+      "cols": [
+        [
+          "id_janela",
+          "SMALLINT",
+          "PK",
+          "ID da faixa horária"
+        ],
+        [
+          "descricao",
+          "VARCHAR(40)",
+          "NOT NULL",
+          "8:00 às 18:00 horas"
+        ],
+        [
+          "hora_inicio",
+          "TIME",
+          "NOT NULL",
+          "08:00:00"
+        ],
+        [
+          "hora_fim",
+          "TIME",
+          "NOT NULL",
+          "18:00:00"
+        ]
+      ],
+      "nf4_note": "3FN: Domínio de janelas de agendamento (Etapa 3)."
+    },
+    {
+      "code": "T46",
+      "domain": 7,
+      "name": "modalidade_frete",
+      "pk": "id_modalidade",
+      "fks": [],
+      "cols": [
+        [
+          "id_modalidade",
+          "SMALLINT",
+          "PK",
+          "ID da modalidade"
+        ],
+        [
+          "codigo",
+          "VARCHAR(30)",
+          "UNIQUE NOT NULL",
+          "EXPRESSO_ECO, PADRAO"
+        ],
+        [
+          "nome",
+          "VARCHAR(50)",
+          "NOT NULL",
+          "Entrega Sustentável Amanhã"
+        ],
+        [
+          "prazo_dias_uteis",
+          "SMALLINT",
+          "NOT NULL",
+          "Ex.: 1"
+        ]
+      ],
+      "nf4_note": "3FN: Regras logísticas reutilizáveis."
+    },
+    {
+      "code": "T47",
+      "domain": 7,
+      "name": "cotacao_frete",
+      "pk": "id_cotacao",
+      "fks": [
+        [
+          "cep_destino",
+          "cep_faixa",
+          "cep_codigo"
+        ],
+        [
+          "id_modalidade",
+          "modalidade_frete",
+          "id_modalidade"
+        ]
+      ],
+      "cols": [
+        [
+          "id_cotacao",
+          "UUID",
+          "PK",
+          "ID da simulação de frete"
+        ],
+        [
+          "cep_destino",
+          "CHAR(8)",
+          "FK NOT NULL",
+          "CEP consultado na Tela de Produto"
+        ],
+        [
+          "id_modalidade",
+          "SMALLINT",
+          "FK NOT NULL",
+          "Modalidade logistica"
+        ],
+        [
+          "valor_frete",
+          "DECIMAL(10,2)",
+          "NOT NULL",
+          "Valor calculado"
+        ],
+        [
+          "impostos_estimados",
+          "DECIMAL(10,2)",
+          "NOT NULL",
+          "Impostos internacionais/locais"
+        ],
+        [
+          "data_prevista",
+          "DATE",
+          "NOT NULL",
+          "Ex.: 2025-03-27"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Histórico de cotações por CEP sem redundância no pedido."
+    },
+    {
+      "code": "T48",
+      "domain": 7,
+      "name": "pedido",
+      "pk": "id_pedido",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "id_endereco_entrega",
+          "endereco",
+          "id_endereco"
+        ],
+        [
+          "id_janela_entrega",
+          "janela_entrega",
+          "id_janela"
+        ],
+        [
+          "id_seguro",
+          "tipo_seguro",
+          "id_seguro"
+        ],
+        [
+          "codigo_voucher",
+          "voucher",
+          "codigo_voucher"
+        ],
+        [
+          "codigo_moeda",
+          "moeda",
+          "codigo_iso4217"
+        ]
+      ],
+      "cols": [
+        [
+          "id_pedido",
+          "UUID",
+          "PK",
+          "ID único do pedido (ex.: #TD-8941)"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "FK NOT NULL",
+          "Comprador"
+        ],
+        [
+          "id_endereco_entrega",
+          "UUID",
+          "FK NOT NULL",
+          "Endereço selecionado na Etapa 2"
+        ],
+        [
+          "id_janela_entrega",
+          "SMALLINT",
+          "FK NOT NULL",
+          "Horário selecionado na Etapa 3"
+        ],
+        [
+          "data_entrega_prevista",
+          "DATE",
+          "NOT NULL",
+          "Data confirmada (Etapa 3)"
+        ],
+        [
+          "id_seguro",
+          "SMALLINT",
+          "FK NOT NULL",
+          "Seguro selecionado"
+        ],
+        [
+          "codigo_voucher",
+          "VARCHAR(24)",
+          "FK NULL",
+          "TREVO35"
+        ],
+        [
+          "codigo_moeda",
+          "CHAR(3)",
+          "FK NOT NULL",
+          "BRL"
+        ],
+        [
+          "valor_original",
+          "DECIMAL(12,2)",
+          "NOT NULL",
+          "R$ 394,70 (Valor + Frete e Impostos)"
+        ],
+        [
+          "valor_desconto",
+          "DECIMAL(12,2)",
+          "NOT NULL",
+          "- R$ 138,15 (35%)"
+        ],
+        [
+          "valor_seguro",
+          "DECIMAL(12,2)",
+          "NOT NULL",
+          "+ R$ 19,74"
+        ],
+        [
+          "valor_total_final",
+          "DECIMAL(12,2)",
+          "NOT NULL",
+          "R$ 269,39"
+        ],
+        [
+          "nota_embalagem",
+          "VARCHAR(160)",
+          "NOT NULL",
+          "Embalagem retornável e biodegradável"
+        ],
+        [
+          "status_pedido",
+          "VARCHAR(25)",
+          "NOT NULL",
+          "AGUARDANDO, PAGO, ERRO_PAGTO, ENTREGUE"
+        ],
+        [
+          "criado_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Data da compra"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Snapshot financeiro completo sem listas de itens ou dados de cartão."
+    },
+    {
+      "code": "T49",
+      "domain": 7,
+      "name": "pedido_item",
+      "pk": "id_pedido, id_produto",
+      "fks": [
+        [
+          "id_pedido",
+          "pedido",
+          "id_pedido"
+        ],
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ]
+      ],
+      "cols": [
+        [
+          "id_pedido",
+          "UUID",
+          "PK, FK",
+          "Pedido"
+        ],
+        [
+          "id_produto",
+          "UUID",
+          "PK, FK",
+          "Produto comprado"
+        ],
+        [
+          "quantidade",
+          "INTEGER",
+          "NOT NULL",
+          "Quantidade"
+        ],
+        [
+          "preco_unitario",
+          "DECIMAL(12,2)",
+          "NOT NULL",
+          "Valor unitário congelado"
+        ]
+      ],
+      "nf4_note": "2FN/3FN/4FN: Itens do pedido isolados por chave composta."
+    },
+    {
+      "code": "T50",
+      "domain": 8,
+      "name": "meio_pagamento",
+      "pk": "codigo_meio",
+      "fks": [],
+      "cols": [
+        [
+          "codigo_meio",
+          "VARCHAR(24)",
+          "PK",
+          "PIX, BITCOIN, BOLETO, TRANSFERENCIA, CARTAO_CREDITO, CARTAO_DEBITO"
+        ],
+        [
+          "nome_exibicao",
+          "VARCHAR(50)",
+          "NOT NULL",
+          "Pagamento via PIX / Bitcoin / Cartão"
+        ],
+        [
+          "taxa_fixa_usd",
+          "DECIMAL(8,2)",
+          "NOT NULL",
+          "Ex.: 0.05 para Bitcoin"
+        ]
+      ],
+      "nf4_note": "3FN: Domínio único dos meios exibidos na Etapa 4."
+    },
+    {
+      "code": "T51",
+      "domain": 8,
+      "name": "bandeira_cartao",
+      "pk": "codigo_bandeira",
+      "fks": [],
+      "cols": [
+        [
+          "codigo_bandeira",
+          "VARCHAR(20)",
+          "PK",
+          "VISA, MASTERCARD, ELO, AMEX, HIPERCARD"
+        ],
+        [
+          "nome",
+          "VARCHAR(30)",
+          "NOT NULL",
+          "Nome da bandeira"
+        ],
+        [
+          "max_parcelas_sem_juros",
+          "SMALLINT",
+          "NOT NULL",
+          "Ex.: 5"
+        ]
+      ],
+      "nf4_note": "3FN: Evita repetir regras de bandeira em cada cartão salvo."
+    },
+    {
+      "code": "T52",
+      "domain": 8,
+      "name": "cartao_salvo",
+      "pk": "id_cartao",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "codigo_bandeira",
+          "bandeira_cartao",
+          "codigo_bandeira"
+        ]
+      ],
+      "cols": [
+        [
+          "id_cartao",
+          "UUID",
+          "PK",
+          "Token interno do cartão"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "FK NOT NULL",
+          "Titular"
+        ],
+        [
+          "codigo_bandeira",
+          "VARCHAR(20)",
+          "FK NOT NULL",
+          "MasterCard, Visa, Elo..."
+        ],
+        [
+          "tipo_cartao",
+          "VARCHAR(10)",
+          "NOT NULL",
+          "CREDITO ou DEBITO"
+        ],
+        [
+          "nome_no_cartao",
+          "VARCHAR(80)",
+          "NOT NULL",
+          "Ex.: Meu Cartão MasterCard"
+        ],
+        [
+          "ultimos_4_digitos",
+          "CHAR(4)",
+          "NOT NULL",
+          "Ex.: 1111 (PCI mascarado •••• 1111)"
+        ],
+        [
+          "validade_mm_aa",
+          "CHAR(5)",
+          "NOT NULL",
+          "Ex.: 08/30"
+        ],
+        [
+          "token_gateway",
+          "VARCHAR(128)",
+          "NOT NULL",
+          "Token seguro (CVV nunca armazenado)"
+        ]
+      ],
+      "nf4_note": "3FN/PCI-DSS: Armazena apenas token + 4 dígitos finais."
+    },
+    {
+      "code": "T53",
+      "domain": 8,
+      "name": "tabela_parcelamento",
+      "pk": "numero_parcelas",
+      "fks": [],
+      "cols": [
+        [
+          "numero_parcelas",
+          "SMALLINT",
+          "PK",
+          "1 a 11"
+        ],
+        [
+          "com_juros",
+          "BOOLEAN",
+          "NOT NULL",
+          "False (1x–5x) / True (6x–11x)"
+        ],
+        [
+          "juros_total_fixo_brl",
+          "DECIMAL(10,2)",
+          "NOT NULL",
+          "0.00 (1–5x), 13.47 (6x)... 58.00 (11x)"
+        ]
+      ],
+      "nf4_note": "3FN: Parametrização das regras de parcelamento sem código duplicado."
+    },
+    {
+      "code": "T54",
+      "domain": 8,
+      "name": "transacao_pagamento",
+      "pk": "id_transacao",
+      "fks": [
+        [
+          "id_pedido",
+          "pedido",
+          "id_pedido"
+        ],
+        [
+          "codigo_meio",
+          "meio_pagamento",
+          "codigo_meio"
+        ]
+      ],
+      "cols": [
+        [
+          "id_transacao",
+          "UUID",
+          "PK",
+          "ID da tentativa de pagamento"
+        ],
+        [
+          "id_pedido",
+          "UUID",
+          "FK NOT NULL",
+          "Pedido associado (1:N para suportar retry)"
+        ],
+        [
+          "codigo_meio",
+          "VARCHAR(24)",
+          "FK NOT NULL",
+          "Meio escolhido"
+        ],
+        [
+          "valor_cobrado",
+          "DECIMAL(12,2)",
+          "NOT NULL",
+          "269.39"
+        ],
+        [
+          "status_transacao",
+          "VARCHAR(20)",
+          "NOT NULL",
+          "PENDENTE, APROVADA, FALHOU"
+        ],
+        [
+          "criada_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Timestamp da tentativa"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Supertipo limpo permitindo múltiplas tentativas (ex.: erro BTC → retry)."
+    },
+    {
+      "code": "T55",
+      "domain": 8,
+      "name": "pagamento_cartao",
+      "pk": "id_transacao",
+      "fks": [
+        [
+          "id_transacao",
+          "transacao_pagamento",
+          "id_transacao"
+        ],
+        [
+          "id_cartao",
+          "cartao_salvo",
+          "id_cartao"
+        ],
+        [
+          "numero_parcelas",
+          "tabela_parcelamento",
+          "numero_parcelas"
+        ]
+      ],
+      "cols": [
+        [
+          "id_transacao",
+          "UUID",
+          "PK, FK",
+          "Subtipo 1:1 de transacao_pagamento"
+        ],
+        [
+          "id_cartao",
+          "UUID",
+          "FK NOT NULL",
+          "Cartão utilizado"
+        ],
+        [
+          "numero_parcelas",
+          "SMALLINT",
+          "FK NOT NULL",
+          "Parcelamento selecionado (ex.: 5x)"
+        ],
+        [
+          "valor_parcela",
+          "DECIMAL(10,2)",
+          "NOT NULL",
+          "R$ 53,88"
+        ]
+      ],
+      "nf4_note": "4FN (Subtipo ISA): Isola atributos exclusivos de cartão sem NULLs em PIX/BTC."
+    },
+    {
+      "code": "T56",
+      "domain": 8,
+      "name": "pagamento_pix",
+      "pk": "id_transacao",
+      "fks": [
+        [
+          "id_transacao",
+          "transacao_pagamento",
+          "id_transacao"
+        ]
+      ],
+      "cols": [
+        [
+          "id_transacao",
+          "UUID",
+          "PK, FK",
+          "Subtipo 1:1 de transacao_pagamento"
+        ],
+        [
+          "codigo_copia_cola",
+          "TEXT",
+          "NOT NULL",
+          "00020126580014BR.GOV.BCB.PIX..."
+        ],
+        [
+          "expira_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Expiração do QR PIX"
+        ]
+      ],
+      "nf4_note": "4FN (Subtipo ISA): Campos exclusivos de PIX."
+    },
+    {
+      "code": "T57",
+      "domain": 8,
+      "name": "pagamento_bitcoin",
+      "pk": "id_transacao",
+      "fks": [
+        [
+          "id_transacao",
+          "transacao_pagamento",
+          "id_transacao"
+        ],
+        [
+          "id_rede",
+          "rede_blockchain",
+          "id_rede"
+        ]
+      ],
+      "cols": [
+        [
+          "id_transacao",
+          "UUID",
+          "PK, FK",
+          "Subtipo 1:1 de transacao_pagamento"
+        ],
+        [
+          "id_rede",
+          "SMALLINT",
+          "FK NOT NULL",
+          "Rede Bitcoin"
+        ],
+        [
+          "endereco_carteira",
+          "VARCHAR(90)",
+          "NOT NULL",
+          "bc1q...x8z3c"
+        ],
+        [
+          "valor_btc",
+          "DECIMAL(16,8)",
+          "NOT NULL",
+          "0.08200000"
+        ],
+        [
+          "cotacao_conversao",
+          "DECIMAL(14,2)",
+          "NOT NULL",
+          "Taxa em tempo real"
+        ]
+      ],
+      "nf4_note": "4FN (Subtipo ISA): Campos exclusivos de Bitcoin."
+    },
+    {
+      "code": "T58",
+      "domain": 8,
+      "name": "pagamento_boleto",
+      "pk": "id_transacao",
+      "fks": [
+        [
+          "id_transacao",
+          "transacao_pagamento",
+          "id_transacao"
+        ]
+      ],
+      "cols": [
+        [
+          "id_transacao",
+          "UUID",
+          "PK, FK",
+          "Subtipo 1:1"
+        ],
+        [
+          "linha_digitavel",
+          "VARCHAR(60)",
+          "NOT NULL",
+          "Código de barras"
+        ],
+        [
+          "vencimento",
+          "DATE",
+          "NOT NULL",
+          "Até 3 dias úteis"
+        ]
+      ],
+      "nf4_note": "4FN (Subtipo ISA): Campos exclusivos de Boleto."
+    },
+    {
+      "code": "T59",
+      "domain": 8,
+      "name": "pagamento_transferencia",
+      "pk": "id_transacao",
+      "fks": [
+        [
+          "id_transacao",
+          "transacao_pagamento",
+          "id_transacao"
+        ]
+      ],
+      "cols": [
+        [
+          "id_transacao",
+          "UUID",
+          "PK, FK",
+          "Subtipo 1:1"
+        ],
+        [
+          "banco_codigo",
+          "VARCHAR(10)",
+          "NOT NULL",
+          "Código bancário"
+        ],
+        [
+          "conta_destino",
+          "VARCHAR(30)",
+          "NOT NULL",
+          "Conta institucional Trevo Digital"
+        ]
+      ],
+      "nf4_note": "4FN (Subtipo ISA): Campos exclusivos de Transferência Bancária."
+    },
+    {
+      "code": "T60",
+      "domain": 8,
+      "name": "erro_pagamento_log",
+      "pk": "id_erro",
+      "fks": [
+        [
+          "id_transacao",
+          "transacao_pagamento",
+          "id_transacao"
+        ]
+      ],
+      "cols": [
+        [
+          "id_erro",
+          "UUID",
+          "PK",
+          "ID do erro registrado"
+        ],
+        [
+          "id_transacao",
+          "UUID",
+          "FK NOT NULL",
+          "Transação que falhou"
+        ],
+        [
+          "codigo_motivo",
+          "VARCHAR(40)",
+          "NOT NULL",
+          "SALDO_INSUFICIENTE, ENDERECO_INVALIDO, REDE_BLOCKCHAIN"
+        ],
+        [
+          "mensagem_usuario",
+          "VARCHAR(200)",
+          "NOT NULL",
+          "Texto do modal 'Pagamento com Bitcoin Não Concluído'"
+        ],
+        [
+          "registrado_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Momento da falha"
+        ]
+      ],
+      "nf4_note": "4FN: Múltiplas causas de erro registradas independentemente da transação."
+    },
+    {
+      "code": "T61",
+      "domain": 9,
+      "name": "tag_avaliacao",
+      "pk": "id_tag",
+      "fks": [],
+      "cols": [
+        [
+          "id_tag",
+          "SMALLINT",
+          "PK",
+          "ID da tag rápida do Modal Desktop"
+        ],
+        [
+          "slug",
+          "VARCHAR(30)",
+          "UNIQUE NOT NULL",
+          "embalagem-sustentavel, entrega-prazo, blockchain"
+        ],
+        [
+          "rotulo",
+          "VARCHAR(50)",
+          "NOT NULL",
+          "Embalagem Sustentável, Entrega no Prazo..."
+        ]
+      ],
+      "nf4_note": "3FN: Domínio padronizado dos chips de destaque no Modal de Avaliação Desktop."
+    },
+    {
+      "code": "T62",
+      "domain": 9,
+      "name": "avaliacao_produto",
+      "pk": "id_avaliacao",
+      "fks": [
+        [
+          "id_produto",
+          "produto",
+          "id_produto"
+        ],
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "id_pedido",
+          "pedido",
+          "id_pedido"
+        ]
+      ],
+      "cols": [
+        [
+          "id_avaliacao",
+          "UUID",
+          "PK",
+          "ID da avaliação"
+        ],
+        [
+          "id_produto",
+          "UUID",
+          "FK NOT NULL",
+          "Produto avaliado"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "FK NOT NULL",
+          "Comprador avaliador"
+        ],
+        [
+          "id_pedido",
+          "UUID",
+          "FK NOT NULL",
+          "Garante compra verificada"
+        ],
+        [
+          "nota_estrelas",
+          "SMALLINT",
+          "NOT NULL",
+          "1 a 5 estrelas"
+        ],
+        [
+          "comentario",
+          "VARCHAR(500)",
+          "NOT NULL",
+          "Feedback exibido na Tela de Produto"
+        ],
+        [
+          "criada_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Data da avaliação"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Fato unitário da avaliação sem listas de tags ou fotos."
+    },
+    {
+      "code": "T63",
+      "domain": 9,
+      "name": "avaliacao_tag_selecionada",
+      "pk": "id_avaliacao, id_tag",
+      "fks": [
+        [
+          "id_avaliacao",
+          "avaliacao_produto",
+          "id_avaliacao"
+        ],
+        [
+          "id_tag",
+          "tag_avaliacao",
+          "id_tag"
+        ]
+      ],
+      "cols": [
+        [
+          "id_avaliacao",
+          "UUID",
+          "PK, FK",
+          "Avaliação"
+        ],
+        [
+          "id_tag",
+          "SMALLINT",
+          "PK, FK",
+          "Tag selecionada no modal"
+        ]
+      ],
+      "nf4_note": "4FN: Elimina MVD avaliacao_produto ↠ tag | foto (razão clássica da 4ª Forma Normal)."
+    },
+    {
+      "code": "T64",
+      "domain": 9,
+      "name": "avaliacao_foto",
+      "pk": "id_foto",
+      "fks": [
+        [
+          "id_avaliacao",
+          "avaliacao_produto",
+          "id_avaliacao"
+        ]
+      ],
+      "cols": [
+        [
+          "id_foto",
+          "UUID",
+          "PK",
+          "ID da foto anexada"
+        ],
+        [
+          "id_avaliacao",
+          "UUID",
+          "FK NOT NULL",
+          "Avaliação"
+        ],
+        [
+          "url_imagem",
+          "VARCHAR(255)",
+          "NOT NULL",
+          "Foto enviada no Modal Desktop"
+        ],
+        [
+          "ordem",
+          "SMALLINT",
+          "NOT NULL",
+          "Ordem de exibição"
+        ]
+      ],
+      "nf4_note": "4FN: Fato multivalorado independente de avaliacao_tag_selecionada."
+    },
+    {
+      "code": "T65",
+      "domain": 9,
+      "name": "avaliacao_voto_util",
+      "pk": "id_avaliacao, id_usuario",
+      "fks": [
+        [
+          "id_avaliacao",
+          "avaliacao_produto",
+          "id_avaliacao"
+        ],
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ]
+      ],
+      "cols": [
+        [
+          "id_avaliacao",
+          "UUID",
+          "PK, FK",
+          "Avaliação votada"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "PK, FK",
+          "Usuário que marcou como útil"
+        ],
+        [
+          "votado_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Timestamp"
+        ]
+      ],
+      "nf4_note": "4FN: Impede voto duplicado por usuário."
+    },
+    {
+      "code": "T66",
+      "domain": 10,
+      "name": "bot_intencao",
+      "pk": "id_intencao",
+      "fks": [
+        [
+          "codigo_voucher_sugerido",
+          "voucher",
+          "codigo_voucher"
+        ]
+      ],
+      "cols": [
+        [
+          "id_intencao",
+          "SMALLINT",
+          "PK",
+          "ID da intenção do TrevoBot"
+        ],
+        [
+          "codigo",
+          "VARCHAR(40)",
+          "UNIQUE NOT NULL",
+          "DESCONTO_CARTAO, DUVIDA_ENTREGA"
+        ],
+        [
+          "template_resposta",
+          "TEXT",
+          "NOT NULL",
+          "Sim! Use o voucher 'TREVO35' para 35%..."
+        ],
+        [
+          "codigo_voucher_sugerido",
+          "VARCHAR(24)",
+          "FK NULL",
+          "TREVO35"
+        ]
+      ],
+      "nf4_note": "3FN: Base de conhecimento estruturada do assistente TrevoBot."
+    },
+    {
+      "code": "T67",
+      "domain": 10,
+      "name": "bot_sessao",
+      "pk": "id_bot_sessao",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "id_carrinho",
+          "carrinho",
+          "id_carrinho"
+        ]
+      ],
+      "cols": [
+        [
+          "id_bot_sessao",
+          "UUID",
+          "PK",
+          "ID da conversa"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "FK NOT NULL",
+          "Usuário"
+        ],
+        [
+          "id_carrinho",
+          "UUID",
+          "FK NULL",
+          "Contexto do checkout"
+        ],
+        [
+          "iniciada_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Abertura do chat"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Separa cabeçalho da conversa das mensagens."
+    },
+    {
+      "code": "T68",
+      "domain": 10,
+      "name": "bot_mensagem",
+      "pk": "id_mensagem",
+      "fks": [
+        [
+          "id_bot_sessao",
+          "bot_sessao",
+          "id_bot_sessao"
+        ],
+        [
+          "id_intencao",
+          "bot_intencao",
+          "id_intencao"
+        ]
+      ],
+      "cols": [
+        [
+          "id_mensagem",
+          "UUID",
+          "PK",
+          "ID da mensagem"
+        ],
+        [
+          "id_bot_sessao",
+          "UUID",
+          "FK NOT NULL",
+          "Sessão do chat"
+        ],
+        [
+          "remetente",
+          "VARCHAR(10)",
+          "NOT NULL",
+          "BOT ou USER"
+        ],
+        [
+          "conteudo",
+          "TEXT",
+          "NOT NULL",
+          "Texto da bolha"
+        ],
+        [
+          "id_intencao",
+          "SMALLINT",
+          "FK NULL",
+          "Intenção detectada"
+        ],
+        [
+          "enviada_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Ordem cronológica"
+        ]
+      ],
+      "nf4_note": "4FN: Histórico ordenado de mensagens."
+    },
+    {
+      "code": "T69",
+      "domain": 10,
+      "name": "notificacao_tipo",
+      "pk": "codigo_tipo",
+      "fks": [],
+      "cols": [
+        [
+          "codigo_tipo",
+          "VARCHAR(30)",
+          "PK",
+          "PEDIDO_APROVADO, ERRO_BTC, PROMO_VOUCHER"
+        ],
+        [
+          "titulo_padrao",
+          "VARCHAR(80)",
+          "NOT NULL",
+          "Título exibido no sininho do header"
+        ]
+      ],
+      "nf4_note": "3FN: Catálogo de tipos de notificação."
+    },
+    {
+      "code": "T70",
+      "domain": 10,
+      "name": "notificacao_usuario",
+      "pk": "id_notificacao",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "codigo_tipo",
+          "notificacao_tipo",
+          "codigo_tipo"
+        ]
+      ],
+      "cols": [
+        [
+          "id_notificacao",
+          "UUID",
+          "PK",
+          "ID da notificação"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "FK NOT NULL",
+          "Destinatário"
+        ],
+        [
+          "codigo_tipo",
+          "VARCHAR(30)",
+          "FK NOT NULL",
+          "Tipo"
+        ],
+        [
+          "mensagem",
+          "VARCHAR(200)",
+          "NOT NULL",
+          "Resumo da notificação"
+        ],
+        [
+          "lida",
+          "BOOLEAN",
+          "NOT NULL",
+          "Badge do ícone sino"
+        ],
+        [
+          "criada_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Data"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Caixa de entrada de alertas do usuário."
+    },
+    {
+      "code": "T71",
+      "domain": 10,
+      "name": "auditoria_acesso",
+      "pk": "id_evento",
+      "fks": [
+        [
+          "id_usuario",
+          "usuario",
+          "id_usuario"
+        ],
+        [
+          "id_permissao",
+          "permissao",
+          "id_permissao"
+        ]
+      ],
+      "cols": [
+        [
+          "id_evento",
+          "UUID",
+          "PK",
+          "ID do log de acesso"
+        ],
+        [
+          "id_usuario",
+          "UUID",
+          "FK NULL",
+          "Usuário ou NULL para Visitante"
+        ],
+        [
+          "id_permissao",
+          "SMALLINT",
+          "FK NOT NULL",
+          "Recurso/ação avaliada"
+        ],
+        [
+          "canal",
+          "VARCHAR(20)",
+          "NOT NULL",
+          "MOBILE_KIVY ou WEB_DESKTOP"
+        ],
+        [
+          "permitido",
+          "BOOLEAN",
+          "NOT NULL",
+          "Resultado da checagem RBAC"
+        ],
+        [
+          "registrado_em",
+          "TIMESTAMP",
+          "NOT NULL",
+          "Timestamp do evento"
+        ]
+      ],
+      "nf4_note": "3FN/4FN: Trilha de auditoria imutável para segurança e conformidade."
+    }
+  ]
+}

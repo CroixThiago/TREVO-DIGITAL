@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+
+  <defs>
+    <filter id="shadow-xs" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#003461" flood-opacity="0.09"/>
+    </filter>
+    <filter id="shadow-sm" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#003461" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-md" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#003461" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadow-lg" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#003461" flood-opacity="0.24"/>
+    </filter>
+    <linearGradient id="clover-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE300"/>
+      <stop offset="55%" stop-color="#6AC41A"/>
+      <stop offset="100%" stop-color="#399E1A"/>
+    </linearGradient>
+    <linearGradient id="clover-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF000"/>
+      <stop offset="60%" stop-color="#D4E100"/>
+      <stop offset="100%" stop-color="#9AC800"/>
+    </linearGradient>
+    <linearGradient id="clover-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80D400"/>
+      <stop offset="60%" stop-color="#4AB818"/>
+      <stop offset="100%" stop-color="#2B8A14"/>
+    </linearGradient>
+    <linearGradient id="bot-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#003461"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0083CA"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D32F2F"/>
+    </marker>
+  </defs>
+
+
+  <!-- Board Background -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#F4F6F8"/>
+  <!-- Top Institutional Bar -->
+  <rect x="0" y="0" width="1600" height="86" fill="#003461"/>
+  <rect x="0" y="83" width="1600" height="3" fill="#0083CA"/>
+  
+  <g transform="translate(34, 17) scale(0.52)">
+    <!-- Top Leaf -->
+    <path d="M52,46 C44,35 34,23 36,12 C38,2 50,-2 60,4 C70,10 71,24 62,38 C58,44 54,47 52,46 Z" fill="url(#clover-top)"/>
+    <path d="M52,46 C50,34 52,18 60,4 C68,12 68,26 59,39 Z" fill="#45A817" opacity="0.65"/>
+    <!-- Bottom Left Leaf -->
+    <path d="M47,50 C34,47 18,49 10,60 C2,71 5,86 18,90 C30,94 40,86 35,72 C32,63 39,55 47,50 Z" fill="url(#clover-left)"/>
+    <path d="M47,50 C37,54 31,61 33,70 C28,63 29,55 47,50 Z" fill="#DCE8B6" opacity="0.7"/>
+    <!-- Bottom Right Leaf -->
+    <path d="M54,51 C66,46 83,51 90,64 C96,77 88,92 73,93 C58,94 48,82 52,66 C54,58 56,54 54,51 Z" fill="url(#clover-right)"/>
+    <path d="M56,57 C66,57 76,65 73,75 C70,83 59,82 56,73 C62,76 68,72 67,65 C66,61 60,59 56,57 Z" fill="#DCE8B6" opacity="0.85"/>
+  </g>
+
+  <text x="96" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#FFFFFF" letter-spacing="0.3">TrevoDigital</text>
+  <line x1="256" y1="20" x2="256" y2="66" stroke="#1E5282" stroke-width="1.5"/>
+  <text x="278" y="25" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#00AFAD" letter-spacing="1.4">DESIGN SYSTEM v1.0 • PRANCHA 14 / 14</text>
+  <text x="278" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#FFFFFF">Documentação Visual das APIs REST — FastAPI + OpenAPI 3.1 + RBAC</text>
+  <text x="278" y="68" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Contratos HTTP/JSON unificados para Mobile Kivy, Web Desktop e Integrações</text>
+  <rect x="1156" y="27" width="408" height="32" rx="16" fill="#0A457A" stroke="#0083CA" stroke-width="1"/>
+  <text x="1360" y="47" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">OPENAPI 3.1  •  BEARER TOKEN  •  18 ENDPOINTS</text>
+
+<rect x="40" y="106" width="488" height="316" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Autenticação &amp; Acesso</text>
+  <line x1="62" y1="152" x2="506" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="416" y="121" width="90" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="461.0" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">4 ROTAS</text>
+<rect x="58" y="168" width="452" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="66" y="177" width="52" height="22" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="92" y="191.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="128" y="188" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/auth/login</text>
+<text x="128" y="202" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Login com e-mail e senha</text>
+<rect x="58" y="216" width="452" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="66" y="225" width="52" height="22" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="92" y="239.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="128" y="236" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/auth/biometric</text>
+<text x="128" y="250" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Autenticação biométrica (Facial / Digital)</text>
+<rect x="58" y="264" width="452" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="66" y="273" width="52" height="22" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="92" y="287.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="128" y="284" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/auth/oauth/{provider}</text>
+<text x="128" y="298" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Login Social (Google, Apple, Microsoft)</text>
+<rect x="58" y="312" width="452" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="66" y="321" width="52" height="22" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="92" y="335.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="128" y="332" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/auth/me</text>
+<text x="128" y="346" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Perfil e permissões do usuário autenticado</text>
+<rect x="552" y="106" width="504" height="316" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="574" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Catálogo &amp; SEO</text>
+  <line x1="574" y1="152" x2="1034" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="944" y="121" width="90" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="989.0" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">4 ROTAS</text>
+<rect x="570" y="168" width="468" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="578" y="177" width="52" height="22" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="604" y="191.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="640" y="188" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/categories</text>
+<text x="640" y="202" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Lista categorias com temas cromáticos WCAG</text>
+<rect x="570" y="216" width="468" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="578" y="225" width="52" height="22" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="604" y="239.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="640" y="236" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/products</text>
+<text x="640" y="250" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Lista produtos paginados (Mobile Load More / Desktop S</text>
+<rect x="570" y="264" width="468" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="578" y="273" width="52" height="22" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="604" y="287.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="640" y="284" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/products/{identifier}</text>
+<text x="640" y="298" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Detalhe completo do produto + Blockchain + Avaliações</text>
+<rect x="570" y="312" width="468" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="578" y="321" width="52" height="22" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="604" y="335.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="640" y="332" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/products/{identifier}/seo-jsonld</text>
+<text x="640" y="346" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Schema.org Product JSON-LD para SEO</text>
+<rect x="1080" y="106" width="480" height="316" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="1102" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Avaliações, TrevoBot &amp; Auditoria</text>
+  <line x1="1102" y1="152" x2="1538" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1448" y="121" width="90" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1493.0" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">6 ROTAS</text>
+<rect x="1098" y="168" width="444" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="1106" y="177" width="52" height="22" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="1132" y="191.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="1168" y="188" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/reviews/tags</text>
+<text x="1168" y="202" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Lista chips de destaque do Modal de Avaliação Desktop</text>
+<rect x="1098" y="216" width="444" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="1106" y="225" width="52" height="22" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="1132" y="239.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="1168" y="236" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/products/{id_produto}/reviews</text>
+<text x="1168" y="250" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Lista avaliações verificadas do produto</text>
+<rect x="1098" y="264" width="444" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="1106" y="273" width="52" height="22" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="1132" y="287.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="1168" y="284" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/products/{id_produto}/reviews</text>
+<text x="1168" y="298" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Envia avaliação verificada (Diferencial 2 - 4FN)</text>
+<rect x="1098" y="312" width="444" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="1106" y="321" width="52" height="22" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="1132" y="335.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="1168" y="332" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/trevobot/message</text>
+<text x="1168" y="346" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Envia mensagem ao assistente virtual TrevoBot</text>
+<rect x="1098" y="360" width="444" height="40" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<rect x="1106" y="369" width="52" height="22" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="1132" y="383.5" font-family="Consolas, 'Courier New', monospace" font-size="9.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="1168" y="380" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">/api/v1/admin/audit</text>
+<text x="1168" y="394" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="9.5" fill="#64748B">Trilha de auditoria RBAC (Exclusivo ADMIN)</text>
+<rect x="40" y="444" width="1520" height="434" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="476" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Carrinho &amp; Checkout 6 Etapas</text>
+  <line x1="62" y1="490" x2="1538" y2="490" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1448" y="459" width="90" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1493.0" y="474" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">9 ROTAS</text>
+<rect x="62" y="508" width="724" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="74" y="522" width="62" height="24" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="105" y="538" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="148" y="532" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#003461">/api/v1/cart</text>
+<text x="148" y="551" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Estado atual do carrinho e cálculo de totais</text>
+<rect x="62" y="576" width="724" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="74" y="590" width="62" height="24" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="105" y="606" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="148" y="600" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#003461">/api/v1/cart/items</text>
+<text x="148" y="619" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Adiciona item ao carrinho</text>
+<rect x="62" y="644" width="724" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="74" y="658" width="62" height="24" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="105" y="674" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="148" y="668" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#003461">/api/v1/cart/voucher</text>
+<text x="148" y="687" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Aplica cupom promocional (ex.: TREVO35)</text>
+<rect x="62" y="712" width="724" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="74" y="726" width="62" height="24" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="105" y="742" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="148" y="736" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#003461">/api/v1/cart/insurance</text>
+<text x="148" y="755" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Seleciona opção de seguro (COMPLETO, BASICO, SEM_SEGURO)</text>
+<rect x="62" y="780" width="724" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="74" y="794" width="62" height="24" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="105" y="810" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="148" y="804" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#003461">/api/v1/shipping/estimate</text>
+<text x="148" y="823" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Simula frete e prazo de entrega por CEP</text>
+<rect x="806" y="508" width="724" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="818" y="522" width="62" height="24" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="849" y="538" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="892" y="532" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#003461">/api/v1/checkout/addresses</text>
+<text x="892" y="551" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Lista endereços do usuário (Etapa 2)</text>
+<rect x="806" y="576" width="724" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="818" y="590" width="62" height="24" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="849" y="606" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="892" y="600" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#003461">/api/v1/checkout/cards</text>
+<text x="892" y="619" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Lista cartões salvos mascarados PCI-DSS (Etapa 4)</text>
+<rect x="806" y="644" width="724" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="818" y="658" width="62" height="24" rx="4" fill="#EBF5FC" stroke="#0083CA"/>
+<text x="849" y="674" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#0083CA" text-anchor="middle">GET</text>
+<text x="892" y="668" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#003461">/api/v1/checkout/installments</text>
+<text x="892" y="687" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Simula parcelamento 1x-5x sem juros e 6x-11x com juros</text>
+<rect x="806" y="712" width="724" height="56" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="818" y="726" width="62" height="24" rx="4" fill="#E6F4EA" stroke="#1E8E3E"/>
+<text x="849" y="742" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#1E8E3E" text-anchor="middle">POST</text>
+<text x="892" y="736" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#003461">/api/v1/checkout/pay</text>
+<text x="892" y="755" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Finaliza pedido e processa pagamento (Cartão, PIX, Bitcoin, Boleto)</text>
+<rect x="40" y="898" width="1520" height="180" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="930" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Fluxo Padrão de Requisição, Segurança &amp; Documentação Interativa</text>
+  <line x1="62" y1="944" x2="1538" y2="944" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1357.6" y="913" width="180.4" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1447.8" y="928" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">SWAGGER + REDOC + JSON</text>
+<rect x="64" y="958" width="476" height="100" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="64" y="958" width="6" height="100" rx="3" fill="#003461"/>
+<text x="82" y="982" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">1. Autenticação Bearer</text>
+<text x="82" y="1004" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">POST /api/v1/auth/login retorna token SHA-256 vinculado à</text>
+<text x="82" y="1020" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">tabela sessao_dispositivo (T12). Enviar em Authorization:</text>
+<text x="82" y="1036" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Bearer &lt;token&gt;.</text>
+<rect x="562" y="958" width="476" height="100" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="562" y="958" width="6" height="100" rx="3" fill="#0083CA"/>
+<text x="580" y="982" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">2. Guarda RBAC &amp; Auditoria</text>
+<text x="580" y="1004" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Rotas protegidas executam AccessControlGuard antes de acessar</text>
+<text x="580" y="1020" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">o LocalJsonRepository/SQLite e registram em auditoria_acesso</text>
+<text x="580" y="1036" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">(T71).</text>
+<rect x="1060" y="958" width="476" height="100" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<rect x="1060" y="958" width="6" height="100" rx="3" fill="#00AFAD"/>
+<text x="1078" y="982" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">3. Contrato OpenAPI 3.1</text>
+<text x="1078" y="1004" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">Esquema gerado automaticamente em data/schema/openapi.json,</text>
+<text x="1078" y="1020" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" fill="#475569">/docs (Swagger UI) e /redoc para consumo de clientes.</text>
+
+  <line x1="40" y1="1096" x2="1560" y2="1096" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="40" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#64748B">Trevo Digital Design System v1.0.0 — Estrutura escalável para SEO, Fluidez e Reuso (15+ países)</text>
+  <text x="1560" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461" text-anchor="end">Prancha 14 — Documentação Visual das APIs REST (OpenAPI 3.1)</text>
+
+</svg>

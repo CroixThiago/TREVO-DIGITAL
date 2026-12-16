@@ -1,0 +1,85 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "name": "Trevo Digital Design System",
+    "version": "2.0.0",
+    "brand": "TrevoDigital",
+    "accessibilityTarget": "WCAG 2.2 Level AAA (>= 7.0:1 normal text, >= 4.5:1 large text, >= 3.0:1 UI borders)",
+    "colorModes": ["light", "dark"]
+  },
+  "color": {
+    "brand": {
+      "navy": { "value": "#003461", "contrastWhite": "12.62:1 (AAA)" },
+      "blueRaw": { "value": "#0083CA", "note": "Decorativo/ícones; para texto e botões usar blueAAA (#004E89)" },
+      "blueAAA": { "value": "#004E89", "contrastWhite": "8.57:1 (AAA)" },
+      "tealRaw": { "value": "#00AFAD" },
+      "tealAAA": { "value": "#005756", "contrastWhite": "8.41:1 (AAA)" },
+      "orangeRaw": { "value": "#F26522" },
+      "orangeAAA": { "value": "#942F00", "contrastWhite": "7.88:1 (AAA)" },
+      "amber": { "value": "#FCAF17", "contrastDarkInk": "8.98:1 (AAA com #001F3A)" }
+    },
+    "modes": {
+      "light": {
+        "canvas": "#EEF2F6",
+        "surface": "#FFFFFF",
+        "surfaceSubtle": "#F8FAFC",
+        "border": "#64748B",
+        "borderSubtle": "#94A3B8",
+        "textPrimary": "#0F172A",
+        "textSecondary": "#334155",
+        "textMuted": "#475569",
+        "link": "#004E89",
+        "actionBg": "#004E89",
+        "actionFg": "#FFFFFF",
+        "headerBg": "#003461",
+        "headerFg": "#FFFFFF",
+        "successFg": "#14532D",
+        "successBg": "#ECFDF5",
+        "errorFg": "#881313",
+        "errorBg": "#FEF2F2",
+        "focusRing": "#004E89",
+        "categories": {
+          "recomendados": { "bg": "#003461", "fg": "#FFFFFF" },
+          "moda": { "bg": "#942F00", "fg": "#FFFFFF" },
+          "casa": { "bg": "#FCAF17", "fg": "#001F3A" },
+          "saude": { "bg": "#005756", "fg": "#FFFFFF" }
+        }
+      },
+      "dark": {
+        "canvas": "#060E18",
+        "surface": "#0D1B2A",
+        "surfaceSubtle": "#14263B",
+        "border": "#5A7D9E",
+        "borderSubtle": "#3B5773",
+        "textPrimary": "#F8FAFC",
+        "textSecondary": "#CBD5E1",
+        "textMuted": "#B8C7D9",
+        "link": "#7DD3FC",
+        "actionBg": "#56B8F5",
+        "actionFg": "#041527",
+        "headerBg": "#091524",
+        "headerFg": "#F8FAFC",
+        "successFg": "#86EFAC",
+        "successBg": "#052E16",
+        "errorFg": "#FECACA",
+        "errorBg": "#2D0A0E",
+        "focusRing": "#7DD3FC",
+        "categories": {
+          "recomendados": { "bg": "#0A223D", "fg": "#F8FAFC" },
+          "moda": { "bg": "#4A1803", "fg": "#FFD8C4" },
+          "casa": { "bg": "#3D2800", "fg": "#FDE047" },
+          "saude": { "bg": "#042F2E", "fg": "#99F6E4" }
+        }
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "brand": "'Georgia', 'Merriweather', 'Times New Roman', serif",
+      "sans": "'Roboto', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "mono": "'JetBrains Mono', 'Roboto Mono', monospace"
+    }
+  },
+  "spacing": { "1": "4px", "2": "8px", "3": "12px", "4": "16px", "5": "20px", "6": "24px", "8": "32px" },
+  "radius": { "xs": "4px", "sm": "6px", "md": "8px", "lg": "12px", "pill": "9999px" }
+}

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+
+  <defs>
+    <filter id="shadow-xs" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#003461" flood-opacity="0.09"/>
+    </filter>
+    <filter id="shadow-sm" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#003461" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-md" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#003461" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadow-lg" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#003461" flood-opacity="0.24"/>
+    </filter>
+    <linearGradient id="clover-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE300"/>
+      <stop offset="55%" stop-color="#6AC41A"/>
+      <stop offset="100%" stop-color="#399E1A"/>
+    </linearGradient>
+    <linearGradient id="clover-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF000"/>
+      <stop offset="60%" stop-color="#D4E100"/>
+      <stop offset="100%" stop-color="#9AC800"/>
+    </linearGradient>
+    <linearGradient id="clover-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80D400"/>
+      <stop offset="60%" stop-color="#4AB818"/>
+      <stop offset="100%" stop-color="#2B8A14"/>
+    </linearGradient>
+    <linearGradient id="bot-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#003461"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0083CA"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D32F2F"/>
+    </marker>
+  </defs>
+
+
+  <!-- Board Background -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#F4F6F8"/>
+  <!-- Top Institutional Bar -->
+  <rect x="0" y="0" width="1600" height="86" fill="#003461"/>
+  <rect x="0" y="83" width="1600" height="3" fill="#0083CA"/>
+  
+  <g transform="translate(34, 17) scale(0.52)">
+    <!-- Top Leaf -->
+    <path d="M52,46 C44,35 34,23 36,12 C38,2 50,-2 60,4 C70,10 71,24 62,38 C58,44 54,47 52,46 Z" fill="url(#clover-top)"/>
+    <path d="M52,46 C50,34 52,18 60,4 C68,12 68,26 59,39 Z" fill="#45A817" opacity="0.65"/>
+    <!-- Bottom Left Leaf -->
+    <path d="M47,50 C34,47 18,49 10,60 C2,71 5,86 18,90 C30,94 40,86 35,72 C32,63 39,55 47,50 Z" fill="url(#clover-left)"/>
+    <path d="M47,50 C37,54 31,61 33,70 C28,63 29,55 47,50 Z" fill="#DCE8B6" opacity="0.7"/>
+    <!-- Bottom Right Leaf -->
+    <path d="M54,51 C66,46 83,51 90,64 C96,77 88,92 73,93 C58,94 48,82 52,66 C54,58 56,54 54,51 Z" fill="url(#clover-right)"/>
+    <path d="M56,57 C66,57 76,65 73,75 C70,83 59,82 56,73 C62,76 68,72 67,65 C66,61 60,59 56,57 Z" fill="#DCE8B6" opacity="0.85"/>
+  </g>
+
+  <text x="96" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#FFFFFF" letter-spacing="0.3">TrevoDigital</text>
+  <line x1="256" y1="20" x2="256" y2="66" stroke="#1E5282" stroke-width="1.5"/>
+  <text x="278" y="25" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#00AFAD" letter-spacing="1.4">DESIGN SYSTEM v1.0 • PRANCHA 06 / 06</text>
+  <text x="278" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#FFFFFF">Arquitetura Técnica: Kivy Mobile + FastAPI/Jinja2 Web + JSON Local</text>
+  <text x="278" y="68" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Stack 100% Python, persistência local sem SGBD externo, SEO nativo e zero Markdown</text>
+  <rect x="1156" y="27" width="408" height="32" rx="16" fill="#0A457A" stroke="#0083CA" stroke-width="1"/>
+  <text x="1360" y="47" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">KIVY (.KV)  •  FASTAPI + JINJA2  •  LOCAL JSON</text>
+
+<rect x="40" y="106" width="980" height="554" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">1. Arquitetura em Camadas &amp; Fonte Única de Verdade (Single Source of Truth)</text>
+  <line x1="62" y1="152" x2="998" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="896.8" y="121" width="101.2" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="947.4" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">100% PYTHON</text>
+<rect x="64" y="168" width="932" height="72" rx="8" fill="#EBF5FC" stroke="#0083CA" stroke-width="1.5"/>
+<text x="84" y="192" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#003461">CAMADA 1 • DESIGN SYSTEM TOKENS (design-system/tokens/)</text>
+<rect x="84" y="202" width="430" height="28" rx="5" fill="#FFFFFF" stroke="#0083CA"/>
+<text x="299" y="220" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#003461" text-anchor="middle">design-tokens.json  →  Kivy ThemeManager</text>
+<rect x="546" y="202" width="430" height="28" rx="5" fill="#FFFFFF" stroke="#00AFAD"/>
+<text x="761" y="220" font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700" fill="#003461" text-anchor="middle">tokens.css  →  Web Desktop (FastAPI + Jinja2)</text>
+<line x1="299" y1="240" x2="299" y2="274" stroke="#0083CA" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<line x1="761" y1="240" x2="761" y2="274" stroke="#0083CA" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<rect x="64" y="276" width="452" height="148" rx="8" fill="#FFFFFF" stroke="#003461" stroke-width="1.8" filter="url(#shadow-xs)"/>
+<rect x="64" y="276" width="452" height="32" rx="8" fill="#003461"/>
+<text x="82" y="297" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">APP MOBILE • KIVY PURO (.KV) — mobile_kivy/</text>
+<text x="80" y="330" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#334155">• UI declarativa em .kv customizada (sem KivyMD) com ThemeManager.</text>
+<text x="80" y="352" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#334155">• ScreenManager gerenciando as 16+ telas (Splash → Checkout → Modais).</text>
+<text x="80" y="374" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#334155">• Widgets reutilizáveis: TDTopBar, TDProductCard, TDStepper, TrevoBot.</text>
+<text x="80" y="396" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#334155">• Empacotamento Android nativo via Buildozer / Python-for-Android.</text>
+<rect x="544" y="276" width="452" height="148" rx="8" fill="#FFFFFF" stroke="#00AFAD" stroke-width="1.8" filter="url(#shadow-xs)"/>
+<rect x="544" y="276" width="452" height="32" rx="8" fill="#00AFAD"/>
+<text x="562" y="297" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="700" fill="#003461">FRONT WEB DESKTOP • FASTAPI + JINJA2 — web_desktop/</text>
+<text x="560" y="330" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#334155">• Server-Side Rendering (HTML5 semântico + CSS tokens.css) para SEO real.</text>
+<text x="560" y="352" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#334155">• Schema.org JSON-LD (Product, AggregateRating, Offer) em cada item.</text>
+<text x="560" y="374" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#334155">• Grid 12 cols (4 produtos/linha) + Paginação Numérica (?page=N).</text>
+<text x="560" y="396" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#334155">• Diferencial 1 (Buy Box 2-col sticky) + Diferencial 2 (Modal Avaliação).</text>
+<line x1="299" y1="424" x2="299" y2="454" stroke="#003461" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<line x1="761" y1="424" x2="761" y2="454" stroke="#003461" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<rect x="64" y="456" width="932" height="86" rx="8" fill="#F8FAFC" stroke="#F26522" stroke-width="1.8"/>
+<text x="84" y="480" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#F26522">CAMADA 3 • CORE COMPARTILHADO EM PYTHON PURO (core/)</text>
+<rect x="84" y="492" width="214" height="38" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="94" y="508" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">models.py</text>
+<text x="94" y="523" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B">Product, Cart, Order, Review</text>
+<rect x="310" y="492" width="214" height="38" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="320" y="508" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">pricing.py</text>
+<text x="320" y="523" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B">TREVO35 (35%), Seguro, Parcelas</text>
+<rect x="536" y="492" width="214" height="38" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="546" y="508" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">shipping.py</text>
+<text x="546" y="523" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B">Frete CEP &amp; Datas</text>
+<rect x="762" y="492" width="214" height="38" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="772" y="508" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" fill="#003461">payments.py</text>
+<text x="772" y="523" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B">PIX BCB, BTC, Cartão 1x–11x</text>
+<line x1="530" y1="542" x2="530" y2="568" stroke="#003461" stroke-width="2" marker-end="url(#arrow-navy)"/>
+<rect x="64" y="570" width="932" height="72" rx="8" fill="#FFF8E1" stroke="#FCAF17" stroke-width="1.8"/>
+<text x="84" y="594" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#003461">CAMADA 4 • PERSISTÊNCIA LOCAL EM JSON (data/store.json + data/seed.json) — ZERO SGBD EXTERNO</text>
+<text x="84" y="615" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">LocalJsonRepository com escrita atômica (arquivo temp + os.replace), lock de concorrência e seed automático na 1ª execução.</text>
+<text x="84" y="631" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Funciona 100% offline no Android (App.user_data_dir) e no Desktop Web local sem instalar PostgreSQL, MySQL ou Docker.</text>
+<rect x="1044" y="106" width="516" height="554" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="1066" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">2. Estrutura do Projeto &amp; Store JSON</text>
+  <line x1="1066" y1="152" x2="1538" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1422.4" y="121" width="115.60000000000001" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1480.2" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">ZERO MARKDOWN</text>
+<rect x="1066" y="166" width="472" height="332" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="1080" y="188.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="700" fill="#003461">trevo-digital/</text>
+<text x="1080" y="203.8" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#0083CA">├── core/                    # Regras &amp; Modelos Python</text>
+<text x="1080" y="219.6" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── models.py            # Entidades tipadas</text>
+<text x="1080" y="235.4" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── pricing.py           # Voucher TREVO35 &amp; Juros</text>
+<text x="1080" y="251.2" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── shipping.py          # Cálculo de Frete &amp; CEP</text>
+<text x="1080" y="267.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   └── trevobot.py          # Assistente contextual</text>
+<text x="1080" y="282.8" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="700" fill="#D97706">├── data/                    # Persistência JSON Local</text>
+<text x="1080" y="298.6" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── repository.py        # LocalJsonRepository</text>
+<text x="1080" y="314.4" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── seed.json            # Catálogo &amp; Usuários demo</text>
+<text x="1080" y="330.20000000000005" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   └── store.json           # Estado vivo (carrinho/pedidos)</text>
+<text x="1080" y="346.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="700" fill="#003461">├── mobile_kivy/             # App Mobile Kivy (.kv)</text>
+<text x="1080" y="361.8" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── main.py              # Entrypoint Kivy App</text>
+<text x="1080" y="377.6" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── theme.py             # Lê design-tokens.json</text>
+<text x="1080" y="393.4" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── kv/                  # Telas e Widgets .kv</text>
+<text x="1080" y="409.20000000000005" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   └── screens/             # Lógica das 16+ telas</text>
+<text x="1080" y="425.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="700" fill="#00AFAD">├── web_desktop/             # Front Desktop (SEO)</text>
+<text x="1080" y="440.8" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── app.py               # Rotas FastAPI + SSR</text>
+<text x="1080" y="456.6" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   ├── templates/           # Jinja2 + Macros (Card/Modal)</text>
+<text x="1080" y="472.40000000000003" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="400" fill="#475569">│   └── static/              # tokens.css + app.css + imgs</text>
+<text x="1080" y="488.2" font-family="Consolas, 'Courier New', monospace" font-size="10.2" font-weight="700" fill="#F26522">└── design-system/           # Tokens, SVGs &amp; PDFs</text>
+<text x="1066" y="520" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Contrato de Dados (data/store.json)</text>
+<rect x="1066" y="530" width="472" height="112" rx="6" fill="#0F172A"/>
+<text x="1080" y="550" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#E2E8F0">{ &quot;products&quot;: [...8 itens...], &quot;users&quot;: [...],</text>
+<text x="1080" y="566" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#E2E8F0">  &quot;cart&quot;: { &quot;items&quot;: [...], &quot;voucher&quot;: &quot;TREVO35&quot;,</text>
+<text x="1080" y="582" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#E2E8F0">            &quot;insurance&quot;: &quot;completo&quot; },</text>
+<text x="1080" y="598" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#E2E8F0">  &quot;orders&quot;: [{ &quot;id&quot;: &quot;TD-8941&quot;, &quot;method&quot;: &quot;mastercard&quot;,</text>
+<text x="1080" y="614" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#E2E8F0">               &quot;total&quot;: 269.39, &quot;status&quot;: &quot;completed&quot; }],</text>
+<text x="1080" y="630" font-family="Consolas, 'Courier New', monospace" font-size="10" fill="#E2E8F0">  &quot;reviews&quot;: [{ &quot;productId&quot;: &quot;kit-hortifruti&quot;, &quot;stars&quot;: 5 }] }</text>
+<rect x="40" y="680" width="488" height="396" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="712" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">3. Mapeamento Tokens → Kivy (.kv)</text>
+  <line x1="62" y1="726" x2="506" y2="726" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="404.8" y="695" width="101.2" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="455.4" y="710" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">MOBILE PURO</text>
+<rect x="62" y="740" width="444" height="5" rx="2.5" fill="#003461"/>
+<text x="64" y="770" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Sem KivyMD:</text>
+<text x="172" y="770" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Widgets nativos Kivy estilizados via canvas.before</text>
+<text x="172" y="802" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">para fidelidade exata ao Design System.</text>
+<text x="64" y="834" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">ThemeLoader:</text>
+<text x="172" y="834" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Converte hex (#003461) → RGBA e aplica dp()/sp().</text>
+<text x="64" y="866" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Temas Dinâmicos:</text>
+<text x="172" y="866" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Propriedade theme_color troca Header para #F26522</text>
+<text x="172" y="898" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">ao entrar em &#x27;Moda e Acessórios&#x27;.</text>
+<text x="64" y="930" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Offline-First:</text>
+<text x="172" y="930" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Aponta LocalJsonRepository para App.user_data_dir.</text>
+<rect x="62" y="998" width="444" height="46" rx="6" fill="#0F172A"/>
+<text x="76" y="1026" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#00AFAD">TDButton@Button: background_color: app.tokens.blue</text>
+<rect x="556" y="680" width="488" height="396" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="578" y="712" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">4. Mapeamento Tokens → Web Desktop</text>
+  <line x1="578" y1="726" x2="1022" y2="726" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="884.8" y="695" width="137.2" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="953.4" y="710" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">FASTAPI + JINJA2</text>
+<rect x="578" y="740" width="444" height="5" rx="2.5" fill="#00AFAD"/>
+<text x="580" y="770" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">SEO Nativo:</text>
+<text x="688" y="770" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Páginas renderizadas no servidor (HTML5 + Schema.org).</text>
+<text x="580" y="802" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Reuso CSS:</text>
+<text x="688" y="802" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Importa design-system/tokens/tokens.css direto.</text>
+<text x="580" y="834" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Diferencial Grid:</text>
+<text x="688" y="834" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">4 colunas no Desktop + Paginação ?page=1..N.</text>
+<text x="580" y="866" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Diferencial 1:</text>
+<text x="688" y="866" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Tela de Produto 2 colunas com Buy Box sticky.</text>
+<text x="580" y="898" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Diferencial 2:</text>
+<text x="688" y="898" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Modal de Avaliação Desktop com estrelas e tags.</text>
+<text x="580" y="930" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Zero Node Build:</text>
+<text x="688" y="930" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Sem webpack/npm — roda direto com uvicorn.</text>
+<rect x="578" y="998" width="444" height="46" rx="6" fill="#0F172A"/>
+<text x="592" y="1026" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#00AFAD">&lt;link rel=&#x27;stylesheet&#x27; href=&#x27;/static/tokens.css&#x27;&gt;</text>
+<rect x="1072" y="680" width="488" height="396" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="1094" y="712" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">5. Estratégia JSON Local (Zero Banco)</text>
+  <line x1="1094" y1="726" x2="1538" y2="726" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1400.8" y="695" width="137.2" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1469.4" y="710" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">SIMPLES &amp; SEGURO</text>
+<rect x="1094" y="740" width="444" height="5" rx="2.5" fill="#FCAF17"/>
+<text x="1096" y="770" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Sem Servidor:</text>
+<text x="1204" y="770" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Não exige Postgres, MySQL, MongoDB nem Docker.</text>
+<text x="1096" y="802" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Seed Automático:</text>
+<text x="1204" y="802" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Se store.json não existir, copia data/seed.json.</text>
+<text x="1096" y="834" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Escrita Atômica:</text>
+<text x="1204" y="834" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Grava em store.tmp e executa os.replace() com Lock.</text>
+<text x="1096" y="866" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Portabilidade:</text>
+<text x="1204" y="866" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Mesmo formato JSON lido pelo Kivy e pelo FastAPI.</text>
+<text x="1096" y="898" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Evolução Futura:</text>
+<text x="1204" y="898" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">Interface Repository permite plugar SQLite/API</text>
+<text x="1204" y="930" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#475569">sem alterar nenhuma tela Kivy ou rota Web.</text>
+<rect x="1094" y="998" width="444" height="46" rx="6" fill="#0F172A"/>
+<text x="1108" y="1026" font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#00AFAD">repo.save_order(order)  # atomic JSON write</text>
+
+  <line x1="40" y1="1096" x2="1560" y2="1096" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="40" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#64748B">Trevo Digital Design System v1.0.0 — Estrutura escalável para SEO, Fluidez e Reuso (15+ países)</text>
+  <text x="1560" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461" text-anchor="end">Prancha 06 — Arquitetura Técnica: Kivy Mobile + FastAPI/Jinja2 + JSON Local</text>
+
+</svg>

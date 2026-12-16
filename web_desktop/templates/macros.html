@@ -1,0 +1,33 @@
+{% macro product_card(p) %}
+<article class="td-card">
+  <div class="td-card-media">
+    <a href="/produto/{{ p.slug_seo }}">
+      <img src="{{ p.imagem_url }}" alt="{{ p.alt_seo }}" width="400" height="400" loading="lazy"/>
+    </a>
+    {% if p.percentual_off %}
+      <span class="td-badge-off">{{ p.percentual_off }}% OFF</span>
+    {% endif %}
+    <a href="/produto/{{ p.slug_seo }}" class="td-card-more" title="Mais opções e detalhes" aria-label="Ver detalhes de {{ p.titulo_h1 }}">•••</a>
+  </div>
+  <div class="td-card-body">
+    <h3 class="td-card-title"><a href="/produto/{{ p.slug_seo }}" style="color:inherit;">{{ p.titulo_h1 }}</a></h3>
+    <p class="td-card-desc">{{ p.resumo_card }}</p>
+    <div class="td-stars">
+      {{ "%.1f"|format(p.nota_media)|replace('.', ',') }} ★★★★★ <span class="td-muted" style="font-weight:400;">({{ p.total_votos }} votos)</span>
+    </div>
+    <div>
+      {% if p.preco_original %}
+        <span class="td-price-old">{{ p.simbolo_moeda }} {{ "%.2f"|format(p.preco_original)|replace('.', ',') }}</span>
+      {% endif %}
+      <span class="td-price-now">{{ p.simbolo_moeda }} {{ "%.2f"|format(p.preco_atual)|replace('.', ',') }}</span>
+    </div>
+    <div class="td-installments">
+      em {{ p.parcelas_sem_juros }}x {{ p.simbolo_moeda }} {{ "%.2f"|format(p.valor_parcela_sem_juros)|replace('.', ',') }} sem juros
+    </div>
+    {% if p.tags_logistica %}
+      <div class="td-shipping-tag">{{ p.tags_logistica[0] }}</div>
+    {% endif %}
+    <a href="/produto/{{ p.slug_seo }}" class="td-btn td-btn-primary" style="margin-top:8px; font-size:12px;">Ver Produto</a>
+  </div>
+</article>
+{% endmacro %}

@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+
+  <defs>
+    <filter id="shadow-xs" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#003461" flood-opacity="0.09"/>
+    </filter>
+    <filter id="shadow-sm" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#003461" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadow-md" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#003461" flood-opacity="0.16"/>
+    </filter>
+    <filter id="shadow-lg" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#003461" flood-opacity="0.24"/>
+    </filter>
+    <linearGradient id="clover-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BE300"/>
+      <stop offset="55%" stop-color="#6AC41A"/>
+      <stop offset="100%" stop-color="#399E1A"/>
+    </linearGradient>
+    <linearGradient id="clover-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF000"/>
+      <stop offset="60%" stop-color="#D4E100"/>
+      <stop offset="100%" stop-color="#9AC800"/>
+    </linearGradient>
+    <linearGradient id="clover-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#80D400"/>
+      <stop offset="60%" stop-color="#4AB818"/>
+      <stop offset="100%" stop-color="#2B8A14"/>
+    </linearGradient>
+    <linearGradient id="bot-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#003461"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0083CA"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D32F2F"/>
+    </marker>
+  </defs>
+
+
+  <!-- Board Background -->
+  <rect x="0" y="0" width="1600" height="1131" fill="#F4F6F8"/>
+  <!-- Top Institutional Bar -->
+  <rect x="0" y="0" width="1600" height="86" fill="#003461"/>
+  <rect x="0" y="83" width="1600" height="3" fill="#0083CA"/>
+  
+  <g transform="translate(34, 17) scale(0.52)">
+    <!-- Top Leaf -->
+    <path d="M52,46 C44,35 34,23 36,12 C38,2 50,-2 60,4 C70,10 71,24 62,38 C58,44 54,47 52,46 Z" fill="url(#clover-top)"/>
+    <path d="M52,46 C50,34 52,18 60,4 C68,12 68,26 59,39 Z" fill="#45A817" opacity="0.65"/>
+    <!-- Bottom Left Leaf -->
+    <path d="M47,50 C34,47 18,49 10,60 C2,71 5,86 18,90 C30,94 40,86 35,72 C32,63 39,55 47,50 Z" fill="url(#clover-left)"/>
+    <path d="M47,50 C37,54 31,61 33,70 C28,63 29,55 47,50 Z" fill="#DCE8B6" opacity="0.7"/>
+    <!-- Bottom Right Leaf -->
+    <path d="M54,51 C66,46 83,51 90,64 C96,77 88,92 73,93 C58,94 48,82 52,66 C54,58 56,54 54,51 Z" fill="url(#clover-right)"/>
+    <path d="M56,57 C66,57 76,65 73,75 C70,83 59,82 56,73 C62,76 68,72 67,65 C66,61 60,59 56,57 Z" fill="#DCE8B6" opacity="0.85"/>
+  </g>
+
+  <text x="96" y="49" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#FFFFFF" letter-spacing="0.3">TrevoDigital</text>
+  <line x1="256" y1="20" x2="256" y2="66" stroke="#1E5282" stroke-width="1.5"/>
+  <text x="278" y="25" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#00AFAD" letter-spacing="1.4">DESIGN SYSTEM v1.0 • PRANCHA 15 / 16</text>
+  <text x="278" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#FFFFFF">Personas Oficiais, Jornadas &amp; Hierarquia de Níveis de Acesso (L0–L5)</text>
+  <text x="278" y="68" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#CBD5E1">Quem opera o ecossistema Trevo Digital: perfis humanos, atores de sistema e escopo RBAC</text>
+  <rect x="1156" y="27" width="408" height="32" rx="16" fill="#0A457A" stroke="#0083CA" stroke-width="1"/>
+  <text x="1360" y="47" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.6">6 PERSONAS  •  NÍVEIS L0 A L5 + SERVIÇO IA</text>
+
+<rect x="40" y="106" width="488" height="364" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Lucas Mendes (24 anos)</text>
+  <line x1="62" y1="152" x2="506" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="383.2" y="121" width="122.8" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="444.6" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">L0 • VISITANTE</text>
+<rect x="62" y="162" width="444" height="28" rx="5" fill="#64748B"/>
+<text x="74" y="180" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Explorador Orgânico SEO</text>
+<text x="62" y="212" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Contexto:</text>
+<text x="134" y="212" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Chega via Google Rich Snippets no Desktop ou link</text>
+<text x="134" y="228" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">compartilhado.</text>
+<text x="62" y="260" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Objetivos:</text>
+<text x="134" y="260" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Comparar preços sustentáveis, frete e ver avaliações</text>
+<text x="134" y="276" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">públicas.</text>
+<text x="62" y="308" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Dores:</text>
+<text x="134" y="308" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Abandona sites que exigem login só para simular CEP</text>
+<text x="134" y="324" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">ou ler specs.</text>
+<text x="62" y="356" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Acesso:</text>
+<text x="134" y="356" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Leitura pública (vitrine, produto, JSON-LD).</text>
+<text x="134" y="372" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Bloqueado no checkout.</text>
+<rect x="62" y="422" width="444" height="30" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="284" y="441" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461" text-anchor="middle">Perfil: VISITANTE  •  Canal: Web SEO / Mobile</text>
+<rect x="556" y="106" width="488" height="364" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="578" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Jairo Bittencourt (36 anos)</text>
+  <line x1="578" y1="152" x2="1022" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="913.6" y="121" width="108.4" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="967.8" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">L1 • CLIENTE</text>
+<rect x="578" y="162" width="444" height="28" rx="5" fill="#003461"/>
+<text x="590" y="180" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Comprador Recorrente Eco</text>
+<text x="578" y="212" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Contexto:</text>
+<text x="650" y="212" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">jairo.msd@hotmail.com • Mora no Centro/SP • Usa app</text>
+<text x="650" y="228" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Kivy e Web.</text>
+<text x="578" y="260" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Objetivos:</text>
+<text x="650" y="260" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Comprar orgânicos com rastreio blockchain, usar</text>
+<text x="650" y="276" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">TREVO35 e pagar 5x/BTC.</text>
+<text x="578" y="308" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Dores:</text>
+<text x="650" y="308" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Falta de clareza em taxas de seguro, parcelas e</text>
+<text x="650" y="324" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">erros de pagamento.</text>
+<text x="578" y="356" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Acesso:</text>
+<text x="650" y="356" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Carrinho, TrevoBot, Checkout 6 etapas, Cartões</text>
+<text x="650" y="372" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">mascarados, Avaliações.</text>
+<rect x="578" y="422" width="444" height="30" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="800" y="441" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461" text-anchor="middle">Perfil: CLIENTE  •  Canal: Kivy (.kv) + Web</text>
+<rect x="1072" y="106" width="488" height="364" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="1094" y="138" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Clara / PalmierVert (41 anos)</text>
+  <line x1="1094" y1="152" x2="1538" y2="152" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1350.4" y="121" width="187.6" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1444.2" y="136" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">L2 / L3 • VENDEDOR OURO</text>
+<rect x="1094" y="162" width="444" height="28" rx="5" fill="#FCAF17"/>
+<text x="1106" y="180" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Produtora Certificada IBD</text>
+<text x="1094" y="212" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Contexto:</text>
+<text x="1166" y="212" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">contato@palmiervert.eco • Exporta para BR, PT e US</text>
+<text x="1166" y="228" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">com selo Ouro.</text>
+<text x="1094" y="260" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Objetivos:</text>
+<text x="1166" y="260" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Gerir estoque, preços multi-moeda, lotes Provenance</text>
+<text x="1166" y="276" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">(CO₂) e reputação.</text>
+<text x="1094" y="308" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Dores:</text>
+<text x="1166" y="308" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Perder confiança por falta de transparência ou</text>
+<text x="1166" y="324" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">avaliação injusta.</text>
+<text x="1094" y="356" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Acesso:</text>
+<text x="1166" y="356" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Atualiza apenas seus produtos (id_vendedor). Selo</text>
+<text x="1166" y="372" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Ouro requer nota &gt;= 4.5.</text>
+<rect x="1094" y="422" width="444" height="30" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="1316" y="441" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461" text-anchor="middle">Perfil: VENDEDOR_OURO  •  Escopo: Própria Loja</text>
+<rect x="40" y="488" width="488" height="364" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="520" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Marina Costa (31 anos)</text>
+  <line x1="62" y1="534" x2="506" y2="534" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="325.6" y="503" width="180.4" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="415.8" y="518" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">L4 • AUDITORIA / TRUST</text>
+<rect x="62" y="544" width="444" height="28" rx="5" fill="#00AFAD"/>
+<text x="74" y="562" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461">Analista Compliance &amp; LGPD</text>
+<text x="62" y="594" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Contexto:</text>
+<text x="134" y="594" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">marina.audit@trevodigital.com.br • Monitora</text>
+<text x="134" y="610" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">segurança e antifraude.</text>
+<text x="62" y="642" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Objetivos:</text>
+<text x="134" y="642" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Auditar tentativas 403, sessões e falhas críticas</text>
+<text x="134" y="658" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Bitcoin (T60/T71).</text>
+<text x="62" y="690" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Dores:</text>
+<text x="134" y="690" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Risco de alteração acidental de dados comerciais</text>
+<text x="134" y="706" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">durante auditoria.</text>
+<text x="62" y="738" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Acesso:</text>
+<text x="134" y="738" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Somente leitura no Painel /admin, auditoria_acesso e</text>
+<text x="134" y="754" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">erro_pagamento_log.</text>
+<rect x="62" y="804" width="444" height="30" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="284" y="823" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461" text-anchor="middle">Perfil: SUPORTE_AUDITORIA  •  Read-Only</text>
+<rect x="556" y="488" width="488" height="364" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="578" y="520" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Rafael Oliveira (34 anos)</text>
+  <line x1="578" y1="534" x2="1022" y2="534" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="820.0" y="503" width="202.0" height="22" rx="11" fill="#FFF1EB"/>
+  <text x="921.0" y="518" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#F26522" text-anchor="middle">L5 • ADMINISTRADOR GLOBAL</text>
+<rect x="578" y="544" width="444" height="28" rx="5" fill="#F26522"/>
+<text x="590" y="562" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Head de Operação &amp; Plataforma</text>
+<text x="578" y="594" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Contexto:</text>
+<text x="650" y="594" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">admin@trevodigital.com.br • Responsável pelos 15+</text>
+<text x="650" y="610" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">países da Trevo.</text>
+<text x="578" y="642" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Objetivos:</text>
+<text x="650" y="642" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Gerir papéis RBAC, cupons (TREVO35), selo Ouro e</text>
+<text x="650" y="658" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">moderar avaliações.</text>
+<text x="578" y="690" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Dores:</text>
+<text x="650" y="690" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Falta de console unificado para responder a erros de</text>
+<text x="650" y="706" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">pagamento e fraudes.</text>
+<text x="578" y="738" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Acesso:</text>
+<text x="650" y="738" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Total (17/17 permissões) em /admin e /api/v1/admin/*</text>
+<text x="650" y="754" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">com auditoria.</text>
+<rect x="578" y="804" width="444" height="30" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="800" y="823" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461" text-anchor="middle">Perfil: ADMIN (L5)  •  Controle Global</text>
+<rect x="1072" y="488" width="488" height="364" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="1094" y="520" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">TrevoBot IA (Sistema)</text>
+  <line x1="1094" y1="534" x2="1538" y2="534" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1350.4" y="503" width="187.6" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1444.2" y="518" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">SERVIÇO • ASSISTENTE IA</text>
+<rect x="1094" y="544" width="444" height="28" rx="5" fill="#0083CA"/>
+<text x="1106" y="562" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Agente Conversacional Contextual</text>
+<text x="1094" y="594" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Contexto:</text>
+<text x="1166" y="594" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Acionado via FAB flutuante no catálogo ou Etapa 1 do</text>
+<text x="1166" y="610" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Checkout.</text>
+<text x="1094" y="642" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Objetivos:</text>
+<text x="1166" y="642" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Tirar dúvidas de embalagem/entrega e sugerir cupom</text>
+<text x="1166" y="658" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">TREVO35 (35%).</text>
+<text x="1094" y="690" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Dores:</text>
+<text x="1166" y="690" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Não deve sobrepor botões de ação nem acessar dados</text>
+<text x="1166" y="706" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">sensíveis.</text>
+<text x="1094" y="738" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461">Acesso:</text>
+<text x="1166" y="738" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">Leitura de intenções (T66) e carrinho atual; zero</text>
+<text x="1166" y="754" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.8" fill="#475569">acesso a cartões/senhas.</text>
+<rect x="1094" y="804" width="444" height="30" rx="5" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="1316" y="823" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#003461" text-anchor="middle">Perfil: TREVOBOT  •  Isolamento Estrito</text>
+<rect x="40" y="872" width="1520" height="204" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#shadow-sm)"/>
+  <text x="62" y="904" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700" fill="#003461">Escada Hierárquica de Níveis de Acesso &amp; Segregação de Funções</text>
+  <line x1="62" y1="918" x2="1538" y2="918" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="1350.4" y="887" width="187.6" height="22" rx="11" fill="#EBF5FC"/>
+  <text x="1444.2" y="902" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#003461" text-anchor="middle">ZERO ESCALAÇÃO INDEVIDA</text>
+<rect x="64" y="936" width="224" height="114" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.8"/>
+<rect x="64" y="936" width="224" height="32" rx="7" fill="#64748B"/>
+<text x="176" y="957" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">L0 • Visitante</text>
+<text x="176" y="996" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461" text-anchor="middle">Vitrine &amp; SEO</text>
+<text x="176" y="1018" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B" text-anchor="middle">Bloqueado em /admin</text>
+<line x1="288" y1="993" x2="310" y2="993" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<rect x="312" y="936" width="224" height="114" rx="8" fill="#F8FAFC" stroke="#003461" stroke-width="1.8"/>
+<rect x="312" y="936" width="224" height="32" rx="7" fill="#003461"/>
+<text x="424" y="957" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">L1 • Cliente</text>
+<text x="424" y="996" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461" text-anchor="middle">Checkout &amp; Avaliação</text>
+<text x="424" y="1018" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B" text-anchor="middle">Bloqueado em /admin</text>
+<line x1="536" y1="993" x2="558" y2="993" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<rect x="560" y="936" width="224" height="114" rx="8" fill="#F8FAFC" stroke="#0083CA" stroke-width="1.8"/>
+<rect x="560" y="936" width="224" height="32" rx="7" fill="#0083CA"/>
+<text x="672" y="957" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">L2 • Vendedor</text>
+<text x="672" y="996" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461" text-anchor="middle">Próprio Catálogo</text>
+<text x="672" y="1018" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B" text-anchor="middle">Bloqueado em /admin</text>
+<line x1="784" y1="993" x2="806" y2="993" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<rect x="808" y="936" width="224" height="114" rx="8" fill="#F8FAFC" stroke="#FCAF17" stroke-width="1.8"/>
+<rect x="808" y="936" width="224" height="32" rx="7" fill="#FCAF17"/>
+<text x="920" y="957" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#003461" text-anchor="middle">L3 • Vend. Ouro</text>
+<text x="920" y="996" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461" text-anchor="middle">Selo Ouro + Destaques</text>
+<text x="920" y="1018" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B" text-anchor="middle">Bloqueado em /admin</text>
+<line x1="1032" y1="993" x2="1054" y2="993" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<rect x="1056" y="936" width="224" height="114" rx="8" fill="#F8FAFC" stroke="#00AFAD" stroke-width="1.8"/>
+<rect x="1056" y="936" width="224" height="32" rx="7" fill="#00AFAD"/>
+<text x="1168" y="957" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#003461" text-anchor="middle">L4 • Auditoria</text>
+<text x="1168" y="996" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461" text-anchor="middle">Logs &amp; Erros (Read)</text>
+<text x="1168" y="1018" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B" text-anchor="middle">Leitura /admin</text>
+<line x1="1280" y1="993" x2="1302" y2="993" stroke="#003461" stroke-width="1.8" marker-end="url(#arrow-navy)"/>
+<rect x="1304" y="936" width="224" height="114" rx="8" fill="#F8FAFC" stroke="#F26522" stroke-width="1.8"/>
+<rect x="1304" y="936" width="224" height="32" rx="7" fill="#F26522"/>
+<text x="1416" y="957" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">L5 • Admin Global</text>
+<text x="1416" y="996" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#003461" text-anchor="middle">Governança Total</text>
+<text x="1416" y="1018" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" fill="#64748B" text-anchor="middle">17/17 Permissões</text>
+
+  <line x1="40" y1="1096" x2="1560" y2="1096" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="40" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" fill="#64748B">Trevo Digital Design System v1.0.0 — Estrutura escalável para SEO, Fluidez e Reuso (15+ países)</text>
+  <text x="1560" y="1115" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="700" fill="#003461" text-anchor="end">Prancha 15 — Personas Oficiais &amp; Níveis de Acesso (L0–L5)</text>
+
+</svg>

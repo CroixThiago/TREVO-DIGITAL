@@ -1,0 +1,466 @@
+#:kivy 2.3.0
+# Trevo Digital — Design System Kivy Declarativo (.kv)
+# Fiel às telas criadas em assets/, Assistente TrevoBot flutuante e WCAG 2.2 AAA
+
+<TDPrimaryButton@Button>:
+    background_normal: ""
+    background_color: 0, 0, 0, 0
+    color: app.action_fg
+    bold: True
+    font_size: "14sp"
+    size_hint_y: None
+    height: dp(46)
+    canvas.before:
+        Color:
+            rgba: app.action_bg if not self.disabled else app.border_color
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [dp(6)]
+
+<TDOutlinedButton@Button>:
+    background_normal: ""
+    background_color: 0, 0, 0, 0
+    color: app.link_fg
+    bold: True
+    font_size: "13sp"
+    size_hint_y: None
+    height: dp(44)
+    canvas.before:
+        Color:
+            rgba: app.surface_bg
+        RoundedRectangle:
+            pos: self.pos
+            size: self.size
+            radius: [dp(6)]
+        Color:
+            rgba: app.link_fg
+        Line:
+            rounded_rectangle: (self.x, self.y, self.width, self.height, dp(6))
+            width: 1.6
+
+<TDTrevoBotFab@Button>:
+    text: ""
+    background_normal: ""
+    background_color: 0, 0, 0, 0
+    size_hint: None, None
+    size: dp(84), dp(96)
+    pos_hint: {"right": 0.98, "y": 0.02}
+    on_release: app.open_trevobot()
+    Image:
+        source: app.bot_img
+        center_x: self.parent.center_x
+        center_y: self.parent.center_y
+        size: dp(78), dp(88)
+        fit_mode: "contain"
+
+<TDTopBar@BoxLayout>:
+    orientation: "vertical"
+    size_hint_y: None
+    height: dp(116)
+    padding: [dp(12), dp(8)]
+    spacing: dp(8)
+    canvas.before:
+        Color:
+            rgba: app.header_bg
+        Rectangle:
+            pos: self.pos
+            size: self.size
+    BoxLayout:
+        size_hint_y: None
+        height: dp(44)
+        spacing: dp(8)
+        Image:
+            source: app.logo_img
+            size_hint_x: None
+            width: dp(34)
+            fit_mode: "contain"
+        Label:
+            text: "TrevoDigital"
+            font_size: "21sp"
+            bold: True
+            color: app.header_fg
+            halign: "left"
+            text_size: self.size
+        Button:
+            id: mode_toggle_btn
+            text: app.mode_label
+            size_hint_x: None
+            width: dp(104)
+            font_size: "11sp"
+            bold: True
+            background_normal: ""
+            background_color: 0, 0, 0, 0.25
+            color: app.header_fg
+            on_release: app.toggle_color_mode()
+        Button:
+            text: "Sair"
+            size_hint_x: None
+            width: dp(58)
+            bold: True
+            background_normal: ""
+            background_color: 0, 0, 0, 0.25
+            color: app.header_fg
+            on_release: app.go_screen("login")
+    TextInput:
+        id: search_input
+        hint_text: "Busque seu Produto, Categoria ou Vendedor na Trevo Digital"
+        multiline: False
+        size_hint_y: None
+        height: dp(44)
+        padding: [dp(12), dp(11)]
+        background_normal: ""
+        background_color: app.surface_bg
+        foreground_color: app.text_primary
+        hint_text_color: app.text_secondary
+        on_text_validate: app.search_products(self.text)
+
+<SplashScreen>:
+    canvas.before:
+        Color:
+            rgba: app.theme.navy if app.color_mode == "light" else app.canvas_bg
+        Rectangle:
+            pos: self.pos
+            size: self.size
+    AnchorLayout:
+        BoxLayout:
+            orientation: "vertical"
+            size_hint: None, None
+            size: dp(280), dp(300)
+            spacing: dp(18)
+            Image:
+                source: app.logo_img
+                size_hint_y: None
+                height: dp(170)
+                fit_mode: "contain"
+            Label:
+                text: "TrevoDigital"
+                font_size: "34sp"
+                bold: True
+                color: 0.9725, 0.9804, 0.9882, 1
+                size_hint_y: None
+                height: dp(44)
+            TDPrimaryButton:
+                text: "ENTRAR NO APP"
+                on_release: app.go_screen("login")
+
+<LoginScreen>:
+    canvas.before:
+        Color:
+            rgba: app.theme.navy if app.color_mode == "light" else app.canvas_bg
+        Rectangle:
+            pos: self.pos
+            size: self.size
+    ScrollView:
+        BoxLayout:
+            orientation: "vertical"
+            padding: [dp(28), dp(28)]
+            spacing: dp(12)
+            size_hint_y: None
+            height: self.minimum_height
+            Image:
+                source: app.logo_img
+                size_hint_y: None
+                height: dp(104)
+                fit_mode: "contain"
+            Label:
+                text: "TrevoDigital"
+                font_size: "32sp"
+                bold: True
+                color: 0.9725, 0.9804, 0.9882, 1
+                size_hint_y: None
+                height: dp(48)
+            TextInput:
+                id: email_input
+                text: "jairo.msd@hotmail.com"
+                hint_text: "Digite seu e-mail"
+                multiline: False
+                size_hint_y: None
+                height: dp(46)
+                background_normal: ""
+                background_color: app.surface_bg
+                foreground_color: app.text_primary
+                hint_text_color: app.text_secondary
+            TextInput:
+                id: password_input
+                text: "trevo123"
+                password: True
+                hint_text: "Digite sua senha"
+                multiline: False
+                size_hint_y: None
+                height: dp(46)
+                background_normal: ""
+                background_color: app.surface_bg
+                foreground_color: app.text_primary
+                hint_text_color: app.text_secondary
+            Label:
+                id: login_error
+                text: ""
+                color: 1, 0.792, 0.792, 1
+                size_hint_y: None
+                height: dp(22)
+            TDPrimaryButton:
+                text: "ACESSAR CONTA"
+                on_release: app.do_login(email_input.text, password_input.text)
+            BoxLayout:
+                size_hint_y: None
+                height: dp(46)
+                spacing: dp(8)
+                TDOutlinedButton:
+                    text: "Conta Google"
+                    on_release: app.do_oauth_login("google")
+                TDOutlinedButton:
+                    text: "Conta Apple"
+                    on_release: app.do_oauth_login("apple")
+                TDOutlinedButton:
+                    text: "Microsoft"
+                    on_release: app.do_oauth_login("microsoft")
+            TDOutlinedButton:
+                text: "Deseja usar reconhecimento facial ou digital?"
+                on_release: app.do_biometric_login(email_input.text)
+
+<HomeScreen>:
+    canvas.before:
+        Color:
+            rgba: app.canvas_bg
+        Rectangle:
+            pos: self.pos
+            size: self.size
+    FloatLayout:
+        BoxLayout:
+            orientation: "vertical"
+            TDTopBar:
+            ScrollView:
+                BoxLayout:
+                    orientation: "vertical"
+                    size_hint_y: None
+                    height: self.minimum_height
+                    spacing: dp(8)
+                    Image:
+                        source: app.banner_hero_img
+                        size_hint_y: None
+                        height: dp(96)
+                        fit_mode: "cover"
+                    BoxLayout:
+                        size_hint_y: None
+                        height: dp(54)
+                        padding: [dp(10), dp(4)]
+                        spacing: dp(6)
+                        Button:
+                            text: "RECOMENDADOS"
+                            font_size: "9.5sp"
+                            bold: True
+                            background_normal: ""
+                            background_color: app.cat_bg("recomendados")
+                            color: app.cat_fg("recomendados")
+                            on_release: app.filter_category("recomendados")
+                        Button:
+                            text: "MODA"
+                            font_size: "9.5sp"
+                            bold: True
+                            background_normal: ""
+                            background_color: app.cat_bg("moda")
+                            color: app.cat_fg("moda")
+                            on_release: app.filter_category("moda-e-acessorios")
+                        Button:
+                            text: "CASA"
+                            font_size: "9.5sp"
+                            bold: True
+                            background_normal: ""
+                            background_color: app.cat_bg("casa")
+                            color: app.cat_fg("casa")
+                            on_release: app.filter_category("casa-e-decoracao")
+                        Button:
+                            text: "SAÚDE"
+                            font_size: "9.5sp"
+                            bold: True
+                            background_normal: ""
+                            background_color: app.cat_bg("saude")
+                            color: app.cat_fg("saude")
+                            on_release: app.filter_category("familia-e-saude")
+                    Image:
+                        source: app.banner_promo_img
+                        size_hint_y: None
+                        height: dp(88)
+                        fit_mode: "cover"
+                    Label:
+                        text: "Principais Buscas"
+                        font_size: "17sp"
+                        bold: True
+                        color: app.text_primary
+                        halign: "left"
+                        text_size: self.size
+                        padding: [dp(14), 0]
+                        size_hint_y: None
+                        height: dp(28)
+                    GridLayout:
+                        id: product_grid
+                        cols: 2
+                        spacing: dp(10)
+                        padding: [dp(12), dp(8), dp(12), dp(88)]  # Zona segura TrevoBot
+                        size_hint_y: None
+                        height: self.minimum_height
+        TDTrevoBotFab:
+
+<ProductDetailScreen>:
+    canvas.before:
+        Color:
+            rgba: app.canvas_bg
+        Rectangle:
+            pos: self.pos
+            size: self.size
+    FloatLayout:
+        BoxLayout:
+            orientation: "vertical"
+            TDTopBar:
+            ScrollView:
+                BoxLayout:
+                    orientation: "vertical"
+                    padding: [dp(16), dp(12), dp(16), dp(88)]
+                    spacing: dp(10)
+                    size_hint_y: None
+                    height: self.minimum_height
+                    BoxLayout:
+                        size_hint_y: None
+                        height: dp(48)
+                        Label:
+                            text: app.selected_seller_name + " • 4,8 ★"
+                            bold: True
+                            color: app.text_primary
+                            halign: "left"
+                            text_size: self.size
+                        Image:
+                            source: app.gold_badge_img
+                            size_hint_x: None
+                            width: dp(110)
+                            fit_mode: "contain"
+                    Label:
+                        id: pd_title
+                        text: "Kit de Hortifruti Orgânico"
+                        font_size: "20sp"
+                        bold: True
+                        color: app.text_primary
+                        size_hint_y: None
+                        height: dp(36)
+                    Image:
+                        source: app.selected_product_img
+                        size_hint_y: None
+                        height: dp(220)
+                        fit_mode: "contain"
+                    Label:
+                        id: pd_price
+                        text: "R$ 90,00"
+                        font_size: "24sp"
+                        bold: True
+                        color: app.link_fg
+                        size_hint_y: None
+                        height: dp(34)
+                    Label:
+                        id: pd_desc
+                        text: ""
+                        color: app.text_secondary
+                        text_size: self.width, None
+                        size_hint_y: None
+                        height: self.texture_size[1] + dp(12)
+                    TDPrimaryButton:
+                        text: "COMPRAR"
+                        on_release: app.go_screen("checkout")
+                    TDOutlinedButton:
+                        text: "VOLTAR À VITRINE"
+                        on_release: app.go_screen("home")
+        TDTrevoBotFab:
+
+<CheckoutScreen>:
+    canvas.before:
+        Color:
+            rgba: app.canvas_bg
+        Rectangle:
+            pos: self.pos
+            size: self.size
+    FloatLayout:
+        BoxLayout:
+            orientation: "vertical"
+            TDTopBar:
+            ScrollView:
+                BoxLayout:
+                    orientation: "vertical"
+                    padding: [dp(16), dp(16), dp(16), dp(88)]
+                    spacing: dp(12)
+                    size_hint_y: None
+                    height: self.minimum_height
+                    Label:
+                        text: "Pagamento (Checkout 6 Etapas)"
+                        font_size: "20sp"
+                        bold: True
+                        color: app.text_primary
+                        size_hint_y: None
+                        height: dp(34)
+                    TextInput:
+                        id: voucher_input
+                        text: "TREVO35"
+                        hint_text: "Insira o número do Voucher"
+                        multiline: False
+                        size_hint_y: None
+                        height: dp(46)
+                        background_normal: ""
+                        background_color: app.surface_bg
+                        foreground_color: app.text_primary
+                        hint_text_color: app.text_secondary
+                    TDOutlinedButton:
+                        text: "APLICAR VOUCHER (TREVO35)"
+                        on_release: app.apply_voucher(voucher_input.text)
+                    TDOutlinedButton:
+                        text: "CONVERSAR COM ASSISTENTE TREVOBOT"
+                        on_release: app.open_trevobot()
+                    Label:
+                        id: checkout_total_label
+                        text: "Total Final: R$ 269,38"
+                        font_size: "18sp"
+                        bold: True
+                        color: app.link_fg
+                        size_hint_y: None
+                        height: dp(34)
+                    TDPrimaryButton:
+                        text: "EFETUAR PAGAMENTO"
+                        on_release: app.finish_checkout()
+                    TDOutlinedButton:
+                        text: "VOLTAR"
+                        on_release: app.go_screen("home")
+        TDTrevoBotFab:
+
+<AdminScreen>:
+    canvas.before:
+        Color:
+            rgba: app.canvas_bg
+        Rectangle:
+            pos: self.pos
+            size: self.size
+    FloatLayout:
+        BoxLayout:
+            orientation: "vertical"
+            TDTopBar:
+            ScrollView:
+                BoxLayout:
+                    orientation: "vertical"
+                    padding: [dp(16), dp(16), dp(16), dp(88)]
+                    spacing: dp(12)
+                    size_hint_y: None
+                    height: self.minimum_height
+                    Label:
+                        text: "Painel Administrativo Mobile (RBAC L4/L5)"
+                        font_size: "18sp"
+                        bold: True
+                        color: app.text_primary
+                        size_hint_y: None
+                        height: dp(34)
+                    Label:
+                        id: admin_kpi_label
+                        text: "Carregando KPIs..."
+                        color: app.text_primary
+                        text_size: self.width, None
+                        size_hint_y: None
+                        height: self.texture_size[1] + dp(16)
+                    TDOutlinedButton:
+                        text: "VOLTAR À VITRINE"
+                        on_release: app.go_screen("home")
+        TDTrevoBotFab:

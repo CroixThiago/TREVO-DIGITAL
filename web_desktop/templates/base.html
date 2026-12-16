@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="{{ active_theme | default('default') }}" data-color-mode="{{ color_mode | default('light') }}">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>{{ page_title | default('Trevo Digital — E-commerce Sustentável Global') }}</title>
+  <meta name="description" content="{{ meta_description | default('Plataforma global Trevo Digital de produtos sustentáveis com rastreamento blockchain, PIX, Cartão e Bitcoin.') }}"/>
+  <link rel="stylesheet" href="/static/tokens.css"/>
+  <link rel="stylesheet" href="/static/app.css"/>
+  <script>
+    (function(){
+      var saved = localStorage.getItem('td_color_mode');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-color-mode', saved);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-color-mode', 'dark');
+      }
+    })();
+  </script>
+  {% block head_extra %}{% endblock %}
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+  <header class="td-header">
+    <div class="container">
+      <div class="td-header-main">
+        <a href="/" class="td-brand" aria-label="Página inicial TrevoDigital">
+          <img src="/static/img/logo-trevo.png" alt="Logo TrevoDigital" width="36" height="33" style="object-fit:contain;"/>
+          <span>TrevoDigital</span>
+        </a>
+
+        <form class="td-search" action="/" method="get" role="search">
+          <input type="search" name="q" value="{{ search_query | default('') }}" placeholder="Busque seu Produto, Categoria ou Vendedor na Trevo Digital" aria-label="Buscar produtos"/>
+          <button type="submit">BUSCAR</button>
+        </form>
+
+        <div class="td-header-actions">
+          <button type="button" id="colorModeToggle" class="td-theme-toggle" onclick="toggleColorMode()" aria-pressed="false" aria-label="Alternar modo claro e escuro">
+            Modo Escuro
+          </button>
+          {% if user %}
+            <a href="/login" style="color:inherit; display:inline-flex; align-items:center; gap:6px;" title="Trocar conta ou perfil">
+              {% if user.avatar_url %}
+                <img src="{{ user.avatar_url }}" alt="{{ user.nome_completo }}" width="28" height="28" style="border-radius:9999px; border:1.5px solid #FFFFFF; object-fit:cover;"/>
+              {% endif %}
+              <span>{{ user.nome_completo.split(' ')[0] }}</span>
+            </a>
+          {% else %}
+            <a href="/login" style="color:inherit;">Entrar</a>
+          {% endif %}
+          <a href="/checkout" class="td-cart-pill" aria-label="Abrir carrinho e pagamento">Carrinho ({{ cart_count | default(0) }})</a>
+        </div>
+      </div>
+    </div>
+    <div class="td-subbar">
+      <div class="container td-subbar-inner">
+        <span>Entrega em: <strong>Rua João Paulo Marconi 698, Centro — São Paulo/SP</strong></span>
+        <nav class="td-nav-links" aria-label="Categorias principais">
+          <a href="/">Recomendados</a>
+          <a href="/?cat=moda-e-acessorios">Moda e Acessórios</a>
+          <a href="/?cat=casa-e-decoracao">Casa e Decoração</a>
+          <a href="/?cat=familia-e-saude">Família e Saúde</a>
+          <a href="/admin">Painel Admin</a>
+          <a href="/docs" target="_blank">API Docs</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container" tabindex="-1">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="td-footer">
+    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <span><strong>TrevoDigital</strong> — WCAG 2.2 Nível AAA • Modo Claro &amp; Escuro • Arquitetura 4FN</span>
+      <span>SEO Semântico • FastAPI + Jinja2 • Mobile Kivy (.kv) • <a href="/api/v1/health">Status 4FN</a></span>
+    </div>
+  </footer>
+
+  <!-- Assistente Digital Chatbot Flutuante (Imagem oficial do usuário) -->
+  <button type="button" id="trevoBotFab" class="td-bot-fab" onclick="toggleTrevoBot()" aria-expanded="false" aria-controls="trevoBotDrawer" aria-label="Abrir conversa com o assistente digital TrevoBot">
+    <img src="/static/img/trevobot.png" alt="Robô TrevoBot" width="44" height="50"/>
+    <span>TrevoBot</span>
+  </button>
+
+  <aside id="trevoBotDrawer" class="td-bot-drawer" role="dialog" aria-label="Assistente Digital TrevoBot">
+    <div class="td-bot-drawer-header">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <img src="/static/img/trevobot.png" alt="" width="34" height="38" style="object-fit:contain;"/>
+        <div>
+          <strong style="display:block; font-size:14px;">Assistente Digital TrevoBot</strong>
+          <span style="font-size:11px; color:#CBD5E1;">Online • Cupons, Frete &amp; Pagamento</span>
+        </div>
+      </div>
+      <button type="button" onclick="toggleTrevoBot()" aria-label="Fechar TrevoBot" style="background:none; border:none; color:#FFFFFF; font-size:20px; cursor:pointer; min-width:36px; min-height:36px;">✕</button>
+    </div>
+
+    <div id="globalBotMessages" class="td-bot-messages" aria-live="polite">
+      <div class="td-chat-bot">Olá! Precisa de ajuda com o pagamento, entrega ou cupom de desconto?</div>
+    </div>
+
+    <div class="td-bot-chips">
+      <button type="button" class="td-bot-chip" onclick="sendGlobalBot('Tem desconto para pagamento no cartão?')">Desconto cartão?</button>
+      <button type="button" class="td-bot-chip" onclick="sendGlobalBot('Qual o prazo de entrega?')">Prazo de entrega?</button>
+      <button type="button" class="td-bot-chip" onclick="sendGlobalBot('Como funciona o pagamento com Bitcoin?')">Pagar com Bitcoin?</button>
+    </div>
+
+    <form class="td-bot-form" onsubmit="event.preventDefault(); sendGlobalBot(document.getElementById('globalBotInput').value);">
+      <input id="globalBotInput" type="text" placeholder="Pergunte ao TrevoBot..." aria-label="Mensagem para o assistente TrevoBot"/>
+      <button type="submit" class="td-btn td-btn-primary" style="padding:8px 14px;">ENVIAR</button>
+    </form>
+  </aside>
+
+  <script>
+    function syncToggleLabel() {
+      var mode = document.documentElement.getAttribute('data-color-mode') || 'light';
+      var btn = document.getElementById('colorModeToggle');
+      if (btn) {
+        btn.textContent = mode === 'dark' ? 'Modo Claro' : 'Modo Escuro';
+        btn.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
+      }
+    }
+    function toggleColorMode() {
+      var cur = document.documentElement.getAttribute('data-color-mode') || 'light';
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-color-mode', next);
+      localStorage.setItem('td_color_mode', next);
+      document.cookie = 'td_color_mode=' + next + '; path=/; max-age=31536000';
+      syncToggleLabel();
+    }
+    function toggleTrevoBot() {
+      var drawer = document.getElementById('trevoBotDrawer');
+      var fab = document.getElementById('trevoBotFab');
+      if (!drawer || !fab) return;
+      var open = drawer.classList.toggle('open');
+      fab.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        var inp = document.getElementById('globalBotInput');
+        if (inp) inp.focus();
+      }
+    }
+    function copyBotVoucher(code) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).catch(function(){});
+      }
+      var checkoutVoucher = document.querySelector('input[name="codigo_voucher"]');
+      if (checkoutVoucher) {
+        checkoutVoucher.value = code;
+        checkoutVoucher.focus();
+      }
+    }
+    async function sendGlobalBot(msg) {
+      var text = (msg || '').trim();
+      if (!text) return;
+      var box = document.getElementById('globalBotMessages');
+      var inp = document.getElementById('globalBotInput');
+      if (inp) inp.value = '';
+      var uDiv = document.createElement('div');
+      uDiv.className = 'td-chat-user';
+      uDiv.textContent = text;
+      box.appendChild(uDiv);
+      box.scrollTop = box.scrollHeight;
+      try {
+        var res = await fetch('/trevobot/ask', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ mensagem: text })
+        });
+        var data = await res.json();
+        var bDiv = document.createElement('div');
+        bDiv.className = 'td-chat-bot';
+        bDiv.textContent = data.resposta || 'Posso ajudar com seu pedido!';
+        box.appendChild(bDiv);
+        if (data.voucher_sugerido) {
+          var act = document.createElement('button');
+          act.type = 'button';
+          act.className = 'td-btn td-btn-outlined';
+          act.style.marginBottom = '10px';
+          act.style.fontSize = '11px';
+          act.textContent = 'COPIAR NÚMERO DE VOUCHER (' + data.voucher_sugerido + ')';
+          act.onclick = function() {
+            copyBotVoucher(data.voucher_sugerido);
+            act.textContent = 'VOUCHER ' + data.voucher_sugerido + ' COPIADO!';
+          };
+          box.appendChild(act);
+        }
+      } catch (e) {
+        var errDiv = document.createElement('div');
+        errDiv.className = 'td-chat-bot';
+        errDiv.textContent = 'Use o voucher TREVO35 no checkout para 35% de desconto.';
+        box.appendChild(errDiv);
+      }
+      box.scrollTop = box.scrollHeight;
+    }
+    syncToggleLabel();
+  </script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

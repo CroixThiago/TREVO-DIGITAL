@@ -1,0 +1,2106 @@
+{
+  "pais": [
+    {
+      "codigo_iso2": "BR",
+      "nome_oficial": "Brasil",
+      "ddi": "+55",
+      "ativo": true
+    },
+    {
+      "codigo_iso2": "US",
+      "nome_oficial": "Estados Unidos",
+      "ddi": "+1",
+      "ativo": true
+    },
+    {
+      "codigo_iso2": "PT",
+      "nome_oficial": "Portugal",
+      "ddi": "+351",
+      "ativo": true
+    },
+    {
+      "codigo_iso2": "ES",
+      "nome_oficial": "Espanha",
+      "ddi": "+34",
+      "ativo": true
+    }
+  ],
+  "idioma": [
+    {
+      "codigo_bcp47": "pt-BR",
+      "nome_nativo": "Português (Brasil)",
+      "direcao_texto": "LTR"
+    },
+    {
+      "codigo_bcp47": "en-US",
+      "nome_nativo": "English (US)",
+      "direcao_texto": "LTR"
+    },
+    {
+      "codigo_bcp47": "es-ES",
+      "nome_nativo": "Español",
+      "direcao_texto": "LTR"
+    }
+  ],
+  "moeda": [
+    {
+      "codigo_iso4217": "BRL",
+      "simbolo": "R$",
+      "casas_decimais": 2,
+      "taxa_cambio_usd": 0.19
+    },
+    {
+      "codigo_iso4217": "USD",
+      "simbolo": "US$",
+      "casas_decimais": 2,
+      "taxa_cambio_usd": 1.0
+    },
+    {
+      "codigo_iso4217": "BTC",
+      "simbolo": "₿",
+      "casas_decimais": 8,
+      "taxa_cambio_usd": 62500.0
+    }
+  ],
+  "usuario": [
+    {
+      "id_usuario": "usr-jairo-001",
+      "nome_completo": "Jairo Bittencourt Lauzem",
+      "email_principal": "jairo.msd@hotmail.com",
+      "avatar_url": "/static/img/avatar-jairo.png",
+      "codigo_idioma_pref": "pt-BR",
+      "codigo_moeda_pref": "BRL",
+      "criado_em": "2025-01-10T10:00:00Z"
+    },
+    {
+      "id_usuario": "usr-palmier-002",
+      "nome_completo": "PalmierVert Sustentável Ltda",
+      "email_principal": "contato@palmiervert.eco",
+      "avatar_url": null,
+      "codigo_idioma_pref": "pt-BR",
+      "codigo_moeda_pref": "BRL",
+      "criado_em": "2024-06-15T09:00:00Z"
+    },
+    {
+      "id_usuario": "usr-korova-003",
+      "nome_completo": "KOROVA Moda Oceânica",
+      "email_principal": "hello@korova.eco",
+      "avatar_url": null,
+      "codigo_idioma_pref": "pt-BR",
+      "codigo_moeda_pref": "BRL",
+      "criado_em": "2024-08-20T14:30:00Z"
+    },
+    {
+      "id_usuario": "usr-marina-004",
+      "nome_completo": "Marina Costa (Trust & Auditoria)",
+      "email_principal": "marina.audit@trevodigital.com.br",
+      "avatar_url": null,
+      "codigo_idioma_pref": "pt-BR",
+      "codigo_moeda_pref": "BRL",
+      "criado_em": "2024-03-10T08:00:00Z"
+    },
+    {
+      "id_usuario": "usr-admin-999",
+      "nome_completo": "Rafael Oliveira (Admin Global)",
+      "email_principal": "admin@trevodigital.com.br",
+      "avatar_url": null,
+      "codigo_idioma_pref": "pt-BR",
+      "codigo_moeda_pref": "BRL",
+      "criado_em": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "credencial_local": [
+    {
+      "id_usuario": "usr-jairo-001",
+      "senha_hash": "sha256$6100b6953e916def18e6a5d7ffff320402f22e58f7fd6d68e57e0479de76fba0",
+      "biometria_habilitada": true,
+      "tentativas_falhas": 0,
+      "atualizada_em": "2025-02-01T12:00:00Z"
+    },
+    {
+      "id_usuario": "usr-palmier-002",
+      "senha_hash": "sha256$1bd52cf556de472dc74b047cb62483e658dd7bd2e927ba87a788059a269f62fe",
+      "biometria_habilitada": false,
+      "tentativas_falhas": 0,
+      "atualizada_em": "2025-01-15T10:00:00Z"
+    },
+    {
+      "id_usuario": "usr-marina-004",
+      "senha_hash": "sha256$7edeea58ead91901f8a1da6a03eaaccba17c37ca2056e2ad2422a851faf5bee8",
+      "biometria_habilitada": false,
+      "tentativas_falhas": 0,
+      "atualizada_em": "2025-01-10T09:00:00Z"
+    },
+    {
+      "id_usuario": "usr-admin-999",
+      "senha_hash": "sha256$0e797d742ed7fab7380e077598a60a9df9a8854e023ecb367fbbc6f8c5fdd7ea",
+      "biometria_habilitada": true,
+      "tentativas_falhas": 0,
+      "atualizada_em": "2025-01-01T00:00:00Z"
+    }
+  ],
+  "provedor_oauth": [
+    {
+      "id_provedor": 1,
+      "slug": "google",
+      "nome_exibicao": "Conta Google"
+    },
+    {
+      "id_provedor": 2,
+      "slug": "apple",
+      "nome_exibicao": "Conta Apple"
+    },
+    {
+      "id_provedor": 3,
+      "slug": "microsoft",
+      "nome_exibicao": "Conta Microsoft"
+    }
+  ],
+  "usuario_oauth": [
+    {
+      "id_usuario": "usr-jairo-001",
+      "id_provedor": 1,
+      "subject_externo": "google-sub-jairo-9871",
+      "vinculado_em": "2025-01-12T11:20:00Z"
+    }
+  ],
+  "perfil_acesso": [
+    {
+      "id_perfil": 1,
+      "codigo": "VISITANTE",
+      "descricao": "L0 — Usuário anônimo explorando vitrine e SEO"
+    },
+    {
+      "id_perfil": 2,
+      "codigo": "CLIENTE",
+      "descricao": "L1 — Comprador autenticado (checkout, TrevoBot, avaliação)"
+    },
+    {
+      "id_perfil": 3,
+      "codigo": "VENDEDOR",
+      "descricao": "L2 — Lojista padrão gerindo próprio catálogo"
+    },
+    {
+      "id_perfil": 4,
+      "codigo": "VENDEDOR_OURO",
+      "descricao": "L3 — Lojista certificado Nível Ouro"
+    },
+    {
+      "id_perfil": 5,
+      "codigo": "TREVOBOT",
+      "descricao": "Serviço — Assistente virtual contextual"
+    },
+    {
+      "id_perfil": 6,
+      "codigo": "ADMIN",
+      "descricao": "L5 — Administrador Global da Plataforma"
+    },
+    {
+      "id_perfil": 7,
+      "codigo": "SUPORTE_AUDITORIA",
+      "descricao": "L4 — Trust, Compliance e Auditoria (somente leitura)"
+    }
+  ],
+  "permissao": [
+    {
+      "id_permissao": 1,
+      "recurso": "vitrine",
+      "acao": "READ"
+    },
+    {
+      "id_permissao": 2,
+      "recurso": "produto",
+      "acao": "READ"
+    },
+    {
+      "id_permissao": 3,
+      "recurso": "produto",
+      "acao": "UPDATE"
+    },
+    {
+      "id_permissao": 4,
+      "recurso": "carrinho",
+      "acao": "WRITE"
+    },
+    {
+      "id_permissao": 5,
+      "recurso": "trevobot",
+      "acao": "EXECUTE"
+    },
+    {
+      "id_permissao": 6,
+      "recurso": "checkout",
+      "acao": "EXECUTE"
+    },
+    {
+      "id_permissao": 7,
+      "recurso": "pagamento",
+      "acao": "EXECUTE"
+    },
+    {
+      "id_permissao": 8,
+      "recurso": "cartao_salvo",
+      "acao": "MANAGE"
+    },
+    {
+      "id_permissao": 9,
+      "recurso": "avaliacao",
+      "acao": "CREATE"
+    },
+    {
+      "id_permissao": 10,
+      "recurso": "auditoria",
+      "acao": "READ"
+    },
+    {
+      "id_permissao": 11,
+      "recurso": "painel_admin",
+      "acao": "ACCESS"
+    },
+    {
+      "id_permissao": 12,
+      "recurso": "usuarios",
+      "acao": "MANAGE"
+    },
+    {
+      "id_permissao": 13,
+      "recurso": "vouchers",
+      "acao": "MANAGE"
+    },
+    {
+      "id_permissao": 14,
+      "recurso": "vendedores",
+      "acao": "MODERATE"
+    },
+    {
+      "id_permissao": 15,
+      "recurso": "pagamentos_erro",
+      "acao": "READ"
+    },
+    {
+      "id_permissao": 16,
+      "recurso": "avaliacoes",
+      "acao": "MODERATE"
+    },
+    {
+      "id_permissao": 17,
+      "recurso": "parcelamento",
+      "acao": "MANAGE"
+    }
+  ],
+  "perfil_permissao": [
+    {
+      "id_perfil": 1,
+      "id_permissao": 1
+    },
+    {
+      "id_perfil": 1,
+      "id_permissao": 2
+    },
+    {
+      "id_perfil": 2,
+      "id_permissao": 1
+    },
+    {
+      "id_perfil": 2,
+      "id_permissao": 2
+    },
+    {
+      "id_perfil": 2,
+      "id_permissao": 4
+    },
+    {
+      "id_perfil": 2,
+      "id_permissao": 5
+    },
+    {
+      "id_perfil": 2,
+      "id_permissao": 6
+    },
+    {
+      "id_perfil": 2,
+      "id_permissao": 7
+    },
+    {
+      "id_perfil": 2,
+      "id_permissao": 8
+    },
+    {
+      "id_perfil": 2,
+      "id_permissao": 9
+    },
+    {
+      "id_perfil": 3,
+      "id_permissao": 1
+    },
+    {
+      "id_perfil": 3,
+      "id_permissao": 2
+    },
+    {
+      "id_perfil": 3,
+      "id_permissao": 3
+    },
+    {
+      "id_perfil": 4,
+      "id_permissao": 1
+    },
+    {
+      "id_perfil": 4,
+      "id_permissao": 2
+    },
+    {
+      "id_perfil": 4,
+      "id_permissao": 3
+    },
+    {
+      "id_perfil": 5,
+      "id_permissao": 1
+    },
+    {
+      "id_perfil": 5,
+      "id_permissao": 2
+    },
+    {
+      "id_perfil": 5,
+      "id_permissao": 5
+    },
+    {
+      "id_perfil": 7,
+      "id_permissao": 1
+    },
+    {
+      "id_perfil": 7,
+      "id_permissao": 2
+    },
+    {
+      "id_perfil": 7,
+      "id_permissao": 10
+    },
+    {
+      "id_perfil": 7,
+      "id_permissao": 11
+    },
+    {
+      "id_perfil": 7,
+      "id_permissao": 15
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 1
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 2
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 3
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 4
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 5
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 6
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 7
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 8
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 9
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 10
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 11
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 12
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 13
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 14
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 15
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 16
+    },
+    {
+      "id_perfil": 6,
+      "id_permissao": 17
+    }
+  ],
+  "usuario_perfil": [
+    {
+      "id_usuario": "usr-jairo-001",
+      "id_perfil": 2,
+      "concedido_em": "2025-01-10T10:00:00Z"
+    },
+    {
+      "id_usuario": "usr-palmier-002",
+      "id_perfil": 4,
+      "concedido_em": "2024-06-15T09:00:00Z"
+    },
+    {
+      "id_usuario": "usr-korova-003",
+      "id_perfil": 3,
+      "concedido_em": "2024-08-20T14:30:00Z"
+    },
+    {
+      "id_usuario": "usr-marina-004",
+      "id_perfil": 7,
+      "concedido_em": "2024-03-10T08:00:00Z"
+    },
+    {
+      "id_usuario": "usr-admin-999",
+      "id_perfil": 6,
+      "concedido_em": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "sessao_dispositivo": [],
+  "uf_estado": [
+    {
+      "id_uf": 1,
+      "codigo_pais": "BR",
+      "sigla": "SP",
+      "nome": "São Paulo"
+    },
+    {
+      "id_uf": 2,
+      "codigo_pais": "BR",
+      "sigla": "RJ",
+      "nome": "Rio de Janeiro"
+    }
+  ],
+  "cidade": [
+    {
+      "id_cidade": 1,
+      "id_uf": 1,
+      "nome": "São Paulo",
+      "regiao_frete": "Sudeste"
+    },
+    {
+      "id_cidade": 2,
+      "id_uf": 2,
+      "nome": "Rio de Janeiro",
+      "regiao_frete": "Sudeste"
+    }
+  ],
+  "bairro": [
+    {
+      "id_bairro": 1,
+      "id_cidade": 1,
+      "nome": "Centro"
+    },
+    {
+      "id_bairro": 2,
+      "id_cidade": 1,
+      "nome": "Pinheiros"
+    }
+  ],
+  "cep_faixa": [
+    {
+      "cep_codigo": "01001000",
+      "id_bairro": 1,
+      "logradouro_padrao": "Rua João Paulo Marconi"
+    },
+    {
+      "cep_codigo": "05422001",
+      "id_bairro": 2,
+      "logradouro_padrao": "Rua dos Pinheiros"
+    }
+  ],
+  "endereco": [
+    {
+      "id_endereco": "end-jairo-001",
+      "cep_codigo": "01001000",
+      "numero": "698",
+      "complemento": null
+    },
+    {
+      "id_endereco": "end-jairo-002",
+      "cep_codigo": "05422001",
+      "numero": "412",
+      "complemento": "Conj. 34"
+    }
+  ],
+  "usuario_endereco": [
+    {
+      "id_usuario": "usr-jairo-001",
+      "id_endereco": "end-jairo-001",
+      "nome_destinatario": "Jairo Bittencourt Lauzem",
+      "apelido": "Principal",
+      "principal": true
+    },
+    {
+      "id_usuario": "usr-jairo-001",
+      "id_endereco": "end-jairo-002",
+      "nome_destinatario": "Jairo Bittencourt Lauzem",
+      "apelido": "Escritório",
+      "principal": false
+    }
+  ],
+  "nivel_reputacao": [
+    {
+      "id_nivel": 1,
+      "codigo": "BRONZE",
+      "titulo_selo": "NÍVEL BRONZE",
+      "nota_minima": 3.5
+    },
+    {
+      "id_nivel": 2,
+      "codigo": "PRATA",
+      "titulo_selo": "NÍVEL PRATA",
+      "nota_minima": 4.0
+    },
+    {
+      "id_nivel": 3,
+      "codigo": "OURO",
+      "titulo_selo": "NÍVEL OURO",
+      "nota_minima": 4.5
+    }
+  ],
+  "vendedor": [
+    {
+      "id_vendedor": "vend-palmier-001",
+      "id_usuario": "usr-palmier-002",
+      "nome_fantasia": "PalmierVert",
+      "id_nivel": 3,
+      "codigo_pais_sede": "BR",
+      "nota_media": 4.8,
+      "total_votos": 95
+    },
+    {
+      "id_vendedor": "vend-korova-002",
+      "id_usuario": "usr-korova-003",
+      "nome_fantasia": "KOROVA",
+      "id_nivel": 3,
+      "codigo_pais_sede": "BR",
+      "nota_media": 4.7,
+      "total_votos": 894
+    }
+  ],
+  "vendedor_selo": [
+    {
+      "id_vendedor": "vend-palmier-001",
+      "codigo_selo": "IBD_ORGANICO",
+      "concedido_em": "2024-07-01"
+    },
+    {
+      "id_vendedor": "vend-palmier-001",
+      "codigo_selo": "CARBON_NEUTRAL",
+      "concedido_em": "2024-09-12"
+    },
+    {
+      "id_vendedor": "vend-korova-002",
+      "codigo_selo": "OCEAN_PLASTIC_FREE",
+      "concedido_em": "2024-10-01"
+    }
+  ],
+  "vendedor_idioma": [
+    {
+      "id_vendedor": "vend-palmier-001",
+      "codigo_idioma": "pt-BR"
+    },
+    {
+      "id_vendedor": "vend-palmier-001",
+      "codigo_idioma": "en-US"
+    },
+    {
+      "id_vendedor": "vend-korova-002",
+      "codigo_idioma": "pt-BR"
+    }
+  ],
+  "vendedor_pais_atuacao": [
+    {
+      "id_vendedor": "vend-palmier-001",
+      "codigo_pais": "BR"
+    },
+    {
+      "id_vendedor": "vend-palmier-001",
+      "codigo_pais": "PT"
+    },
+    {
+      "id_vendedor": "vend-palmier-001",
+      "codigo_pais": "US"
+    },
+    {
+      "id_vendedor": "vend-korova-002",
+      "codigo_pais": "BR"
+    }
+  ],
+  "categoria_tema": [
+    {
+      "id_tema": 1,
+      "slug_tema": "default",
+      "cor_header_hex": "#003461",
+      "cor_texto_hex": "#FFFFFF"
+    },
+    {
+      "id_tema": 2,
+      "slug_tema": "moda",
+      "cor_header_hex": "#942F00",
+      "cor_texto_hex": "#FFFFFF"
+    },
+    {
+      "id_tema": 3,
+      "slug_tema": "casa",
+      "cor_header_hex": "#FCAF17",
+      "cor_texto_hex": "#001F3A"
+    },
+    {
+      "id_tema": 4,
+      "slug_tema": "saude",
+      "cor_header_hex": "#005756",
+      "cor_texto_hex": "#FFFFFF"
+    }
+  ],
+  "categoria": [
+    {
+      "id_categoria": 1,
+      "slug_seo": "recomendados",
+      "id_tema": 1,
+      "id_categoria_pai": null,
+      "ordem_exibicao": 1
+    },
+    {
+      "id_categoria": 2,
+      "slug_seo": "moda-e-acessorios",
+      "id_tema": 2,
+      "id_categoria_pai": null,
+      "ordem_exibicao": 2
+    },
+    {
+      "id_categoria": 3,
+      "slug_seo": "casa-e-decoracao",
+      "id_tema": 3,
+      "id_categoria_pai": null,
+      "ordem_exibicao": 3
+    },
+    {
+      "id_categoria": 4,
+      "slug_seo": "familia-e-saude",
+      "id_tema": 4,
+      "id_categoria_pai": null,
+      "ordem_exibicao": 4
+    }
+  ],
+  "categoria_traducao": [
+    {
+      "id_categoria": 1,
+      "codigo_idioma": "pt-BR",
+      "nome": "RECOMENDADOS",
+      "meta_title_seo": "Recomendados Sustentáveis | Trevo Digital"
+    },
+    {
+      "id_categoria": 2,
+      "codigo_idioma": "pt-BR",
+      "nome": "MODA E ACESSÓRIOS",
+      "meta_title_seo": "Moda Sustentável e Acessórios | Trevo Digital"
+    },
+    {
+      "id_categoria": 3,
+      "codigo_idioma": "pt-BR",
+      "nome": "CASA E DECORAÇÃO",
+      "meta_title_seo": "Casa Ecológica e Decoração | Trevo Digital"
+    },
+    {
+      "id_categoria": 4,
+      "codigo_idioma": "pt-BR",
+      "nome": "FAMÍLIA E SAÚDE",
+      "meta_title_seo": "Família, Orgânicos e Saúde | Trevo Digital"
+    }
+  ],
+  "produto": [
+    {
+      "id_produto": "prod-smart-planter",
+      "sku": "TD-SP-001",
+      "slug_seo": "smart-planter-ivy",
+      "id_vendedor": "vend-palmier-001",
+      "nota_media": 4.8,
+      "total_votos": 95,
+      "secao_destaque": "PRINCIPAIS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-streetwear",
+      "sku": "TD-KR-002",
+      "slug_seo": "streetwear-sustentavel-korova",
+      "id_vendedor": "vend-korova-002",
+      "nota_media": 4.7,
+      "total_votos": 894,
+      "secao_destaque": "PRINCIPAIS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-luminaria",
+      "sku": "TD-LS-003",
+      "slug_seo": "luminaria-solar-modular",
+      "id_vendedor": "vend-palmier-001",
+      "nota_media": 4.6,
+      "total_votos": 25,
+      "secao_destaque": "PRINCIPAIS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "sku": "TD-HF-004",
+      "slug_seo": "kit-de-hortifruti-organico",
+      "id_vendedor": "vend-palmier-001",
+      "nota_media": 4.8,
+      "total_votos": 95,
+      "secao_destaque": "PRINCIPAIS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-fones-solar",
+      "sku": "TD-FN-005",
+      "slug_seo": "fones-de-ouvido-carregamento-solar",
+      "id_vendedor": "vend-palmier-001",
+      "nota_media": 4.4,
+      "total_votos": 126,
+      "secao_destaque": "ULTIMAS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-garrafa-vegana",
+      "sku": "TD-GV-006",
+      "slug_seo": "garrafas-veganas-biodegradaveis",
+      "id_vendedor": "vend-palmier-001",
+      "nota_media": 4.7,
+      "total_votos": 289,
+      "secao_destaque": "ULTIMAS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-moletom-termico",
+      "sku": "TD-MT-007",
+      "slug_seo": "roupas-termicas-garrafas-recicladas",
+      "id_vendedor": "vend-korova-002",
+      "nota_media": 4.2,
+      "total_votos": 789,
+      "secao_destaque": "ULTIMAS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-bone-solar",
+      "sku": "TD-BS-008",
+      "slug_seo": "bone-carregador-celular-solar",
+      "id_vendedor": "vend-korova-002",
+      "nota_media": 4.9,
+      "total_votos": 612,
+      "secao_destaque": "ULTIMAS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-mochila-pet",
+      "sku": "TD-MP-009",
+      "slug_seo": "mochila-urbana-pet-reciclado",
+      "id_vendedor": "vend-korova-002",
+      "nota_media": 4.8,
+      "total_votos": 144,
+      "secao_destaque": "PRINCIPAIS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-composteira",
+      "sku": "TD-CD-010",
+      "slug_seo": "composteira-domestica-smart",
+      "id_vendedor": "vend-palmier-001",
+      "nota_media": 4.9,
+      "total_votos": 64,
+      "secao_destaque": "PRINCIPAIS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-filtro-ceramico",
+      "sku": "TD-FC-011",
+      "slug_seo": "filtro-agua-ceramico-sustentavel",
+      "id_vendedor": "vend-palmier-001",
+      "nota_media": 4.9,
+      "total_votos": 310,
+      "secao_destaque": "ULTIMAS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "sku": "TD-TA-012",
+      "slug_seo": "tenis-vegano-algodao-organico",
+      "id_vendedor": "vend-korova-002",
+      "nota_media": 4.7,
+      "total_votos": 203,
+      "secao_destaque": "ULTIMAS_BUSCAS",
+      "estoque_disponivel": 42,
+      "ativo": true
+    }
+  ],
+  "produto_traducao": [
+    {
+      "id_produto": "prod-smart-planter",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Smart Planter Ivy",
+      "resumo_card": "Jardim automático com sensores inteligentes e app integrado. 20% OFF hoje!",
+      "descricao_completa": "Vaso inteligente autossustentável com monitoramento de umidade, luminosidade e nutrientes via app Trevo.",
+      "meta_description_seo": "Smart Planter Ivy — Jardim automático com sensores inteligentes e app integrado. 20% OFF hoje! Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-streetwear",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Streetwear Sustentável",
+      "resumo_card": "Moda autêntica KOROVA feita com plástico reciclado do oceano.",
+      "descricao_completa": "Camiseta técnica respirável produzida 100% com fios reciclados retirados de áreas costeiras.",
+      "meta_description_seo": "Streetwear Sustentável — Moda autêntica KOROVA feita com plástico reciclado do oceano. Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-luminaria",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Luminária Solar",
+      "resumo_card": "Luminária solar modular com 3 modos de luz. Compre 2, leve 1 de graça!",
+      "descricao_completa": "Luminária LED 10W com placa fotovoltaica integrada e bateria de longa duração para ambientes externos e internos.",
+      "meta_description_seo": "Luminária Solar — Luminária solar modular com 3 modos de luz. Compre 2, leve 1 de graça! Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Kit de Hortifruti Orgânico",
+      "resumo_card": "Kit orgânico com rastreamento de carbono",
+      "descricao_completa": "Kit mensal com 10 variedades de frutas, legumes e verduras orgânicas, certificadas pelo IBD. Inclui QR code para rastrear emissões de carbono desde a plantação até a entrega, via blockchain.",
+      "meta_description_seo": "Kit de Hortifruti Orgânico — Kit orgânico com rastreamento de carbono Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-fones-solar",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Fones de Ouvido com Carregamento Solar",
+      "resumo_card": "Fones com carregador solar integrado. 35% OFF hoje!",
+      "descricao_completa": "Fones Bluetooth 5.3 com estojo de recarga solar de alta eficiência e acabamento reciclável.",
+      "meta_description_seo": "Fones de Ouvido com Carregamento Solar — Fones com carregador solar integrado. 35% OFF hoje! Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-garrafa-vegana",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Garrafas Veganas e Biodegradáveis",
+      "resumo_card": "Garrafas veganas feitas de cana-de-açúcar.",
+      "descricao_completa": "Garrafa térmica sustentável produzida com biopolímero de cana-de-açúcar e visor digital de temperatura.",
+      "meta_description_seo": "Garrafas Veganas e Biodegradáveis — Garrafas veganas feitas de cana-de-açúcar. Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-moletom-termico",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Roupas Térmicas Feitas de Garrafas Recicladas",
+      "resumo_card": "Aqueça-se com estilo e ajudando o planeta. 20% OFF",
+      "descricao_completa": "Moletom térmico de alta isolação produzido a partir de 28 garrafas PET recicladas.",
+      "meta_description_seo": "Roupas Térmicas Feitas de Garrafas Recicladas — Aqueça-se com estilo e ajudando o planeta. 20% OFF Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-bone-solar",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Boné com aba de Carregador de Celular",
+      "resumo_card": "Boné tecnológico com certificação Fair Trade",
+      "descricao_completa": "Boné ergonômico com célula solar flexível na aba e saída USB-C discreta para recarga emergencial.",
+      "meta_description_seo": "Boné com aba de Carregador de Celular — Boné tecnológico com certificação Fair Trade Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-mochila-pet",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Mochila Urbana PET Reciclado",
+      "resumo_card": "Impermeável com compartimento para notebook 16\".",
+      "descricao_completa": "Mochila antifurto feita com lonas reutilizadas e tecido PET reciclado.",
+      "meta_description_seo": "Mochila Urbana PET Reciclado — Impermeável com compartimento para notebook 16\". Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-composteira",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Composteira Doméstica Smart",
+      "resumo_card": "Transforme resíduos orgânicos em adubo sem odor.",
+      "descricao_completa": "Composteira elétrica compacta de bancada com filtro de carvão ativado reciclável.",
+      "meta_description_seo": "Composteira Doméstica Smart — Transforme resíduos orgânicos em adubo sem odor. Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-filtro-ceramico",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Filtro de Água Cerâmico Eco",
+      "resumo_card": "Filtragem natural por gravidade com prata coloidal.",
+      "descricao_completa": "Purificador de barro artesanal vitrificado com vela tripla ação.",
+      "meta_description_seo": "Filtro de Água Cerâmico Eco — Filtragem natural por gravidade com prata coloidal. Compre na Trevo Digital."
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "codigo_idioma": "pt-BR",
+      "titulo_h1": "Tênis Vegano Algodão Orgânico",
+      "resumo_card": "Solado em borracha natural da Amazônia.",
+      "descricao_completa": "Calçado leve 100% livre de origem animal com palmilha de cortiça natural.",
+      "meta_description_seo": "Tênis Vegano Algodão Orgânico — Solado em borracha natural da Amazônia. Compre na Trevo Digital."
+    }
+  ],
+  "produto_categoria": [
+    {
+      "id_produto": "prod-smart-planter",
+      "id_categoria": 3,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-smart-planter",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-streetwear",
+      "id_categoria": 2,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-streetwear",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-luminaria",
+      "id_categoria": 3,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-luminaria",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "id_categoria": 4,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-fones-solar",
+      "id_categoria": 1,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-garrafa-vegana",
+      "id_categoria": 4,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-garrafa-vegana",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-moletom-termico",
+      "id_categoria": 2,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-moletom-termico",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-bone-solar",
+      "id_categoria": 2,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-bone-solar",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-mochila-pet",
+      "id_categoria": 2,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-mochila-pet",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-composteira",
+      "id_categoria": 3,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-composteira",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-filtro-ceramico",
+      "id_categoria": 4,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-filtro-ceramico",
+      "id_categoria": 1,
+      "principal": false
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "id_categoria": 2,
+      "principal": true
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "id_categoria": 1,
+      "principal": false
+    }
+  ],
+  "produto_midia": [
+    {
+      "id_midia": "mid-prod-smart-planter-1",
+      "id_produto": "prod-smart-planter",
+      "url_recurso": "/static/img/smart-planter.png",
+      "alt_seo": "Smart Planter Ivy — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-streetwear-1",
+      "id_produto": "prod-streetwear",
+      "url_recurso": "/static/img/streetwear.png",
+      "alt_seo": "Streetwear Sustentável — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-luminaria-1",
+      "id_produto": "prod-luminaria",
+      "url_recurso": "/static/img/luminaria-solar.png",
+      "alt_seo": "Luminária Solar — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-kit-hortifruti-1",
+      "id_produto": "prod-kit-hortifruti",
+      "url_recurso": "/static/img/kit-hortifruti.png",
+      "alt_seo": "Kit de Hortifruti Orgânico — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-fones-solar-1",
+      "id_produto": "prod-fones-solar",
+      "url_recurso": "/static/img/fones-solar.png",
+      "alt_seo": "Fones de Ouvido com Carregamento Solar — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-garrafa-vegana-1",
+      "id_produto": "prod-garrafa-vegana",
+      "url_recurso": "/static/img/garrafa-vegana.png",
+      "alt_seo": "Garrafas Veganas e Biodegradáveis — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-moletom-termico-1",
+      "id_produto": "prod-moletom-termico",
+      "url_recurso": "/static/img/roupa-termica.png",
+      "alt_seo": "Roupas Térmicas Feitas de Garrafas Recicladas — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-bone-solar-1",
+      "id_produto": "prod-bone-solar",
+      "url_recurso": "/static/img/bone-solar.png",
+      "alt_seo": "Boné com aba de Carregador de Celular — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-mochila-pet-1",
+      "id_produto": "prod-mochila-pet",
+      "url_recurso": "/static/img/streetwear.png",
+      "alt_seo": "Mochila Urbana PET Reciclado — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-composteira-1",
+      "id_produto": "prod-composteira",
+      "url_recurso": "/static/img/smart-planter.png",
+      "alt_seo": "Composteira Doméstica Smart — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-filtro-ceramico-1",
+      "id_produto": "prod-filtro-ceramico",
+      "url_recurso": "/static/img/garrafa-vegana.png",
+      "alt_seo": "Filtro de Água Cerâmico Eco — produto sustentável Trevo Digital",
+      "ordem": 1
+    },
+    {
+      "id_midia": "mid-prod-tenis-algodao-1",
+      "id_produto": "prod-tenis-algodao",
+      "url_recurso": "/static/img/roupa-termica.png",
+      "alt_seo": "Tênis Vegano Algodão Orgânico — produto sustentável Trevo Digital",
+      "ordem": 1
+    }
+  ],
+  "produto_tag_logistica": [
+    {
+      "id_produto": "prod-smart-planter",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis para região Norte e Sudeste"
+    },
+    {
+      "id_produto": "prod-streetwear",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis"
+    },
+    {
+      "id_produto": "prod-luminaria",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis"
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "codigo_tag": "COMPRA_INTERNACIONAL",
+      "regiao_aplicavel": "Compra Internacional"
+    },
+    {
+      "id_produto": "prod-fones-solar",
+      "codigo_tag": "COMPRA_INTERNACIONAL",
+      "regiao_aplicavel": "Compra Internacional"
+    },
+    {
+      "id_produto": "prod-garrafa-vegana",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis para todo o Brasil"
+    },
+    {
+      "id_produto": "prod-moletom-termico",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis"
+    },
+    {
+      "id_produto": "prod-bone-solar",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis para todo o Brasil"
+    },
+    {
+      "id_produto": "prod-mochila-pet",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis"
+    },
+    {
+      "id_produto": "prod-composteira",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis"
+    },
+    {
+      "id_produto": "prod-filtro-ceramico",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis"
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "codigo_tag": "FRETE_GRATIS",
+      "regiao_aplicavel": "Frete Grátis"
+    }
+  ],
+  "produto_especificacao": [
+    {
+      "id_produto": "prod-smart-planter",
+      "codigo_idioma": "pt-BR",
+      "chave": "Sensores",
+      "valor": "Umidade, Luz e Temperatura"
+    },
+    {
+      "id_produto": "prod-smart-planter",
+      "codigo_idioma": "pt-BR",
+      "chave": "Conectividade",
+      "valor": "App Trevo IoT + Wi-Fi"
+    },
+    {
+      "id_produto": "prod-streetwear",
+      "codigo_idioma": "pt-BR",
+      "chave": "Material",
+      "valor": "100% Poliéster Oceânico Reciclado"
+    },
+    {
+      "id_produto": "prod-streetwear",
+      "codigo_idioma": "pt-BR",
+      "chave": "Selo",
+      "valor": "Vegano & Fair Trade"
+    },
+    {
+      "id_produto": "prod-luminaria",
+      "codigo_idioma": "pt-BR",
+      "chave": "Potência",
+      "valor": "10W LED Solar"
+    },
+    {
+      "id_produto": "prod-luminaria",
+      "codigo_idioma": "pt-BR",
+      "chave": "Autonomia",
+      "valor": "Até 14 horas contínuas"
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "codigo_idioma": "pt-BR",
+      "chave": "Produtos Incluídos",
+      "valor": "5 frutas (banana, manga) + 5 legumes (cenoura, alface)"
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "codigo_idioma": "pt-BR",
+      "chave": "Volume",
+      "valor": "5kg por kit (personalizável via app)"
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "codigo_idioma": "pt-BR",
+      "chave": "Rastreamento",
+      "valor": "Blockchain Ethereum (API Provenance): CO₂, distância e certificação"
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "codigo_idioma": "pt-BR",
+      "chave": "Embalagem",
+      "valor": "Retornável e biodegradável (PLA) com selo de reciclagem"
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "codigo_idioma": "pt-BR",
+      "chave": "Tecnologia",
+      "valor": "Integração com app Trevo para ajustar preferências"
+    },
+    {
+      "id_produto": "prod-fones-solar",
+      "codigo_idioma": "pt-BR",
+      "chave": "Energia",
+      "valor": "Painel solar monocristalino no estojo"
+    },
+    {
+      "id_produto": "prod-fones-solar",
+      "codigo_idioma": "pt-BR",
+      "chave": "Bateria",
+      "valor": "36h totais"
+    },
+    {
+      "id_produto": "prod-garrafa-vegana",
+      "codigo_idioma": "pt-BR",
+      "chave": "Material",
+      "valor": "Biopolímero de cana-de-açúcar (BPA Free)"
+    },
+    {
+      "id_produto": "prod-garrafa-vegana",
+      "codigo_idioma": "pt-BR",
+      "chave": "Capacidade",
+      "valor": "650ml"
+    },
+    {
+      "id_produto": "prod-moletom-termico",
+      "codigo_idioma": "pt-BR",
+      "chave": "Origem da Fibra",
+      "valor": "28 garrafas PET pós-consumo"
+    },
+    {
+      "id_produto": "prod-moletom-termico",
+      "codigo_idioma": "pt-BR",
+      "chave": "Forro",
+      "valor": "Térmico respirável"
+    },
+    {
+      "id_produto": "prod-bone-solar",
+      "codigo_idioma": "pt-BR",
+      "chave": "Saída",
+      "valor": "USB-C 5V/1.5A"
+    },
+    {
+      "id_produto": "prod-bone-solar",
+      "codigo_idioma": "pt-BR",
+      "chave": "Certificação",
+      "valor": "Fair Trade + Algodão Orgânico"
+    },
+    {
+      "id_produto": "prod-mochila-pet",
+      "codigo_idioma": "pt-BR",
+      "chave": "Capacidade",
+      "valor": "24 Litros"
+    },
+    {
+      "id_produto": "prod-mochila-pet",
+      "codigo_idioma": "pt-BR",
+      "chave": "Proteção",
+      "valor": "Notebook até 16\" acolchoado"
+    },
+    {
+      "id_produto": "prod-composteira",
+      "codigo_idioma": "pt-BR",
+      "chave": "Capacidade",
+      "valor": "3.5 Litros"
+    },
+    {
+      "id_produto": "prod-composteira",
+      "codigo_idioma": "pt-BR",
+      "chave": "Ciclo",
+      "valor": "4 horas sem odor"
+    },
+    {
+      "id_produto": "prod-filtro-ceramico",
+      "codigo_idioma": "pt-BR",
+      "chave": "Capacidade",
+      "valor": "8 Litros"
+    },
+    {
+      "id_produto": "prod-filtro-ceramico",
+      "codigo_idioma": "pt-BR",
+      "chave": "Material",
+      "valor": "Cerâmica natural certificada"
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "codigo_idioma": "pt-BR",
+      "chave": "Cabedal",
+      "valor": "Algodão orgânico certificado"
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "codigo_idioma": "pt-BR",
+      "chave": "Solado",
+      "valor": "Borracha nativa"
+    }
+  ],
+  "produto_preco_moeda": [
+    {
+      "id_produto": "prod-smart-planter",
+      "codigo_moeda": "BRL",
+      "preco_original": 299.9,
+      "preco_atual": 239.0,
+      "percentual_off": 20
+    },
+    {
+      "id_produto": "prod-streetwear",
+      "codigo_moeda": "BRL",
+      "preco_original": null,
+      "preco_atual": 199.0,
+      "percentual_off": null
+    },
+    {
+      "id_produto": "prod-luminaria",
+      "codigo_moeda": "BRL",
+      "preco_original": null,
+      "preco_atual": 239.0,
+      "percentual_off": null
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "codigo_moeda": "BRL",
+      "preco_original": null,
+      "preco_atual": 90.0,
+      "percentual_off": null
+    },
+    {
+      "id_produto": "prod-fones-solar",
+      "codigo_moeda": "BRL",
+      "preco_original": 590.0,
+      "preco_atual": 385.0,
+      "percentual_off": 35
+    },
+    {
+      "id_produto": "prod-garrafa-vegana",
+      "codigo_moeda": "BRL",
+      "preco_original": null,
+      "preco_atual": 40.0,
+      "percentual_off": null
+    },
+    {
+      "id_produto": "prod-moletom-termico",
+      "codigo_moeda": "BRL",
+      "preco_original": 250.0,
+      "preco_atual": 200.0,
+      "percentual_off": 20
+    },
+    {
+      "id_produto": "prod-bone-solar",
+      "codigo_moeda": "BRL",
+      "preco_original": null,
+      "preco_atual": 30.0,
+      "percentual_off": null
+    },
+    {
+      "id_produto": "prod-mochila-pet",
+      "codigo_moeda": "BRL",
+      "preco_original": 340.0,
+      "preco_atual": 269.0,
+      "percentual_off": 21
+    },
+    {
+      "id_produto": "prod-composteira",
+      "codigo_moeda": "BRL",
+      "preco_original": 890.0,
+      "preco_atual": 699.0,
+      "percentual_off": 21
+    },
+    {
+      "id_produto": "prod-filtro-ceramico",
+      "codigo_moeda": "BRL",
+      "preco_original": null,
+      "preco_atual": 185.0,
+      "percentual_off": null
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "codigo_moeda": "BRL",
+      "preco_original": 320.0,
+      "preco_atual": 249.0,
+      "percentual_off": 22
+    }
+  ],
+  "rede_blockchain": [
+    {
+      "id_rede": 1,
+      "nome": "Ethereum",
+      "api_origem": "API Provenance"
+    },
+    {
+      "id_rede": 2,
+      "nome": "Bitcoin",
+      "api_origem": "Mempool Mainnet"
+    }
+  ],
+  "certificacao_eco": [
+    {
+      "id_certificacao": 1,
+      "sigla": "IBD",
+      "nome_completo": "IBD Certificações Orgânicas"
+    },
+    {
+      "id_certificacao": 2,
+      "sigla": "USDA_ORGANIC",
+      "nome_completo": "USDA Organic Certified"
+    },
+    {
+      "id_certificacao": 3,
+      "sigla": "FAIR_TRADE",
+      "nome_completo": "Fair Trade Certified"
+    }
+  ],
+  "produto_certificacao": [
+    {
+      "id_produto": "prod-smart-planter",
+      "id_certificacao": 2,
+      "codigo_registro": "CERT-TD-SP-001-2"
+    },
+    {
+      "id_produto": "prod-streetwear",
+      "id_certificacao": 3,
+      "codigo_registro": "CERT-TD-KR-002-3"
+    },
+    {
+      "id_produto": "prod-luminaria",
+      "id_certificacao": 2,
+      "codigo_registro": "CERT-TD-LS-003-2"
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "id_certificacao": 1,
+      "codigo_registro": "CERT-TD-HF-004-1"
+    },
+    {
+      "id_produto": "prod-kit-hortifruti",
+      "id_certificacao": 2,
+      "codigo_registro": "CERT-TD-HF-004-2"
+    },
+    {
+      "id_produto": "prod-fones-solar",
+      "id_certificacao": 3,
+      "codigo_registro": "CERT-TD-FN-005-3"
+    },
+    {
+      "id_produto": "prod-garrafa-vegana",
+      "id_certificacao": 1,
+      "codigo_registro": "CERT-TD-GV-006-1"
+    },
+    {
+      "id_produto": "prod-moletom-termico",
+      "id_certificacao": 3,
+      "codigo_registro": "CERT-TD-MT-007-3"
+    },
+    {
+      "id_produto": "prod-bone-solar",
+      "id_certificacao": 3,
+      "codigo_registro": "CERT-TD-BS-008-3"
+    },
+    {
+      "id_produto": "prod-mochila-pet",
+      "id_certificacao": 3,
+      "codigo_registro": "CERT-TD-MP-009-3"
+    },
+    {
+      "id_produto": "prod-composteira",
+      "id_certificacao": 1,
+      "codigo_registro": "CERT-TD-CD-010-1"
+    },
+    {
+      "id_produto": "prod-filtro-ceramico",
+      "id_certificacao": 1,
+      "codigo_registro": "CERT-TD-FC-011-1"
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "id_certificacao": 2,
+      "codigo_registro": "CERT-TD-TA-012-2"
+    },
+    {
+      "id_produto": "prod-tenis-algodao",
+      "id_certificacao": 3,
+      "codigo_registro": "CERT-TD-TA-012-3"
+    }
+  ],
+  "rastreio_provenance": [
+    {
+      "id_rastreio": "prov-prod-smart-planter",
+      "id_produto": "prod-smart-planter",
+      "id_rede": 1,
+      "emissao_co2_kg": 1.25,
+      "distancia_km": 180.0,
+      "qr_hash_tx": "0xc9dc93eddb1bc1fb97372d137ddfc0c5"
+    },
+    {
+      "id_rastreio": "prov-prod-streetwear",
+      "id_produto": "prod-streetwear",
+      "id_rede": 1,
+      "emissao_co2_kg": 0.92,
+      "distancia_km": 310.0,
+      "qr_hash_tx": "0xcce12a933a727e7c13038991bc6e9b50"
+    },
+    {
+      "id_rastreio": "prov-prod-luminaria",
+      "id_produto": "prod-luminaria",
+      "id_rede": 1,
+      "emissao_co2_kg": 1.4,
+      "distancia_km": 240.0,
+      "qr_hash_tx": "0x373cf9cc3c07f5c9f85fb6d63860587c"
+    },
+    {
+      "id_rastreio": "prov-prod-kit-hortifruti",
+      "id_produto": "prod-kit-hortifruti",
+      "id_rede": 1,
+      "emissao_co2_kg": 0.48,
+      "distancia_km": 95.0,
+      "qr_hash_tx": "0x9d300e0e6e92e8a588d313e70dd730dd"
+    },
+    {
+      "id_rastreio": "prov-prod-fones-solar",
+      "id_produto": "prod-fones-solar",
+      "id_rede": 1,
+      "emissao_co2_kg": 1.15,
+      "distancia_km": 1200.0,
+      "qr_hash_tx": "0x6d7f59d6a3252287e294dbba39ef0eb7"
+    },
+    {
+      "id_rastreio": "prov-prod-garrafa-vegana",
+      "id_produto": "prod-garrafa-vegana",
+      "id_rede": 1,
+      "emissao_co2_kg": 0.31,
+      "distancia_km": 140.0,
+      "qr_hash_tx": "0xcc91709b087ec1e47f85c0ebffb0e9cc"
+    },
+    {
+      "id_rastreio": "prov-prod-moletom-termico",
+      "id_produto": "prod-moletom-termico",
+      "id_rede": 1,
+      "emissao_co2_kg": 1.08,
+      "distancia_km": 280.0,
+      "qr_hash_tx": "0x52db733a423c5bb76d31f12556d3a9f5"
+    },
+    {
+      "id_rastreio": "prov-prod-bone-solar",
+      "id_produto": "prod-bone-solar",
+      "id_rede": 1,
+      "emissao_co2_kg": 0.52,
+      "distancia_km": 210.0,
+      "qr_hash_tx": "0x6b556a0cfe9c212fb042a76197ec9b1f"
+    },
+    {
+      "id_rastreio": "prov-prod-mochila-pet",
+      "id_produto": "prod-mochila-pet",
+      "id_rede": 1,
+      "emissao_co2_kg": 1.12,
+      "distancia_km": 290.0,
+      "qr_hash_tx": "0xf85d0f3f4f031fa73c468821c3520630"
+    },
+    {
+      "id_rastreio": "prov-prod-composteira",
+      "id_produto": "prod-composteira",
+      "id_rede": 1,
+      "emissao_co2_kg": 2.1,
+      "distancia_km": 160.0,
+      "qr_hash_tx": "0xe3d9491594970de55694ae5230b45cad"
+    },
+    {
+      "id_rastreio": "prov-prod-filtro-ceramico",
+      "id_produto": "prod-filtro-ceramico",
+      "id_rede": 1,
+      "emissao_co2_kg": 0.65,
+      "distancia_km": 110.0,
+      "qr_hash_tx": "0xe895375e82dff4caf17603a30525058f"
+    },
+    {
+      "id_rastreio": "prov-prod-tenis-algodao",
+      "id_produto": "prod-tenis-algodao",
+      "id_rede": 1,
+      "emissao_co2_kg": 0.89,
+      "distancia_km": 420.0,
+      "qr_hash_tx": "0x88e4e78feb9ebd173f066745e14adc80"
+    }
+  ],
+  "voucher": [
+    {
+      "codigo_voucher": "TREVO35",
+      "percentual_desconto": 35.0,
+      "ativo": true,
+      "valido_ate": "2027-12-31T23:59:59Z"
+    }
+  ],
+  "voucher_regra_pagamento": [
+    {
+      "codigo_voucher": "TREVO35",
+      "codigo_meio": "CARTAO_CREDITO"
+    },
+    {
+      "codigo_voucher": "TREVO35",
+      "codigo_meio": "PIX"
+    },
+    {
+      "codigo_voucher": "TREVO35",
+      "codigo_meio": "BITCOIN"
+    }
+  ],
+  "voucher_categoria": [
+    {
+      "codigo_voucher": "TREVO35",
+      "id_categoria": 1
+    },
+    {
+      "codigo_voucher": "TREVO35",
+      "id_categoria": 2
+    },
+    {
+      "codigo_voucher": "TREVO35",
+      "id_categoria": 3
+    },
+    {
+      "codigo_voucher": "TREVO35",
+      "id_categoria": 4
+    }
+  ],
+  "tipo_seguro": [
+    {
+      "id_seguro": 1,
+      "codigo": "COMPLETO",
+      "titulo": "Seguro Completo",
+      "descricao": "Seguro que cobre avarias, perdas ou atrasos na entrega. Garantia de reposição integral do kit em até 48h.",
+      "percentual_taxa": 5.0
+    },
+    {
+      "id_seguro": 2,
+      "codigo": "BASICO",
+      "titulo": "Seguro Básico",
+      "descricao": "Seguro limitado a 50% do valor do kit em casos de atrasos ou danos menores. Não cobre reposição total.",
+      "percentual_taxa": 3.0
+    },
+    {
+      "id_seguro": 3,
+      "codigo": "SEM_SEGURO",
+      "titulo": "Sem Seguro",
+      "descricao": "Entrega sem cobertura de seguro. O cliente assume riscos de atrasos ou danos durante o transporte.",
+      "percentual_taxa": 0.0
+    }
+  ],
+  "carrinho": [
+    {
+      "id_carrinho": "cart-jairo-001",
+      "id_usuario": "usr-jairo-001",
+      "id_seguro": 1,
+      "codigo_moeda": "BRL",
+      "atualizado_em": "2025-03-26T15:00:00Z"
+    }
+  ],
+  "carrinho_item": [
+    {
+      "id_carrinho": "cart-jairo-001",
+      "id_produto": "prod-kit-hortifruti",
+      "quantidade": 1,
+      "preco_unitario_snap": 90.0
+    }
+  ],
+  "carrinho_voucher_aplicado": [],
+  "janela_entrega": [
+    {
+      "id_janela": 1,
+      "descricao": "8:00 às 18:00 horas",
+      "hora_inicio": "08:00:00",
+      "hora_fim": "18:00:00"
+    },
+    {
+      "id_janela": 2,
+      "descricao": "18:00 às 21:00 horas",
+      "hora_inicio": "18:00:00",
+      "hora_fim": "21:00:00"
+    }
+  ],
+  "modalidade_frete": [
+    {
+      "id_modalidade": 1,
+      "codigo": "EXPRESSO_ECO",
+      "nome": "Entrega Sustentável Amanhã",
+      "prazo_dias_uteis": 1
+    },
+    {
+      "id_modalidade": 2,
+      "codigo": "PADRAO",
+      "nome": "Entrega Padrão Neutra em Carbono",
+      "prazo_dias_uteis": 4
+    }
+  ],
+  "cotacao_frete": [],
+  "pedido": [
+    {
+      "id_pedido": "TD-8940",
+      "id_usuario": "usr-jairo-001",
+      "id_endereco_entrega": "end-jairo-001",
+      "id_janela_entrega": 1,
+      "data_entrega_prevista": "2025-03-20",
+      "id_seguro": 1,
+      "codigo_voucher": "TREVO35",
+      "codigo_moeda": "BRL",
+      "valor_original": 394.7,
+      "valor_desconto": 138.15,
+      "valor_seguro": 19.74,
+      "valor_total_final": 269.39,
+      "nota_embalagem": "Seu kit será entregue em embalagem retornável e biodegradável.",
+      "status_pedido": "ENTREGUE",
+      "criado_em": "2025-03-18T14:00:00Z"
+    }
+  ],
+  "pedido_item": [
+    {
+      "id_pedido": "TD-8940",
+      "id_produto": "prod-kit-hortifruti",
+      "quantidade": 1,
+      "preco_unitario": 90.0
+    }
+  ],
+  "meio_pagamento": [
+    {
+      "codigo_meio": "PIX",
+      "nome_exibicao": "Pagamento via PIX",
+      "taxa_fixa_usd": 0.0
+    },
+    {
+      "codigo_meio": "BITCOIN",
+      "nome_exibicao": "Pagamento via Bitcoin",
+      "taxa_fixa_usd": 0.05
+    },
+    {
+      "codigo_meio": "BOLETO",
+      "nome_exibicao": "Pagamento via Boleto",
+      "taxa_fixa_usd": 0.0
+    },
+    {
+      "codigo_meio": "TRANSFERENCIA",
+      "nome_exibicao": "Pagamento via Transferência Bancária",
+      "taxa_fixa_usd": 0.0
+    },
+    {
+      "codigo_meio": "CARTAO_CREDITO",
+      "nome_exibicao": "Cartão de Crédito",
+      "taxa_fixa_usd": 0.0
+    },
+    {
+      "codigo_meio": "CARTAO_DEBITO",
+      "nome_exibicao": "Cartão de Débito",
+      "taxa_fixa_usd": 0.0
+    }
+  ],
+  "bandeira_cartao": [
+    {
+      "codigo_bandeira": "VISA",
+      "nome": "Visa",
+      "max_parcelas_sem_juros": 5
+    },
+    {
+      "codigo_bandeira": "MASTERCARD",
+      "nome": "MasterCard",
+      "max_parcelas_sem_juros": 5
+    },
+    {
+      "codigo_bandeira": "ELO",
+      "nome": "Elo",
+      "max_parcelas_sem_juros": 5
+    },
+    {
+      "codigo_bandeira": "AMEX",
+      "nome": "American Express",
+      "max_parcelas_sem_juros": 5
+    },
+    {
+      "codigo_bandeira": "HIPERCARD",
+      "nome": "Hipercard",
+      "max_parcelas_sem_juros": 5
+    }
+  ],
+  "cartao_salvo": [
+    {
+      "id_cartao": "card-visa-001",
+      "id_usuario": "usr-jairo-001",
+      "codigo_bandeira": "VISA",
+      "tipo_cartao": "DEBITO",
+      "nome_no_cartao": "Meu Cartão Visa",
+      "ultimos_4_digitos": "1111",
+      "validade_mm_aa": "12/28",
+      "token_gateway": "tok_visa_4111_demo"
+    },
+    {
+      "id_cartao": "card-master-002",
+      "id_usuario": "usr-jairo-001",
+      "codigo_bandeira": "MASTERCARD",
+      "tipo_cartao": "CREDITO",
+      "nome_no_cartao": "Meu Cartão MasterCard",
+      "ultimos_4_digitos": "0005",
+      "validade_mm_aa": "08/30",
+      "token_gateway": "tok_mc_5500_demo"
+    },
+    {
+      "id_cartao": "card-elo-003",
+      "id_usuario": "usr-jairo-001",
+      "codigo_bandeira": "ELO",
+      "tipo_cartao": "DEBITO",
+      "nome_no_cartao": "Novo Cartão",
+      "ultimos_4_digitos": "3456",
+      "validade_mm_aa": "05/29",
+      "token_gateway": "tok_elo_6363_demo"
+    },
+    {
+      "id_cartao": "card-amex-004",
+      "id_usuario": "usr-jairo-001",
+      "codigo_bandeira": "AMEX",
+      "tipo_cartao": "CREDITO",
+      "nome_no_cartao": "Cartão Internacional",
+      "ultimos_4_digitos": "2345",
+      "validade_mm_aa": "02/31",
+      "token_gateway": "tok_amex_3714_demo"
+    },
+    {
+      "id_cartao": "card-hiper-005",
+      "id_usuario": "usr-jairo-001",
+      "codigo_bandeira": "HIPERCARD",
+      "tipo_cartao": "CREDITO",
+      "nome_no_cartao": "Hiper",
+      "ultimos_4_digitos": "5555",
+      "validade_mm_aa": "10/27",
+      "token_gateway": "tok_hiper_6062_demo"
+    }
+  ],
+  "tabela_parcelamento": [
+    {
+      "numero_parcelas": 1,
+      "com_juros": false,
+      "juros_total_fixo_brl": 0.0
+    },
+    {
+      "numero_parcelas": 2,
+      "com_juros": false,
+      "juros_total_fixo_brl": 0.0
+    },
+    {
+      "numero_parcelas": 3,
+      "com_juros": false,
+      "juros_total_fixo_brl": 0.0
+    },
+    {
+      "numero_parcelas": 4,
+      "com_juros": false,
+      "juros_total_fixo_brl": 0.0
+    },
+    {
+      "numero_parcelas": 5,
+      "com_juros": false,
+      "juros_total_fixo_brl": 0.0
+    },
+    {
+      "numero_parcelas": 6,
+      "com_juros": true,
+      "juros_total_fixo_brl": 13.47
+    },
+    {
+      "numero_parcelas": 7,
+      "com_juros": true,
+      "juros_total_fixo_brl": 20.0
+    },
+    {
+      "numero_parcelas": 8,
+      "com_juros": true,
+      "juros_total_fixo_brl": 27.0
+    },
+    {
+      "numero_parcelas": 9,
+      "com_juros": true,
+      "juros_total_fixo_brl": 34.0
+    },
+    {
+      "numero_parcelas": 10,
+      "com_juros": true,
+      "juros_total_fixo_brl": 41.0
+    },
+    {
+      "numero_parcelas": 11,
+      "com_juros": true,
+      "juros_total_fixo_brl": 58.0
+    }
+  ],
+  "transacao_pagamento": [],
+  "pagamento_cartao": [],
+  "pagamento_pix": [],
+  "pagamento_bitcoin": [],
+  "pagamento_boleto": [],
+  "pagamento_transferencia": [],
+  "erro_pagamento_log": [],
+  "tag_avaliacao": [
+    {
+      "id_tag": 1,
+      "slug": "embalagem-sustentavel",
+      "rotulo": "Embalagem Sustentável"
+    },
+    {
+      "id_tag": 2,
+      "slug": "entrega-no-prazo",
+      "rotulo": "Entrega no Prazo"
+    },
+    {
+      "id_tag": 3,
+      "slug": "custo-beneficio",
+      "rotulo": "Custo-Benefício"
+    },
+    {
+      "id_tag": 4,
+      "slug": "rastreamento-blockchain",
+      "rotulo": "Rastreamento Blockchain"
+    },
+    {
+      "id_tag": 5,
+      "slug": "frescor-organico",
+      "rotulo": "Frescor Orgânico"
+    }
+  ],
+  "avaliacao_produto": [
+    {
+      "id_avaliacao": "aval-001",
+      "id_produto": "prod-kit-hortifruti",
+      "id_usuario": "usr-jairo-001",
+      "id_pedido": "TD-8940",
+      "nota_estrelas": 5,
+      "comentario": "Qualidade excepcional e transparência total! Recomendo. — Ana, 28 anos.",
+      "criada_em": "2025-03-21T10:00:00Z"
+    },
+    {
+      "id_avaliacao": "aval-002",
+      "id_produto": "prod-kit-hortifruti",
+      "id_usuario": "usr-jairo-001",
+      "id_pedido": "TD-8940",
+      "nota_estrelas": 5,
+      "comentario": "O rastreamento é uma inovação que outras marcas deveriam copiar. — Roberto, 40 anos.",
+      "criada_em": "2025-03-22T11:30:00Z"
+    }
+  ],
+  "avaliacao_tag_selecionada": [
+    {
+      "id_avaliacao": "aval-001",
+      "id_tag": 1
+    },
+    {
+      "id_avaliacao": "aval-001",
+      "id_tag": 5
+    },
+    {
+      "id_avaliacao": "aval-002",
+      "id_tag": 4
+    }
+  ],
+  "avaliacao_foto": [],
+  "avaliacao_voto_util": [],
+  "bot_intencao": [
+    {
+      "id_intencao": 1,
+      "codigo": "DESCONTO_CARTAO",
+      "template_resposta": "Sim! Use o voucher “TREVO35” para 35% de desconto. Adicione no campo acima.",
+      "codigo_voucher_sugerido": "TREVO35"
+    },
+    {
+      "id_intencao": 2,
+      "codigo": "SAUDACAO",
+      "template_resposta": "Olá! Precisa de ajuda com o pagamento ou dúvidas sobre o produto?",
+      "codigo_voucher_sugerido": null
+    },
+    {
+      "id_intencao": 3,
+      "codigo": "FRETE_ENTREGA",
+      "template_resposta": "Seu kit será entregue em embalagem retornável e biodegradável, com rastreamento de carbono via blockchain.",
+      "codigo_voucher_sugerido": null
+    }
+  ],
+  "bot_sessao": [],
+  "bot_mensagem": [],
+  "notificacao_tipo": [
+    {
+      "codigo_tipo": "PEDIDO_APROVADO",
+      "titulo_padrao": "Compra Concluída com Sucesso!"
+    },
+    {
+      "codigo_tipo": "ERRO_BTC",
+      "titulo_padrao": "Pagamento com Bitcoin Não Concluído"
+    },
+    {
+      "codigo_tipo": "PROMO_VOUCHER",
+      "titulo_padrao": "Cupom TREVO35 Disponível"
+    }
+  ],
+  "notificacao_usuario": [
+    {
+      "id_notificacao": "notif-001",
+      "id_usuario": "usr-jairo-001",
+      "codigo_tipo": "PROMO_VOUCHER",
+      "mensagem": "Use TREVO35 e garanta 35% de desconto no checkout!",
+      "lida": false,
+      "criada_em": "2025-03-26T09:00:00Z"
+    }
+  ],
+  "auditoria_acesso": []
+}
